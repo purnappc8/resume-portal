@@ -1,40 +1,587 @@
 {
- "updatedAt": "2026-12-20T05:15:09.314Z",
+ "updatedAt": "2026-12-20T12:33:38.790Z",
  "refreshEveryHours": 3,
  "attribution": "Jobs from Remote OK (remoteok.com), Remotive (remotive.com), Arbeitnow (arbeitnow.com), Himalayas (himalayas.app) and Jobicy (jobicy.com). Each job links to its original listing.",
  "sources": {
   "Remote OK": {
    "status": "ok",
-   "fetchedAt": "2026-12-20T05:15:09.314Z",
-   "count": 32,
+   "fetchedAt": "2026-12-20T12:33:38.790Z",
+   "count": 33,
    "scanned": 99
   },
   "Remotive": {
    "status": "ok",
-   "fetchedAt": "2026-12-20T05:15:09.314Z",
-   "count": 16,
-   "scanned": 52
+   "fetchedAt": "2026-12-20T12:33:38.790Z",
+   "count": 20,
+   "scanned": 56
   },
   "Arbeitnow": {
    "status": "ok",
-   "fetchedAt": "2026-12-20T05:15:09.314Z",
+   "fetchedAt": "2026-12-20T12:33:38.790Z",
    "count": 225,
    "scanned": 900
   },
   "Himalayas": {
-   "status": "ok",
+   "status": "reused",
    "fetchedAt": "2026-12-20T05:15:09.314Z",
-   "count": 1350,
-   "scanned": 1240
+   "count": 999,
+   "scanned": 1240,
+   "note": "fetched at most every 23 h (source's request)"
   },
   "Jobicy": {
    "status": "ok",
-   "fetchedAt": "2026-12-20T05:15:09.314Z",
+   "fetchedAt": "2026-12-20T12:33:38.790Z",
    "count": 225,
    "scanned": 150
   }
  },
  "jobs": [
+  {
+   "id": "live_Arbeitnow_infrastructure-engineer-data-london-4891",
+   "title": "Infrastructure Engineer, Data",
+   "company": "Telnyx",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/telnyx/infrastructure-engineer-data-london-48914",
+   "postedAt": "2026-12-20T09:55:22.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_associate-data-engineering-uk-entry-leve",
+   "title": "Associate, Data Engineering, UK (Entry Level)",
+   "company": "wppmedia",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Junior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-data-engineering-uk-entry-level-london-219692",
+   "postedAt": "2026-12-20T09:55:19.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-data-platform-engineer-london-114",
+   "title": "Senior Data Platform Engineer",
+   "company": "Schonfeld",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/schonfeld/senior-data-platform-engineer-london-114374",
+   "postedAt": "2026-12-20T09:55:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_management-beraterin-ai-data-439367",
+   "title": "Management Berater:in - AI & Data (m/w/d)",
+   "company": "alixpartners",
+   "location": "Remote",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/alixpartners/management-beraterin-ai-data-439367",
+   "postedAt": "2026-12-20T09:55:17.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_director-ai-field-solutions-architecture",
+   "title": "Director, AI Field Solutions Architecture - EMEA",
+   "company": "purestorage",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/director-ai-field-solutions-architecture-emea-london-324116",
+   "postedAt": "2026-12-20T09:55:16.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_forward-deployed-software-engineer-londo",
+   "title": "Forward Deployed Software Engineer",
+   "company": "Encord",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/encord/forward-deployed-software-engineer-london-464635",
+   "postedAt": "2026-12-20T09:40:17.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_co-founder-cto-ai-ml-startup-berlin-1899",
+   "title": "Co-Founder & CTO | AI & ML Startup",
+   "company": "Founders Factory",
+   "location": "Berlin",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/founders-factory/co-founder-cto-ai-ml-startup-berlin-189973",
+   "postedAt": "2026-12-20T09:40:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_ai-engineer-london-28767",
+   "title": "AI Engineer",
+   "company": "Juro",
+   "location": "London (UK)",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/juro/ai-engineer-london-28767",
+   "postedAt": "2026-12-20T09:40:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_ai-systems-engineer-bracknell-252863",
+   "title": "AI Systems Engineer",
+   "company": "Menlosecurity",
+   "location": "EMEA - U.K.",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML",
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/ai-systems-engineer-bracknell-252863",
+   "postedAt": "2026-12-20T09:40:13.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-engineer-ii-chromium-emea-distrib",
+   "title": "Senior Engineer II, Chromium",
+   "company": "Menlosecurity",
+   "location": "EMEA - Distributed (UK)",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/senior-engineer-ii-chromium-emea-distributed-uk-318671",
+   "postedAt": "2026-12-20T09:40:13.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-net-woerden-474958",
+   "title": "Software Engineer (.NET)",
+   "company": "CCS Connects",
+   "location": "Woerden, Utrecht, Nederland",
+   "type": "Contract",
+   "exp": "Mid",
+   "tech": [
+    ".NET"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-474958",
+   "postedAt": "2026-12-20T09:31:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170170",
+   "title": "Senior Data Scientist / ML Engineer",
+   "company": "Cloudbeds",
+   "location": "Remote — Europe",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170170-senior-data-scientist-ml-engineer",
+   "postedAt": "2026-12-20T09:20:13.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170160",
+   "title": "Full-Stack Engineer - Creative Agents",
+   "company": "Elevenlabs",
+   "location": "Remote — Europe",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2",
+   "postedAt": "2026-12-20T09:18:58.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170153",
+   "title": "Software Engineer Supernetwork",
+   "company": "Twilio",
+   "location": "Remote — Ireland",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170153-software-engineer-supernetwork",
+   "postedAt": "2026-12-20T09:17:32.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170149",
+   "title": "Senior Software Engineer, DOM LWS",
+   "company": "Mozilla",
+   "location": "Remote — Netherlands",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170149-senior-software-engineer-dom-lws",
+   "postedAt": "2026-12-20T09:17:25.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170146",
+   "title": "Product Data Scientist - New York",
+   "company": "Conveo.ai",
+   "location": "Remote — Belgium, UK, USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170146-product-data-scientist-new-york",
+   "postedAt": "2026-12-20T09:16:33.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170138",
+   "title": "Lead Data Engineer (Active SC clearance)",
+   "company": "Aker Systems",
+   "location": "Remote — UK",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Data"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170138-lead-data-engineer-active-sc-clearance-2",
+   "postedAt": "2026-12-20T09:15:44.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170137",
+   "title": "Software Engineer (L2) Supernetwork",
+   "company": "Twilio",
+   "location": "Remote — Estonia",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170137-software-engineer-l2-supernetwork-2",
+   "postedAt": "2026-12-20T09:15:41.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170135",
+   "title": "Principal Software Architect",
+   "company": "Testlio",
+   "location": "Remote — EMEA, USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170135-principal-software-architect-3",
+   "postedAt": "2026-12-20T09:14:52.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170106",
+   "title": "Growth Engineer",
+   "company": "Pika",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170106-growth-engineer-2",
+   "postedAt": "2026-12-20T07:26:20.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170100",
+   "title": "Senior/Staff Software Engineer, Product",
+   "company": "Pika",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170100-senior-staff-software-engineer-product",
+   "postedAt": "2026-12-20T07:25:24.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170096",
+   "title": "Senior Data Engineer",
+   "company": "Mom s Meals",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Data"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170096-senior-data-engineer-14",
+   "postedAt": "2026-12-20T07:25:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170094",
+   "title": "Head of Engineer, Product",
+   "company": "Pika",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170094-head-of-engineer-product",
+   "postedAt": "2026-12-20T07:24:16.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170085",
+   "title": "Principal Software Engineer, Product",
+   "company": "Pika",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170085-principal-software-engineer-product",
+   "postedAt": "2026-12-20T07:23:08.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_170082",
+   "title": "Senior Backend Application Engineer",
+   "company": "Manifest Cyber",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML",
+    "Security"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170082-senior-backend-application-engineer",
+   "postedAt": "2026-12-20T07:23:00.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_solutions-architect-london-48969",
+   "title": "Solutions Architect",
+   "company": "Vmlenterprisesolutions",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/vmlenterprisesolutions/solutions-architect-london-48969",
+   "postedAt": "2026-12-20T06:55:27.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_remote-senior-java-test-automation-engin",
+   "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+   "company": "ecosio",
+   "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Java",
+    "QA"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-385146",
+   "postedAt": "2026-12-20T06:55:21.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_hardware-test-engineer-munich-bavaria-33",
+   "title": "Hardware Test Engineer (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/hardware-test-engineer-munich-bavaria-330523",
+   "postedAt": "2026-12-20T06:55:20.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_remote-engineering-manager-sscs-supply-c",
+   "title": "Engineering Manager, SSCS: Supply Chain",
+   "company": "gitlab",
+   "location": "Remote (Remote)",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
+   "postedAt": "2026-12-20T06:55:20.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_security-engineer-appsec-and-iam-451719",
+   "title": "Security Engineer - AppSec and IAM",
+   "company": "shifttechnology",
+   "location": "Remote",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML",
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/security-engineer-appsec-and-iam-451719",
+   "postedAt": "2026-12-20T06:55:20.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-qa-engineer-mobile-berlin-81130",
+   "title": "(Senior) QA Engineer - Mobile (x/f/m)",
+   "company": "dkbcodefactory",
+   "location": "Berlin",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "QA"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130",
+   "postedAt": "2026-12-20T06:55:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-qa-engineer-backend-berlin-236074",
+   "title": "(Senior) QA Engineer - Backend (x/f/m)",
+   "company": "dkbcodefactory",
+   "location": "Berlin",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "QA"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-backend-berlin-236074",
+   "postedAt": "2026-12-20T06:55:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_solutions-engineer-london-353607",
+   "title": "Solutions Engineer",
+   "company": "incident.io",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/incidentio/solutions-engineer-london-353607",
+   "postedAt": "2026-12-20T06:40:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-manager-product-engineering-",
+   "title": "Engineering Manager - Product Engineering",
+   "company": "Legora",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/legora/engineering-manager-product-engineering-london-54232",
+   "postedAt": "2026-12-20T06:40:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-intern-summer-2027-ber",
+   "title": "Software Engineer, Intern, Summer 2027",
+   "company": "Superhuman",
+   "location": "Hub - Berlin",
+   "type": "Internship",
+   "exp": "Junior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-intern-summer-2027-berlin-147138",
+   "postedAt": "2026-12-20T06:40:11.000Z",
+   "live": true
+  },
   {
    "id": "live_Himalayas_avenga-jobs-principal-security-engineer",
    "title": "Principal Security Engineer",
@@ -692,6 +1239,502 @@
    "url": "https://himalayas.app/companies/hathiant/jobs/system-security-engineer",
    "postedAt": "2026-12-20T02:55:08.000Z",
    "expiresAt": "2027-02-18T02:55:07.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163370",
+   "title": "Senior Backend Software Engineer | Identity Experience",
+   "company": "Wellhub",
+   "location": "Remote — Brazil",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163370-senior-backend-software-engineer-identity-experience",
+   "postedAt": "2026-12-20T02:49:53.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163358",
+   "title": "Software Engineer II - Full Stack (Remote Eligible)",
+   "company": "Smartsheet",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163358-software-engineer-ii-full-stack-remote-eligible",
+   "postedAt": "2026-12-20T02:49:32.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163347",
+   "title": "Tech Lead Manager, Mid Market & Celebrity - LATAM",
+   "company": "Luxury Presence",
+   "location": "Remote — LATAM",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163347-tech-lead-manager-mid-market-celebrity-latam",
+   "postedAt": "2026-12-20T02:49:17.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163342",
+   "title": "Fire Protection Engineer",
+   "company": "AcuTech Group, Inc.",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163342-fire-protection-engineer",
+   "postedAt": "2026-12-20T02:49:12.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163333",
+   "title": "Chemical Data Scientist",
+   "company": "Valdera",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163333-chemical-data-scientist",
+   "postedAt": "2026-12-20T02:49:09.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163303",
+   "title": "Senior Software Engineer",
+   "company": "R/GA",
+   "location": "Remote — Argentina",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163303-senior-software-engineer-26",
+   "postedAt": "2026-12-20T02:49:04.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163269",
+   "title": "Staff GTM Engineer",
+   "company": "1Password",
+   "location": "Remote — Canada, USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163269-staff-gtm-engineer",
+   "postedAt": "2026-12-20T02:48:36.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163264",
+   "title": "iOS Developer - AI Finance Agent",
+   "company": "BJAK",
+   "location": "Remote — Austria",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML",
+    "iOS"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163264-ios-developer-ai-finance-agent",
+   "postedAt": "2026-12-20T02:48:34.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163255",
+   "title": "Senior Java Developer",
+   "company": "MKS2 Technologies",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Java",
+    "Security"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163255-senior-java-developer",
+   "postedAt": "2026-12-20T02:48:27.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163249",
+   "title": "Founding Staff Software Engineer • Python/FastAPI",
+   "company": "Neuroscale AI",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Python",
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163249-founding-staff-software-engineer-python-fastapi",
+   "postedAt": "2026-12-20T02:48:24.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163259",
+   "title": "Backend Software Engineer - AI Finance Agent",
+   "company": "BJAK",
+   "location": "Remote — Austria",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163259-backend-software-engineer-ai-finance-agent",
+   "postedAt": "2026-12-20T02:47:57.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163236",
+   "title": "Applied AI Engineer",
+   "company": "BJAK",
+   "location": "Remote — Austria",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163236-applied-ai-engineer-4",
+   "postedAt": "2026-12-20T02:47:53.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163234",
+   "title": "Android Software Engineer - AI Finance Agent",
+   "company": "BJAK",
+   "location": "Remote — Sweden",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML",
+    "Android"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163234-android-software-engineer-ai-finance-agent",
+   "postedAt": "2026-12-20T02:47:50.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163230",
+   "title": "Full Stack Software Engineer - AI Finance Agent",
+   "company": "BJAK",
+   "location": "Remote — Netherlands",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163230-full-stack-software-engineer-ai-finance-agent",
+   "postedAt": "2026-12-20T02:47:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163239",
+   "title": "Mobile Application Developer - AI Finance Agent",
+   "company": "BJAK",
+   "location": "Remote — Sweden",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163239-mobile-application-developer-ai-finance-agent",
+   "postedAt": "2026-12-20T02:47:35.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163238",
+   "title": "Android Developer - AI Finance Agent",
+   "company": "BJAK",
+   "location": "Remote — Austria",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML",
+    "Android"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163238-android-developer-ai-finance-agent",
+   "postedAt": "2026-12-20T02:47:34.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163223",
+   "title": "Go-To-Market Engineer",
+   "company": "Automox",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163223-go-to-market-engineer",
+   "postedAt": "2026-12-20T02:47:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_163221",
+   "title": "Staff Software Engineer",
+   "company": "DataGrail",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/163221-staff-software-engineer-16",
+   "postedAt": "2026-12-20T02:47:16.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_155938",
+   "title": "Forward Deployed Engineer - Software Engineer - Mexico",
+   "company": "Elevenlabs",
+   "location": "Remote — Mexico",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/155938-forward-deployed-engineer-software-engineer-mexico",
+   "postedAt": "2026-12-20T02:46:56.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_155937",
+   "title": "Forward Deployed Engineer - Software Engineer - Argentina",
+   "company": "Elevenlabs",
+   "location": "Remote — Argentina",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/155937-forward-deployed-engineer-software-engineer-argentina",
+   "postedAt": "2026-12-20T02:46:55.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_155936",
+   "title": "Developer Experience Engineer",
+   "company": "Elevenlabs",
+   "location": "Remote — Europe, USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/155936-developer-experience-engineer",
+   "postedAt": "2026-12-20T02:46:53.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_155930",
+   "title": "Quality Engineer",
+   "company": "StackAdapt",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML",
+    "QA"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/155930-quality-engineer-3",
+   "postedAt": "2026-12-20T02:46:51.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_155840",
+   "title": "Full Stack Developer (Frontend-Focused) - Canada",
+   "company": "Brafton",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/155840-full-stack-developer-frontend-focused-canada",
+   "postedAt": "2026-12-20T02:46:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_155854",
+   "title": "Senior Software Engineer, Growth",
+   "company": "Fleetio",
+   "location": "Remote — Canada, Mexico, USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/155854-senior-software-engineer-growth-3",
+   "postedAt": "2026-12-20T02:46:32.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_155839",
+   "title": "Staff Engineer - Mobile/Kotlin",
+   "company": "Fanatics",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Android"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/155839-staff-engineer-mobile-kotlin",
+   "postedAt": "2026-12-20T02:46:19.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_155835",
+   "title": "Staff Engineer - Backend/Kotlin",
+   "company": "Fanatics",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Android"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/155835-staff-engineer-backend-kotlin",
+   "postedAt": "2026-12-20T02:46:15.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_155824",
+   "title": "Software Engineering Manager",
+   "company": "Fanatics",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/155824-software-engineering-manager",
+   "postedAt": "2026-12-20T02:46:13.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_155803",
+   "title": "Forward Deployed Engineer",
+   "company": "Roboflow",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/155803-forward-deployed-engineer-7",
+   "postedAt": "2026-12-20T02:46:11.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_146434",
+   "title": "AI Vendor Market Expert (Senior Director, Analyst – Fully Remote United States)",
+   "company": "Gartner",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/146434-ai-vendor-market-expert-senior-director-analyst-fully-remote-united-states",
+   "postedAt": "2026-12-20T02:46:05.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_155802",
+   "title": "Forward Deployed Engineer - Software Engineer - USA",
+   "company": "Elevenlabs",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/155802-forward-deployed-engineer-software-engineer-usa",
+   "postedAt": "2026-12-20T02:45:58.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_153501",
+   "title": "Staff Software Engineer, Identity and Access Management",
+   "company": "Kong Inc.",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/153501-staff-software-engineer-identity-and-access-management",
+   "postedAt": "2026-12-20T02:45:34.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_153500",
+   "title": "Senior Software Engineer, Integrated Workflows",
+   "company": "Mural",
+   "location": "Remote — Argentina, Canada",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/153500-senior-software-engineer-integrated-workflows",
+   "postedAt": "2026-12-20T02:45:32.000Z",
    "live": true
   },
   {
@@ -5802,6 +6845,74 @@
    "live": true
   },
   {
+   "id": "live_RemoteOK_1139280",
+   "title": "Azure Cloud Engineer I",
+   "company": "Rackspace",
+   "location": "Asia",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Azure",
+    "DevOps"
+   ],
+   "salary": "",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
+   "postedAt": "2026-12-19T11:20:07+00:00",
+   "live": true
+  },
+  {
+   "id": "live_RemoteOK_1139278",
+   "title": "Principal Security Engineer â Threat Detection & Response",
+   "company": "CDW",
+   "location": "US Only",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "DevOps",
+    "Security"
+   ],
+   "salary": "",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+   "postedAt": "2026-12-19T10:40:07+00:00",
+   "live": true
+  },
+  {
+   "id": "live_RemoteOK_1139277",
+   "title": "Onboarding Engineer - MEXICO",
+   "company": "CDW",
+   "location": "North America",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "DevOps"
+   ],
+   "salary": "",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+   "postedAt": "2026-12-19T10:20:08+00:00",
+   "live": true
+  },
+  {
+   "id": "live_RemoteOK_1139276",
+   "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "DevOps",
+    "AI/ML",
+    "Security"
+   ],
+   "salary": "",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+   "postedAt": "2026-12-19T10:00:07+00:00",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_senior-product-manager-search-infrastruc",
    "title": "Senior Product Manager, Search Infrastructure",
    "company": "Tavily",
@@ -5983,6 +7094,22 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.com/jobs/companies/sgb-smit-group/working-student-sap-coc-regensburg-458348",
    "postedAt": "2026-12-19T09:31:42.000Z",
+   "live": true
+  },
+  {
+   "id": "live_RemoteOK_1139269",
+   "title": "AI Solutions Specialist Editor",
+   "company": "Thomson Reuters",
+   "location": "US Only",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269",
+   "postedAt": "2026-12-19T08:00:08+00:00",
    "live": true
   },
   {
@@ -8131,53 +9258,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_senior-security-engineer-i-threat-intell",
-   "title": "Senior Security Engineer I, Threat Intelligence (Cyber - Actor Analysis)",
-   "company": "Coreweaveu",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML",
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweaveu/senior-security-engineer-i-threat-intelligence-cyber-actor-analysis-london-449369",
-   "postedAt": "2026-12-18T21:55:21.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-software-engineer-aachen-492743",
-   "title": "Senior Software Engineer",
-   "company": "Keyfactorinc",
-   "location": "Aachen",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/keyfactorinc/senior-software-engineer-aachen-492743",
-   "postedAt": "2026-12-18T21:55:19.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_server-infrastructure-engineer-naturalmo",
-   "title": "Server & Infrastructure Engineer - NaturalMotion Games",
-   "company": "Zyngacareers",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/server-infrastructure-engineer-naturalmotion-games-london-150539",
-   "postedAt": "2026-12-18T21:55:18.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_wansom-ai-jobs-senior-full-stack-enginee",
    "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
    "company": "Wansom AI",
@@ -8209,333 +9289,6 @@
    "url": "https://himalayas.app/companies/modali-consulting/jobs/ivalua-solution-architect-3476566819",
    "postedAt": "2026-12-18T21:41:00.000Z",
    "expiresAt": "2027-01-16T17:54:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_automation-engineer-plc-scada-germany-79",
-   "title": "Automation Engineer (PLC/SCADA) (m/f/d)",
-   "company": "Stealthrocketrystartup",
-   "location": "Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/automation-engineer-plc-scada-germany-79615",
-   "postedAt": "2026-12-18T21:40:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_process-production-engineer-equipment-de",
-   "title": "Process / Production Engineer (Equipment Design) (m/f/d)",
-   "company": "Stealthrocketrystartup",
-   "location": "Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/process-production-engineer-equipment-design-germany-463412",
-   "postedAt": "2026-12-18T21:40:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_composites-manufacturing-engineer-filame",
-   "title": "Composites Manufacturing Engineer - Filament Winding (m/f/d)",
-   "company": "Stealthrocketrystartup",
-   "location": "Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/composites-manufacturing-engineer-filament-winding-germany-400119",
-   "postedAt": "2026-12-18T21:40:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_flight-structures-test-engineer-germany-",
-   "title": "Flight Structures Test Engineer (m/f/d)",
-   "company": "Stealthrocketrystartup",
-   "location": "Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/flight-structures-test-engineer-germany-192948",
-   "postedAt": "2026-12-18T21:40:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_sap-techno-functional-consultant-fi-mm-z",
-   "title": "SAP Techno-Functional Consultant – FI & MM",
-   "company": "BLP Digital AG",
-   "location": "Zurich",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML",
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/sap-techno-functional-consultant-fi-mm-zurich-187361",
-   "postedAt": "2026-12-18T21:40:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-sap-functional-consultant-fi-mm-z",
-   "title": "Senior SAP Functional Consultant – FI & MM",
-   "company": "BLP Digital AG",
-   "location": "Zurich",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML",
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/senior-sap-functional-consultant-fi-mm-zurich-22817",
-   "postedAt": "2026-12-18T21:40:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_it-support-network-security-specialist-b",
-   "title": "IT Support Network & Security Specialist",
-   "company": "Alta Ares",
-   "location": "Toulouse",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML",
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/it-support-network-security-specialist-blagnac-171368",
-   "postedAt": "2026-12-18T21:40:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_pyrotechnics-engineer-h-f-paris-251906",
-   "title": "Pyrotechnics Engineer H/F",
-   "company": "Alta Ares",
-   "location": "Paris",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/pyrotechnics-engineer-h-f-paris-251906",
-   "postedAt": "2026-12-18T21:40:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-security-engineer-secops-paris-49",
-   "title": "Senior Security Engineer - SecOps",
-   "company": "Backmarket",
-   "location": "Paris",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/senior-security-engineer-secops-paris-492922",
-   "postedAt": "2026-12-18T21:40:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-manager-ai-strategy-london-313883",
-   "title": "Senior Manager, AI Strategy",
-   "company": "Airwallex",
-   "location": "UK - London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-manager-ai-strategy-london-313883",
-   "postedAt": "2026-12-18T21:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_staff-software-engineer-new-products-lon",
-   "title": "Staff Software Engineer, New Products",
-   "company": "Airwallex",
-   "location": "UK - London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/staff-software-engineer-new-products-london-245060",
-   "postedAt": "2026-12-18T21:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-staff-engineer-423749",
-   "title": "Staff Engineer",
-   "company": "Pennylane SAS",
-   "location": "Remote (Remote)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/remote-staff-engineer-423749",
-   "postedAt": "2026-12-18T21:40:14.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_applied-ai-engineer-plugins-london-85173",
-   "title": "Applied AI Engineer, Plugins",
-   "company": "Openai",
-   "location": "London, UK",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/applied-ai-engineer-plugins-london-85173",
-   "postedAt": "2026-12-18T21:40:13.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_engineering-manager-guardian-london-3483",
-   "title": "Engineering Manager, Guardian",
-   "company": "Openai",
-   "location": "London, UK",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/engineering-manager-guardian-london-348320",
-   "postedAt": "2026-12-18T21:40:13.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-junior-software-data-engineer-288",
-   "title": "Junior Software/Data Engineer",
-   "company": "CoW DAO",
-   "location": "Remote (Remote)",
-   "type": "Full-time",
-   "exp": "Junior",
-   "tech": [
-    "Data"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
-   "postedAt": "2026-12-18T21:40:12.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-netwerk-infrastructuur-engineer-d",
-   "title": "Senior netwerk infrastructuur engineer",
-   "company": "Centraal Bureau voor de Statistiek",
-   "location": "Den Haag, Zuid-Holland, Nederland",
-   "type": "Contract",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/centraal-bureau-voor-de-statistiek/senior-netwerk-infrastructuur-engineer-den-haag-238010",
-   "postedAt": "2026-12-18T21:31:37.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-sap-business-consultant-logistics",
-   "title": "Senior SAP Business Consultant Logistics & AI",
-   "company": "Aveniq AG",
-   "location": "Baden, Aargau, Schweiz",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML",
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/aveniq-ag/senior-sap-business-consultant-logistics-ai-baden-142149",
-   "postedAt": "2026-12-18T21:31:36.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_sap-business-ai-platform-integration-dev",
-   "title": "SAP Business AI Platform, Integration & Development Consultant",
-   "company": "Aveniq AG",
-   "location": "Baden, Aargau, Schweiz",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML",
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/aveniq-ag/sap-business-ai-platform-integration-development-consultant-baden-108108",
-   "postedAt": "2026-12-18T21:31:36.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_system-engineer-workplace-baden-456542",
-   "title": "System Engineer Workplace",
-   "company": "Aveniq AG",
-   "location": "Baden, Aargau, Schweiz",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/aveniq-ag/system-engineer-workplace-baden-456542",
-   "postedAt": "2026-12-18T21:31:36.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-research-engineer-intern-multimod",
-   "title": "Research Engineer Intern (Multimodal LLM)",
-   "company": "Tether Operations Limited",
-   "location": "Remote job (Remote)",
-   "type": "Internship",
-   "exp": "Junior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-research-engineer-intern-multimodal-llm-united-kindom-59792",
-   "postedAt": "2026-12-18T21:31:36.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_ai-research-engineer-agentic-post-traini",
-   "title": "AI Research Engineer (Agentic Post-training) - 100% Remote Worldwide",
-   "company": "Tether Operations Limited",
-   "location": "Remote job (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-post-training-100-remote-worldwide-united-kindom-96603",
-   "postedAt": "2026-12-18T21:31:36.000Z",
    "live": true
   },
   {
@@ -8808,6 +9561,29 @@
    "url": "https://himalayas.app/companies/tecdata-engineering/jobs/security-architect-sector-bancario",
    "postedAt": "2026-12-18T17:31:21.000Z",
    "expiresAt": "2027-02-16T17:31:20.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Remotive_2091138",
+   "title": "Senior React Full-stack Developer",
+   "company": "Lemon.io",
+   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Java",
+    "Python",
+    "TypeScript",
+    "React",
+    "React Native",
+    "Angular",
+    "Node.js",
+    ".NET"
+   ],
+   "salary": "",
+   "source": "Remotive",
+   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "postedAt": "2026-12-18T17:17:18.000Z",
    "live": true
   },
   {
@@ -17365,20 +18141,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_169486",
-   "title": "Senior Developer, Device Trust",
-   "company": "1Password",
-   "location": "Remote — Canada, USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169486-senior-developer-device-trust",
-   "postedAt": "2026-12-16T15:23:32.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_finbyte-gmbh-jobs-senior-java-backend-en",
    "title": "Senior Java Backend Engineer (6-month fixed-term)",
    "company": "finbyte GmbH",
@@ -18029,98 +18791,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_169478",
-   "title": "Full-Stack Engineer - Poland",
-   "company": "Elevenlabs",
-   "location": "Remote — Poland",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169478-full-stack-engineer-poland",
-   "postedAt": "2026-12-16T10:47:41.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169475",
-   "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
-   "company": "Elevenlabs",
-   "location": "Remote — Bulgaria, Czechia, Denmark, Germany, Hungary, Ireland, Sweden, Switzerl",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
-   "postedAt": "2026-12-16T10:47:36.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169473",
-   "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
-   "company": "Elevenlabs",
-   "location": "Remote — Poland",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland",
-   "postedAt": "2026-12-16T10:47:32.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169469",
-   "title": "Full-Stack Engineer (Backend Leaning) - Poland",
-   "company": "Elevenlabs",
-   "location": "Remote — Poland",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland",
-   "postedAt": "2026-12-16T10:46:50.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169438",
-   "title": "Senior Engineering Manager (Patient New Verticals)",
-   "company": "Headway.co",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169438-senior-engineering-manager-patient-new-verticals",
-   "postedAt": "2026-12-16T10:40:38.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169411",
-   "title": "Senior Software Engineer",
-   "company": "PolicyMe",
-   "location": "Remote — Canada",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169411-senior-software-engineer-38",
-   "postedAt": "2026-12-16T10:38:02.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_robots-pencils-jobs-staff-data-engineer-",
    "title": "Staff Data Engineer - Semantic Layer/Ontology",
    "company": "Robots & Pencils",
@@ -18208,23 +18878,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_169399",
-   "title": "Staff Engineer - Full Stack (Java/Kotlin) REMOTE",
-   "company": "Fanatics",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Java",
-    "Android"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169399-staff-engineer-full-stack-java-kotlin-remote",
-   "postedAt": "2026-12-16T09:56:58.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_cherokeefederal-jobs-mulesoft-developer",
    "title": "Mulesoft Developer",
    "company": "Cherokee Federal",
@@ -18261,122 +18914,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_169368",
-   "title": "Systems Engineer - Mission Performance",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169368-systems-engineer-mission-performance",
-   "postedAt": "2026-12-16T09:51:25.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169366",
-   "title": "Sr. Simulation Software Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169366-sr-simulation-software-engineer",
-   "postedAt": "2026-12-16T09:51:23.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169364",
-   "title": "Sr. Systems Engineer (Flight Planning and Displays Systems)",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169364-sr-systems-engineer-flight-planning-and-displays-systems",
-   "postedAt": "2026-12-16T09:51:20.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169362",
-   "title": "Sr. FPGA Engineer, Certification",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169362-sr-fpga-engineer-certification",
-   "postedAt": "2026-12-16T09:50:36.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169360",
-   "title": "Sr. Systems Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169360-sr-systems-engineer",
-   "postedAt": "2026-12-16T09:50:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169358",
-   "title": "Sr. FPGA Verification Engineer, Radar",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169358-sr-fpga-verification-engineer-radar",
-   "postedAt": "2026-12-16T09:50:31.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169356",
-   "title": "Sr. FPGA Design Engineer, Radar",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar",
-   "postedAt": "2026-12-16T09:49:49.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169354",
-   "title": "Sr. Software Integration and Test Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169354-sr-software-integration-and-test-engineer",
-   "postedAt": "2026-12-16T09:49:47.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_unbounce-jobs-qa-manager-ai-first",
    "title": "QA Manager (AI First)",
    "company": "Unbounce",
@@ -18392,210 +18929,6 @@
    "url": "https://himalayas.app/companies/unbounce/jobs/qa-manager-ai-first",
    "postedAt": "2026-12-16T09:49:46.000Z",
    "expiresAt": "2027-02-14T09:49:46.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169351",
-   "title": "Build Software Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169351-build-software-engineer",
-   "postedAt": "2026-12-16T09:49:44.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169347",
-   "title": "Sr. Flight Control Law Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169347-sr-flight-control-law-engineer",
-   "postedAt": "2026-12-16T09:48:58.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169344",
-   "title": "Sr. Flight Software Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169344-sr-flight-software-engineer",
-   "postedAt": "2026-12-16T09:48:56.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169341",
-   "title": "Software Engineer, Mission Systems",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169341-software-engineer-mission-systems",
-   "postedAt": "2026-12-16T09:48:53.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169338",
-   "title": "Radar Algorithms Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169338-radar-algorithms-engineer",
-   "postedAt": "2026-12-16T09:48:09.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169335",
-   "title": "Flight Control Law Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169335-flight-control-law-engineer",
-   "postedAt": "2026-12-16T09:48:07.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169332",
-   "title": "Sr. Systems Safety Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169332-sr-systems-safety-engineer",
-   "postedAt": "2026-12-16T09:47:21.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169329",
-   "title": "Sr. Guidance Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169329-sr-guidance-engineer",
-   "postedAt": "2026-12-16T09:47:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169325",
-   "title": "Systems Engineer - Mission Definition",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169325-systems-engineer-mission-definition",
-   "postedAt": "2026-12-16T09:47:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169322",
-   "title": "Sr. GNC Engineer, Navigation",
-   "company": "Reliable Robotics Corporation",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169322-sr-gnc-engineer-navigation",
-   "postedAt": "2026-12-16T09:46:28.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169315",
-   "title": "Forward Deployed Engineer, AI Adoption Acceleration",
-   "company": "Kong Inc.",
-   "location": "Remote — UK",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169315-forward-deployed-engineer-ai-adoption-acceleration",
-   "postedAt": "2026-12-16T09:40:07.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169309",
-   "title": "Data Platform & Product Analytics Engineer",
-   "company": "Animoca Brands Limited",
-   "location": "Remote — Hong Kong",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169309-data-platform-product-analytics-engineer",
-   "postedAt": "2026-12-16T09:38:59.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169307",
-   "title": "Senior Full-stack Engineer (Java/Go) - Media (Mexico)",
-   "company": "Truelogic",
-   "location": "Remote — Mexico",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Java"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169307-senior-full-stack-engineer-java-go-media-mexico",
-   "postedAt": "2026-12-16T09:38:57.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169295",
-   "title": "Senior Full-stack Engineer (Java/Go) - Media (Brazil)",
-   "company": "Truelogic",
-   "location": "Remote — Brazil",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Java"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169295-senior-full-stack-engineer-java-go-media-brazil",
-   "postedAt": "2026-12-16T09:36:37.000Z",
    "live": true
   },
   {
@@ -19105,20 +19438,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_169281",
-   "title": "Senior Engineer, Scientific Software and Developer Platform, Modeling and Simulation",
-   "company": "Kairos Power",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169281-senior-engineer-scientific-software-and-developer-platform-modeling-and-simulation",
-   "postedAt": "2026-12-16T06:41:45.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_media-removal-jobs-senior-full-stack-dev",
    "title": "Senior Full Stack Developer (Integrations and Data)",
    "company": "Media Removal",
@@ -19508,34 +19827,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_169262",
-   "title": "Lead Integration Architect",
-   "company": "Oddball",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169262-lead-integration-architect",
-   "postedAt": "2026-12-16T04:10:29.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169257",
-   "title": "Integration Engineer",
-   "company": "Oddball",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169257-integration-engineer",
-   "postedAt": "2026-12-16T04:10:17.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_evercommerce-jobs-senior-software-engine",
    "title": "Senior Software Engineer - Lifecycle Growth",
    "company": "EverCommerce",
@@ -19684,233 +19975,6 @@
    "url": "https://himalayas.app/companies/raisemyfunds/jobs/full-stack-developer",
    "postedAt": "2026-12-16T03:04:33.000Z",
    "expiresAt": "2027-02-14T03:04:32.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_164670",
-   "title": "Developer Advocate",
-   "company": "Elevenlabs",
-   "location": "Remote — Europe, USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/164670-developer-advocate-3",
-   "postedAt": "2026-12-16T03:00:42.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_162481",
-   "title": "Staff Developer Advocate, Enterprise - EMEA",
-   "company": "Temporal Technologies",
-   "location": "Remote — Germany",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/162481-staff-developer-advocate-enterprise-emea",
-   "postedAt": "2026-12-16T02:59:51.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_162465",
-   "title": "Business Intelligence Analytics Engineer",
-   "company": "Carrot",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/162465-business-intelligence-analytics-engineer",
-   "postedAt": "2026-12-16T02:59:30.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_162438",
-   "title": "Senior Backend Engineer (f/m/x)",
-   "company": "CarOnSale",
-   "location": "Remote — Brazil",
-   "type": "Contract",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/162438-senior-backend-engineer-f-m-x",
-   "postedAt": "2026-12-16T02:59:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_162424",
-   "title": "Engineering Lead, Clinical Operations",
-   "company": "Clover Health",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/162424-engineering-lead-clinical-operations",
-   "postedAt": "2026-12-16T02:59:01.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_162422",
-   "title": "Engineering Manager, Dashboards",
-   "company": "Smartsheet",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/162422-engineering-manager-dashboards",
-   "postedAt": "2026-12-16T02:58:58.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_162431",
-   "title": "Senior Software Engineer (Full Stack | Node.js & React | AI Focus)",
-   "company": "Oowlish Technology",
-   "location": "Remote — Argentina, Brazil, Mexico",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "React",
-    "Node.js",
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/162431-senior-software-engineer-full-stack-node-js-react-ai-focus-2",
-   "postedAt": "2026-12-16T02:58:47.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_162430",
-   "title": "Salesforce Developer (f/m/x)",
-   "company": "CarOnSale",
-   "location": "Remote — Brazil",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "Salesforce"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/162430-salesforce-developer-f-m-x",
-   "postedAt": "2026-12-16T02:58:45.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_162427",
-   "title": "Software Engineering Manager, Mobile Products",
-   "company": "NerdWallet",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/162427-software-engineering-manager-mobile-products",
-   "postedAt": "2026-12-16T02:58:44.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_162414",
-   "title": "Staff Data Scientist, Pricing",
-   "company": "Airalo",
-   "location": "Remote — Austria, Bulgaria, Czechia, Denmark, Estonia, Finland, France, Germany,",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/162414-staff-data-scientist-pricing",
-   "postedAt": "2026-12-16T02:58:25.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_162295",
-   "title": "Developer Relations Engineer",
-   "company": "Tailscale",
-   "location": "Remote — UK",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/162295-developer-relations-engineer-3",
-   "postedAt": "2026-12-16T02:56:47.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_162276",
-   "title": "Principal Software Engineer - XTM One",
-   "company": "Filigran",
-   "location": "Remote — France, Germany, Italy, Portugal, Spain, UK",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/162276-principal-software-engineer-xtm-one",
-   "postedAt": "2026-12-16T02:56:35.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_155385",
-   "title": "AI Platform Engineer",
-   "company": "Supabase",
-   "location": "Remote — Anywhere",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML",
-    "SQL"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/155385-ai-platform-engineer",
-   "postedAt": "2026-12-16T02:56:11.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_153164",
-   "title": "Junior Software Engineer",
-   "company": "PolicyMe",
-   "location": "Remote — Canada",
-   "type": "Full-time",
-   "exp": "Junior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/153164-junior-software-engineer-2",
-   "postedAt": "2026-12-16T02:56:01.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_155357",
-   "title": "Senior Forward Deployed Engineer",
-   "company": "Fleetio",
-   "location": "Remote — Canada, Mexico, USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/155357-senior-forward-deployed-engineer-2",
-   "postedAt": "2026-12-16T02:55:51.000Z",
    "live": true
   },
   {
@@ -21268,70 +21332,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_169232",
-   "title": "Senior Engineering Manager – Payments (100% Remote within Spain)",
-   "company": "Docplanner",
-   "location": "Remote — Spain",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain",
-   "postedAt": "2026-12-15T13:44:39.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169229",
-   "title": "Fuse - AI Engineer, People Operations",
-   "company": "Silver.dev",
-   "location": "Remote — LATAM",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
-   "postedAt": "2026-12-15T13:44:34.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169226",
-   "title": "Senior Engineering Manager – Payments (100% Remote within Poland)",
-   "company": "Docplanner",
-   "location": "Remote — Poland",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169226-senior-engineering-manager-payments-100-remote-within-poland",
-   "postedAt": "2026-12-15T13:43:42.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169223",
-   "title": "Fuse - Forward Deployed Engineer, Business Optimization",
-   "company": "Silver.dev",
-   "location": "Remote — LATAM",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169223-fuse-forward-deployed-engineer-business-optimization",
-   "postedAt": "2026-12-15T13:43:33.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_software-mind-jobs-iso-senior-software-e",
    "title": "[ISO] Senior Software Engineer with AI experience (.NET+ React)",
    "company": "Software Mind",
@@ -21365,22 +21365,6 @@
    "url": "https://himalayas.app/companies/general-dynamics-mission-systems/jobs/software-engineer-remote",
    "postedAt": "2026-12-15T12:40:56.000Z",
    "expiresAt": "2027-02-13T12:40:56.000Z",
-   "live": true
-  },
-  {
-   "id": "live_RemoteOK_1139002",
-   "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
-   "company": "BrowserStack",
-   "location": "Asia",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Remote OK",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
-   "postedAt": "2026-12-15T12:20:22+00:00",
    "live": true
   },
   {
@@ -21447,54 +21431,6 @@
    "url": "https://himalayas.app/companies/prodware-netherlands/jobs/azure-infrastructure-cloud-administrator",
    "postedAt": "2026-12-15T08:44:01.000Z",
    "expiresAt": "2027-02-13T08:44:00.000Z",
-   "live": true
-  },
-  {
-   "id": "live_RemoteOK_1138991",
-   "title": "Senior Reliability Engineer, DGX Cloud",
-   "company": "NVIDIA",
-   "location": "US Only",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Remote OK",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991",
-   "postedAt": "2026-12-15T08:40:21+00:00",
-   "live": true
-  },
-  {
-   "id": "live_RemoteOK_1138990",
-   "title": "Senior Forward Deployed Engineer, Post-Training",
-   "company": "NVIDIA",
-   "location": "UK Only",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Remote OK",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
-   "postedAt": "2026-12-15T08:20:21+00:00",
-   "live": true
-  },
-  {
-   "id": "live_RemoteOK_1138989",
-   "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
-   "company": "BrowserStack",
-   "location": "Asia",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Remote OK",
-   "url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989",
-   "postedAt": "2026-12-15T08:00:22+00:00",
    "live": true
   },
   {
@@ -24689,6 +24625,42 @@
    "source": "Remote OK",
    "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
    "closedAt": "2026-12-20T05:15:09.314Z",
+   "reason": "No longer listed by Remote OK"
+  },
+  {
+   "id": "live_RemoteOK_1139002",
+   "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
+   "company": "BrowserStack",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
+   "closedAt": "2026-12-20T12:33:38.790Z",
+   "reason": "No longer listed by Remote OK"
+  },
+  {
+   "id": "live_RemoteOK_1138991",
+   "title": "Senior Reliability Engineer, DGX Cloud",
+   "company": "NVIDIA",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991",
+   "closedAt": "2026-12-20T12:33:38.790Z",
+   "reason": "No longer listed by Remote OK"
+  },
+  {
+   "id": "live_RemoteOK_1138990",
+   "title": "Senior Forward Deployed Engineer, Post-Training",
+   "company": "NVIDIA",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
+   "closedAt": "2026-12-20T12:33:38.790Z",
+   "reason": "No longer listed by Remote OK"
+  },
+  {
+   "id": "live_RemoteOK_1138989",
+   "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+   "company": "BrowserStack",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989",
+   "closedAt": "2026-12-20T12:33:38.790Z",
    "reason": "No longer listed by Remote OK"
   }
  ],
