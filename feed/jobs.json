@@ -1,23 +1,24 @@
 {
- "updatedAt": "2026-12-20T19:23:16.374Z",
+ "updatedAt": "2026-12-21T00:29:00.304Z",
  "refreshEveryHours": 3,
  "attribution": "Jobs from Remote OK (remoteok.com), Remotive (remotive.com), Arbeitnow (arbeitnow.com), Himalayas (himalayas.app) and Jobicy (jobicy.com). Each job links to its original listing.",
  "sources": {
   "Remote OK": {
    "status": "ok",
-   "fetchedAt": "2026-12-20T19:23:16.374Z",
-   "count": 33,
+   "fetchedAt": "2026-12-21T00:29:00.304Z",
+   "count": 34,
    "scanned": 99
   },
   "Remotive": {
-   "status": "ok",
+   "status": "reused",
    "fetchedAt": "2026-12-20T19:23:16.374Z",
-   "count": 20,
-   "scanned": 56
+   "count": 5,
+   "scanned": 56,
+   "note": "fetched at most every 5.5 h (source's request)"
   },
   "Arbeitnow": {
    "status": "ok",
-   "fetchedAt": "2026-12-20T19:23:16.374Z",
+   "fetchedAt": "2026-12-21T00:29:00.304Z",
    "count": 225,
    "scanned": 900
   },
@@ -29,13 +30,1506 @@
    "note": "fetched at most every 23 h (source's request)"
   },
   "Jobicy": {
-   "status": "ok",
+   "status": "reused",
    "fetchedAt": "2026-12-20T19:23:16.374Z",
-   "count": 225,
-   "scanned": 150
+   "count": 167,
+   "scanned": 150,
+   "note": "fetched at most every 5.5 h (source's request)"
   }
  },
  "jobs": [
+  {
+   "id": "live_Arbeitnow_engineering-lead-ts-react-nextjs-ai-100-",
+   "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+   "company": "notara GmbH",
+   "location": "Berlin (Remote)",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "React",
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+   "postedAt": "2026-12-20T23:00:41.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_junior-product-engineer-ts-react-nextjs-",
+   "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+   "company": "notara GmbH",
+   "location": "Berlin (Remote)",
+   "type": "Full-time",
+   "exp": "Junior",
+   "tech": [
+    "React",
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+   "postedAt": "2026-12-20T23:00:41.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_full-stack-entwickler-flutter-java-ki-ge",
+   "title": "Full-Stack Entwickler (m/w/d) – Flutter & Java | KI-getriebene Softwareentwicklung",
+   "company": "viatolea",
+   "location": "Nuremberg",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Java",
+    "Flutter"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/viatolea/full-stack-entwickler-flutter-java-ki-getriebene-softwareentwicklung-nuremberg-416811",
+   "postedAt": "2026-12-20T23:00:41.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_platform-architect-openshift-6-months-co",
+   "title": "Platform Architect (OpenShift)- 6 Months Contract",
+   "company": "Belmont Lavan Ltd",
+   "location": "Amsterdam, Netherlands",
+   "type": "Contract",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/platform-architect-openshift-6-months-contract-amsterdam-55260",
+   "postedAt": "2026-12-20T22:20:11.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_abm-operations-manager-ai-automation-lon",
+   "title": "ABM Operations Manager, AI & Automation",
+   "company": "Relex",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/relex/abm-operations-manager-ai-automation-london-248941",
+   "postedAt": "2026-12-20T21:55:16.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-research-engineer-scientist-reinfor",
+   "title": "Lead Research Engineer / Scientist, Reinforcement Learning",
+   "company": "Harvey",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/lead-research-engineer-scientist-reinforcement-learning-london-428943",
+   "postedAt": "2026-12-20T21:40:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-research-engineer-infrastructure-lo",
+   "title": "Lead Research Engineer, Infrastructure",
+   "company": "Harvey",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/lead-research-engineer-infrastructure-london-239845",
+   "postedAt": "2026-12-20T21:40:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-research-engineer-scientist-data-ev",
+   "title": "Lead Research Engineer / Scientist, Data & Evals",
+   "company": "Harvey",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/lead-research-engineer-scientist-data-evals-london-152063",
+   "postedAt": "2026-12-20T21:40:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_ai-engineer-berlin-87342",
+   "title": "AI Engineer (m/w/d)",
+   "company": "Presales Unleashed GmbH",
+   "location": "Berlin (Remote)",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342",
+   "postedAt": "2026-12-20T21:30:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_vo2-force-developpeurse-ia-ai-engineer-p",
+   "title": "[ VO2 FORCE ] - Développeur(se) IA / AI Engineer",
+   "company": "VO2 Group",
+   "location": "Paris, France",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-developpeurse-ia-ai-engineer-paris-france-487189",
+   "postedAt": "2026-12-20T21:07:49.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-software-engineer-tech-lead-real-",
+   "title": "Senior Software Engineer / Tech Lead (Real-time 3D UI)",
+   "company": "Gravis Robotics",
+   "location": "Zurich",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/senior-software-engineer-tech-lead-real-time-3d-ui-zurich-32909",
+   "postedAt": "2026-12-20T21:07:49.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_robot-foundation-models-engineer-vla-vlm",
+   "title": "Robot Foundation Models Engineer (VLA & VLM)",
+   "company": "Gravis Robotics",
+   "location": "Zurich",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/robot-foundation-models-engineer-vla-vlm-zurich-430374",
+   "postedAt": "2026-12-20T21:07:49.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_technical-sap-enterprise-architect-heide",
+   "title": "Technical SAP Enterprise Architect (w/m/d)",
+   "company": "Westernacher",
+   "location": "Heidelberg, Germany",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/westernacher/technical-sap-enterprise-architect-heidelberg-germany-349397",
+   "postedAt": "2026-12-20T21:07:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_solution-architect-sap-ewm-heidelberg-ge",
+   "title": "Solution Architect SAP EWM (m/f/d)",
+   "company": "Westernacher",
+   "location": "Heidelberg, Germany",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/westernacher/solution-architect-sap-ewm-heidelberg-germany-65030",
+   "postedAt": "2026-12-20T21:07:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-sap-master-data-management-consul",
+   "title": "Senior SAP Master Data Management Consultant (m/w/d)",
+   "company": "Westernacher",
+   "location": "Heidelberg, Germany",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/westernacher/senior-sap-master-data-management-consultant-heidelberg-germany-92620",
+   "postedAt": "2026-12-20T21:07:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_practice-director-sap-supply-chain-plann",
+   "title": "Practice Director (m/f/d) - SAP Supply Chain Planning",
+   "company": "Westernacher",
+   "location": "Heidelberg, Germany",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/westernacher/practice-director-sap-supply-chain-planning-heidelberg-germany-202647",
+   "postedAt": "2026-12-20T21:07:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-qa-engineer-uk-petersfield-440979",
+   "title": "Senior QA Engineer",
+   "company": "Keyloop",
+   "location": "UK (Petersfield)",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "QA"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/keyloop/senior-qa-engineer-uk-petersfield-440979",
+   "postedAt": "2026-12-20T21:07:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-site-reliability-engineer-london-",
+   "title": "Senior Site Reliability Engineer",
+   "company": "Prima",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/senior-site-reliability-engineer-london-347630",
+   "postedAt": "2026-12-20T21:07:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_devops-engineer-london-464191",
+   "title": "DevOps Engineer",
+   "company": "Prima",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "DevOps"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/devops-engineer-london-464191",
+   "postedAt": "2026-12-20T21:07:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_it-infrastructure-engineer-cambridge-hyb",
+   "title": "IT Infrastructure Engineer",
+   "company": "Frontier",
+   "location": "Cambridge / Hybrid",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier/it-infrastructure-engineer-cambridge-hybrid-196602",
+   "postedAt": "2026-12-20T21:07:47.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_full-stack-engineer-london-theodo-uk-102",
+   "title": "Full Stack Engineer - London - Theodo UK",
+   "company": "Theodo",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/theodo/full-stack-engineer-london-theodo-uk-102534",
+   "postedAt": "2026-12-20T21:07:47.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_cloud-engineer-london-theodo-uk-137262",
+   "title": "Cloud Engineer - London - Theodo UK",
+   "company": "Theodo",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/theodo/cloud-engineer-london-theodo-uk-137262",
+   "postedAt": "2026-12-20T21:07:47.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_it-system-engineer-paris-area-france-357",
+   "title": "IT System Engineer",
+   "company": "Contentsquare",
+   "location": "Paris Area, France",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/contentsquare/it-system-engineer-paris-area-france-357254",
+   "postedAt": "2026-12-20T21:07:47.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_security-engineer-eu-remote-germany-1372",
+   "title": "Security Engineer (EU Remote)",
+   "company": "Gurobioptimization",
+   "location": "Germany",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/gurobioptimization/security-engineer-eu-remote-germany-137267",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_tech-lead-google-cloud-cdi-paris-theodo-",
+   "title": "Tech Lead Google Cloud - CDI Paris - Theodo Data & IA",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "GCP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/tech-lead-google-cloud-cdi-paris-theodo-data-ia-440230",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_sre-devops-stage-de-fin-detudes-paris-th",
+   "title": "SRE / DevOps - Stage de fin d'études Paris - Theodo Cloud",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "DevOps"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/sre-devops-stage-de-fin-detudes-paris-theodo-cloud-343199",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_solution-architect-ai-modernisation-cdi-",
+   "title": "Solution Architect AI-Modernisation - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/solution-architect-ai-modernisation-cdi-paris-theodo-234317",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_solution-architect-cdi-paris-theodo-data",
+   "title": "Solution Architect - CDI Paris - Theodo Data & IA",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/solution-architect-cdi-paris-theodo-data-ia-330757",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-senior-cdi-p",
+   "title": "Software Engineer Fullstack Senior - CDI Paris - Theodo Fintech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-senior-cdi-paris-theodo-fintech-145692",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-secteur-publ",
+   "title": "Software Engineer Fullstack Secteur Public - CDI Paris - Theodo GovTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-secteur-public-cdi-paris-theodo-govtech-302906",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-experimente-",
+   "title": "Software Engineer Fullstack Expérimenté - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-experimente-cdi-paris-theodo-250733",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-ai-modernisa",
+   "title": "Software Engineer Fullstack AI-Modernisation - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-ai-modernisation-cdi-paris-theodo-310695",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-stage-de-fin",
+   "title": "Software Engineer Fullstack - Stage de fin d'études Paris - Theodo Retail",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-retail-228393",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-stage-de-fin",
+   "title": "Software Engineer Fullstack - Stage de fin d'études Paris - Theodo HealthTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-healthtech-85554",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-stage-de-fin",
+   "title": "Software Engineer Fullstack - Stage de fin d'études Paris - Theodo FinTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-fintech-441171",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-stage-de-fin",
+   "title": "Software Engineer Fullstack - Stage de fin d'études Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-203668",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-stage-de-fin",
+   "title": "Software Engineer Fullstack - Stage de fin d'études Paris - Secteur Public - Theodo GovTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-secteur-public-theodo-govtech-152467",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-cdi-paris-th",
+   "title": "Software Engineer Fullstack - CDI Paris - Theodo HealthTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-healthtech-131102",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-cdi-paris-th",
+   "title": "Software Engineer Fullstack - CDI Paris - Theodo FinTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-fintech-478738",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-cdi-paris-th",
+   "title": "Software Engineer Fullstack - CDI Paris - Theodo Extend",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-extend-291412",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-cdi-paris-th",
+   "title": "Software Engineer Fullstack - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-102443",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-cdi-paris-re",
+   "title": "Software Engineer Fullstack - CDI Paris - Retail - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-retail-theodo-108850",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-fullstack-cdi-paris-e-",
+   "title": "Software Engineer Fullstack - CDI Paris - E-commerce - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-e-commerce-theodo-446736",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_site-reliability-engineer-pole-run-cdi-p",
+   "title": "Site Reliability Engineer - Pôle Run - CDI Paris - Theodo Cloud",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/site-reliability-engineer-pole-run-cdi-paris-theodo-cloud-56397",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_product-manager-ai-cdi-paris-theodo-6112",
+   "title": "Product Manager AI - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-ai-cdi-paris-theodo-61124",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_product-manager-cdi-paris-theodo-ai-mode",
+   "title": "Product Manager - CDI Paris - Theodo AI-Modernisation",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-ai-modernisation-110880",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_principal-engineer-cdi-paris-theodo-fran",
+   "title": "Principal Engineer - CDI Paris - Theodo France",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/principal-engineer-cdi-paris-theodo-france-371402",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_principal-ai-engineer-cdi-paris-theodo-d",
+   "title": "Principal AI Engineer - CDI Paris - Theodo Data & IA",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/principal-ai-engineer-cdi-paris-theodo-data-ia-361895",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_manager-ai-advisory-cdi-paris-theodo-dat",
+   "title": "Manager AI Advisory - CDI Paris - Theodo Data & AI",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/manager-ai-advisory-cdi-paris-theodo-data-ai-326515",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_leantech-software-engineer-cdi-paris-the",
+   "title": "LeanTech Software Engineer - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/leantech-software-engineer-cdi-paris-theodo-71258",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-sre-devops-cdi-paris-theodo-cloud-4",
+   "title": "Lead SRE / DevOps - CDI Paris - Theodo Cloud",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "DevOps"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-sre-devops-cdi-paris-theodo-cloud-441164",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-software-engineer-cdi-paris-theodo-",
+   "title": "Lead Software Engineer - CDI Paris - Theodo Healthtech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-software-engineer-cdi-paris-theodo-healthtech-452452",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-software-engineer-cdi-paris-theodo-",
+   "title": "Lead Software Engineer - CDI Paris - Theodo Fintech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-software-engineer-cdi-paris-theodo-fintech-41343",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-software-engineer-cdi-paris-theodo-",
+   "title": "Lead Software Engineer - CDI Paris - Theodo AI-Modernisation",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-software-engineer-cdi-paris-theodo-ai-modernisation-311594",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-software-engineer-cdi-paris-theodo-",
+   "title": "Lead Software Engineer - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-software-engineer-cdi-paris-theodo-198410",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-product-manager-cdi-paris-theodo-ai",
+   "title": "Lead Product Manager - CDI Paris - Theodo AI-Modernization",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-product-manager-cdi-paris-theodo-ai-modernization-281361",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-fullstack-engineer-secteur-public-c",
+   "title": "Lead Fullstack Engineer - Secteur Public - CDI Paris - Theodo GovTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-fullstack-engineer-secteur-public-cdi-paris-theodo-govtech-102068",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-fullstack-engineer-cdi-paris-theodo",
+   "title": "Lead Fullstack Engineer - CDI Paris - Theodo AI-Modernisation",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-fullstack-engineer-cdi-paris-theodo-ai-modernisation-312774",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-fullstack-developer-secteur-public-",
+   "title": "Lead Fullstack Developer - Secteur Public - CDI Paris - Theodo GovTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-fullstack-developer-secteur-public-cdi-paris-theodo-govtech-268316",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-data-engineer-cdi-paris-theodo-data",
+   "title": "Lead Data Engineer - CDI Paris - Theodo Data & IA",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Data"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-data-engineer-cdi-paris-theodo-data-ia-343109",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_healthcare-software-engineer-fullstack-c",
+   "title": "Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/healthcare-software-engineer-fullstack-cdi-paris-theodo-healthtech-346113",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_healthcare-senior-software-engineer-full",
+   "title": "Healthcare Senior Software Engineer Fullstack - CDI Paris - Theodo HealthTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/healthcare-senior-software-engineer-fullstack-cdi-paris-theodo-healthtech-76660",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_fintech-engineering-manager-cdi-paris-th",
+   "title": "FinTech Engineering Manager - CDI Paris - Theodo FinTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/fintech-engineering-manager-cdi-paris-theodo-fintech-77187",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-manager-ai-modernisation-cdi",
+   "title": "Engineering Manager AI-Modernisation - CDI Paris - Theodo AI Build & Mod",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/engineering-manager-ai-modernisation-cdi-paris-theodo-ai-build-mod-488771",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-manager-architect-cdi-paris-",
+   "title": "Engineering Manager & Architect - CDI Paris - Theodo France",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/engineering-manager-architect-cdi-paris-theodo-france-494517",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-manager-secteur-public-cdi-p",
+   "title": "Engineering Manager - Secteur Public - CDI Paris - Theodo GovTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/engineering-manager-secteur-public-cdi-paris-theodo-govtech-499068",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-manager-cdi-paris-theodo-hea",
+   "title": "Engineering Manager - CDI Paris - Theodo HealthTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/engineering-manager-cdi-paris-theodo-healthtech-149989",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-manager-cdi-paris-theodo-fin",
+   "title": "Engineering Manager - CDI Paris - Theodo FinTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/engineering-manager-cdi-paris-theodo-fintech-369944",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-manager-cdi-paris-theodo-dat",
+   "title": "Engineering Manager - CDI Paris - Theodo Data & IA",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/engineering-manager-cdi-paris-theodo-data-ia-196693",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-manager-cdi-paris-theodo-clo",
+   "title": "Engineering Manager - CDI Paris - Theodo Cloud",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/engineering-manager-cdi-paris-theodo-cloud-147858",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-manager-cdi-paris-theodo-344",
+   "title": "Engineering Manager - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/engineering-manager-cdi-paris-theodo-344642",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_devops-engineer-cdi-paris-theodo-cloud-3",
+   "title": "DevOps Engineer - CDI Paris - Theodo Cloud",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "DevOps"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/devops-engineer-cdi-paris-theodo-cloud-397376",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_devops-cdi-paris-theodo-cloud-202437",
+   "title": "DevOps - CDI Paris - Theodo Cloud",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "DevOps"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/devops-cdi-paris-theodo-cloud-202437",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_developpeur-se-fullstack-cdi-paris-theod",
+   "title": "Développeur/se Fullstack - CDI Paris - Theodo GovTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/developpeur-se-fullstack-cdi-paris-theodo-govtech-199969",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_cto-cdi-paris-theodo-data-ia-385423",
+   "title": "CTO - CDI Paris - Theodo Data & IA",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/cto-cdi-paris-theodo-data-ia-385423",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_consultant-senior-ai-advisory-cdi-paris-",
+   "title": "Consultant Senior AI Advisory - CDI Paris - Theodo Data & AI",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/consultant-senior-ai-advisory-cdi-paris-theodo-data-ai-186130",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_cloud-engineer-cdi-paris-theodo-cloud-39",
+   "title": "Cloud Engineer - CDI Paris - Theodo Cloud",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/cloud-engineer-cdi-paris-theodo-cloud-395112",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_candidature-spontanee-theodo-data-ai-par",
+   "title": "Candidature spontanée - Theodo Data & AI",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/candidature-spontanee-theodo-data-ai-paris-374688",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_ai-native-software-engineer-cdi-paris-th",
+   "title": "AI-Native Software Engineer - CDI Paris - Theodo Healthtech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/ai-native-software-engineer-cdi-paris-theodo-healthtech-477031",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_ai-native-software-engineer-cdi-paris-th",
+   "title": "AI-Native Software Engineer - CDI Paris - Theodo Fintech",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/ai-native-software-engineer-cdi-paris-theodo-fintech-140380",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_ai-native-software-engineer-cdi-paris-th",
+   "title": "AI-Native Software Engineer - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/ai-native-software-engineer-cdi-paris-theodo-323950",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_ai-powered-tech-lead-cdi-paris-theodo-10",
+   "title": "AI Powered Tech Lead - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/ai-powered-tech-lead-cdi-paris-theodo-10179",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_ai-engineer-cdi-paris-theodo-data-ai-322",
+   "title": "AI Engineer - CDI Paris - Theodo Data & AI",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/ai-engineer-cdi-paris-theodo-data-ai-322196",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_ai-enabling-manager-cdi-paris-theodo-dat",
+   "title": "AI Enabling Manager - CDI Paris - Theodo Data & AI",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/ai-enabling-manager-cdi-paris-theodo-data-ai-27755",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_ai-architect-cdi-paris-theodo-408292",
+   "title": "AI Architect - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/ai-architect-cdi-paris-theodo-408292",
+   "postedAt": "2026-12-20T21:07:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_backend-developer-java-spring-boot-aws-i",
+   "title": "Backend Developer (Java/Spring Boot, AWS) – Internal (m/f/d) | Munich | Hybrid",
+   "company": "Netlight",
+   "location": "Munich",
+   "type": "Internship",
+   "exp": "Mid",
+   "tech": [
+    "Java",
+    "AWS"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/netlight/backend-developer-java-spring-boot-aws-internal-munich-hybrid-218480",
+   "postedAt": "2026-12-20T21:07:44.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-software-engineer-toulouse-toulou",
+   "title": "Senior Software Engineer - Toulouse",
+   "company": "Swile",
+   "location": "Toulouse, France",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/swile/senior-software-engineer-toulouse-toulouse-france-114660",
+   "postedAt": "2026-12-20T21:07:44.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-software-engineer-paris-paris-fra",
+   "title": "Senior Software Engineer - Paris",
+   "company": "Swile",
+   "location": "Paris, France",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/swile/senior-software-engineer-paris-paris-france-481396",
+   "postedAt": "2026-12-20T21:07:44.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-software-engineer-montpellier-mon",
+   "title": "Senior Software Engineer - Montpellier",
+   "company": "Swile",
+   "location": "Montpellier, France",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/swile/senior-software-engineer-montpellier-montpellier-france-29844",
+   "postedAt": "2026-12-20T21:07:44.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-salesforce-developer-paris-paris-",
+   "title": "Senior Salesforce Developer - Paris",
+   "company": "Swile",
+   "location": "Paris, France",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Salesforce"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/swile/senior-salesforce-developer-paris-paris-france-153668",
+   "postedAt": "2026-12-20T21:07:44.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-salesforce-developer-montpellier-",
+   "title": "Senior Salesforce Developer - Montpellier",
+   "company": "Swile",
+   "location": "Montpellier, France",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Salesforce"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/swile/senior-salesforce-developer-montpellier-montpellier-france-248159",
+   "postedAt": "2026-12-20T21:07:44.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-manager-montpellier-france-5",
+   "title": "Engineering Manager",
+   "company": "Swile",
+   "location": "Montpellier, France",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/swile/engineering-manager-montpellier-france-54643",
+   "postedAt": "2026-12-20T21:07:44.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-director-montpellier-france-",
+   "title": "Engineering Director",
+   "company": "Swile",
+   "location": "Montpellier, France",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/swile/engineering-director-montpellier-france-86689",
+   "postedAt": "2026-12-20T21:07:44.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_business-information-security-officer-bi",
+   "title": "Business Information Security Officer (a)",
+   "company": "cyberunity AG",
+   "location": "Zürich (Remote)",
+   "type": "Contract",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
+   "postedAt": "2026-12-20T20:17:20.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_principal-d365-fo-solution-architect-lon",
+   "title": "Principal D365 F&O Solution Architect",
+   "company": "84674Th44Metrea9999",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/84674th44metrea9999/principal-d365-fo-solution-architect-london-254800",
+   "postedAt": "2026-12-20T18:55:23.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_product-engineer-london-429607",
+   "title": "Product Engineer",
+   "company": "Lupa Pets",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/lupa-pets/product-engineer-london-429607",
+   "postedAt": "2026-12-20T18:40:15.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-sre-villeneuve-dascq-277786",
+   "title": "Senior SRE",
+   "company": "Kestra Technologies",
+   "location": "Europe",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/kestra-technologies/senior-sre-villeneuve-dascq-277786",
+   "postedAt": "2026-12-20T18:40:15.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-physical-reasoning-zur",
+   "title": "Software Engineer - Physical Reasoning",
+   "company": "Flink",
+   "location": "Zürich",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-physical-reasoning-zurich-245519",
+   "postedAt": "2026-12-20T18:40:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_lead-plant-robotics-engineer-germany-392",
+   "title": "Lead Plant Robotics Engineer (m/f/d)",
+   "company": "Stealthrocketrystartup",
+   "location": "Germany",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/lead-plant-robotics-engineer-germany-392426",
+   "postedAt": "2026-12-20T18:40:13.000Z",
+   "live": true
+  },
   {
    "id": "live_Arbeitnow_head-of-product-security-a-zurich-276757",
    "title": "Head of Industrial Product Security (a)",
@@ -843,6 +2337,22 @@
    "live": true
   },
   {
+   "id": "live_Arbeitnow_remote-engineering-manager-sscs-supply-c",
+   "title": "Engineering Manager, SSCS: Supply Chain",
+   "company": "gitlab",
+   "location": "Remote (Remote)",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
+   "postedAt": "2026-12-20T06:55:20.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_security-engineer-appsec-and-iam-451719",
    "title": "Security Engineer - AppSec and IAM",
    "company": "shifttechnology",
@@ -856,22 +2366,6 @@
    "salary": "",
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/security-engineer-appsec-and-iam-451719",
-   "postedAt": "2026-12-20T06:55:20.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-engineering-manager-sscs-supply-c",
-   "title": "Engineering Manager, SSCS: Supply Chain",
-   "company": "gitlab",
-   "location": "Remote (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
    "postedAt": "2026-12-20T06:55:20.000Z",
    "live": true
   },
@@ -2658,6 +4152,40 @@
    "live": true
   },
   {
+   "id": "live_RemoteOK_1139295",
+   "title": "Senior Engineering Manager, GitLab Delivery",
+   "company": "GitLab",
+   "location": "North America",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
+   "postedAt": "2026-12-20T00:20:06+00:00",
+   "live": true
+  },
+  {
+   "id": "live_RemoteOK_1139294",
+   "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+   "company": "GitLab",
+   "location": "North America",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Python",
+    "AI/ML",
+    "Security"
+   ],
+   "salary": "",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+   "postedAt": "2026-12-20T00:00:08+00:00",
+   "live": true
+  },
+  {
    "id": "live_Himalayas_vmg-health-jobs-full-stack-developer",
    "title": "Full-Stack Developer",
    "company": "Vmg-Health",
@@ -2835,22 +4363,6 @@
    "url": "https://himalayas.app/companies/lyncas/jobs/desenvolvedor-a-fullstack-java-react-senior",
    "postedAt": "2026-12-19T23:42:01.000Z",
    "expiresAt": "2027-02-17T23:42:00.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_business-information-security-officer-bi",
-   "title": "Business Information Security Officer (a)",
-   "company": "cyberunity AG",
-   "location": "Zürich (Remote)",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
-   "postedAt": "2026-12-19T23:02:25.000Z",
    "live": true
   },
   {
@@ -6820,20 +8332,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_solutions-architect-emea-london-339301",
-   "title": "Solutions Architect, EMEA",
-   "company": "Exa",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/exa/solutions-architect-emea-london-339301",
-   "postedAt": "2026-12-19T12:40:13.000Z",
-   "live": true
-  },
-  {
    "id": "live_RemoteOK_1139284",
    "title": "Pre-Sales Legal Engineer - GLLF",
    "company": "Thomson Reuters",
@@ -6861,36 +8359,6 @@
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/170036-senior-software-engineer-education",
    "postedAt": "2026-12-19T12:37:58.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-cloud-engineer-azure-ratingen-600",
-   "title": "Senior Cloud Engineer Azure (m/w/d)",
-   "company": "HyPlus Technology GmbH",
-   "location": "Ratingen, Nordrhein-Westfalen, Germany",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Azure"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-cloud-engineer-azure-ratingen-60083",
-   "postedAt": "2026-12-19T12:31:27.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_manager-cto-office-amsterdam-433172",
-   "title": "Manager CTO Office",
-   "company": "Athora Netherlands",
-   "location": "Amsterdam, Noord-Holland, Nederland",
-   "type": "Contract",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/manager-cto-office-amsterdam-433172",
-   "postedAt": "2026-12-19T12:31:24.000Z",
    "live": true
   },
   {
@@ -7040,184 +8508,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_site-reliability-engineer-linux-systems-",
-   "title": "Site Reliability Engineer / Linux Systems Engineer",
-   "company": "Intetics 2",
-   "location": "Strasbourg, France",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/site-reliability-engineer-linux-systems-engineer-strasbourg-175835",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-nlp-generative-ai-engineer-englis",
-   "title": "NLP / Generative AI Engineer (English and French)",
-   "company": "Intetics 2",
-   "location": "France (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-nlp-generative-ai-engineer-english-and-french-france-150455",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-mlops-engineer-english-and-french",
-   "title": "MLOps Engineer (English and French)",
-   "company": "Intetics 2",
-   "location": "France (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-mlops-engineer-english-and-french-france-212715",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-ml-engineer-ai-architect-english-",
-   "title": "ML Engineer / AI Architect (English and French)",
-   "company": "Intetics 2",
-   "location": "France (Remote)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-ml-engineer-ai-architect-english-and-french-france-265061",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-frontend-developer-data-visualisa",
-   "title": "Frontend Developer (Data Visualisation) (English and French)",
-   "company": "Intetics 2",
-   "location": "France (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-data-scientist-ai-ml-english-and-",
-   "title": "Data Scientist (AI/ML) (English and French)",
-   "company": "Intetics 2",
-   "location": "France (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-ai-ml-english-and-french-france-491861",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-data-scientist-france-324287",
-   "title": "Data Scientist",
-   "company": "Intetics 2",
-   "location": "France (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-france-324287",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-data-engineer-english-and-french-",
-   "title": "Data Engineer (English and French)",
-   "company": "Intetics 2",
-   "location": "France (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Data"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-english-and-french-france-193717",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-data-architect-english-and-french",
-   "title": "Data Architect (English and French)",
-   "company": "Intetics 2",
-   "location": "France (Remote)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-english-and-french-france-496125",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-bi-architect-analytics-solution-a",
-   "title": "BI Architect / Analytics Solution Architect",
-   "company": "Intetics 2",
-   "location": "France (Remote)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-bi-architect-analytics-solution-architect-france-324006",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-analytics-engineer-bi-developer-e",
-   "title": "Analytics Engineer / BI Developer (English and French)",
-   "company": "Intetics 2",
-   "location": "France (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-analytics-engineer-bi-developer-english-and-french-france-39376",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-ai-ethics-responsible-ai-expert-e",
-   "title": "AI Ethics / Responsible AI Expert (English and French)",
-   "company": "Intetics 2",
-   "location": "France (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-ai-ethics-responsible-ai-expert-english-and-french-france-363340",
-   "postedAt": "2026-12-19T11:20:08.000Z",
-   "live": true
-  },
-  {
    "id": "live_RemoteOK_1139280",
    "title": "Azure Cloud Engineer I",
    "company": "Rackspace",
@@ -7286,190 +8576,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_senior-product-manager-search-infrastruc",
-   "title": "Senior Product Manager, Search Infrastructure",
-   "company": "Tavily",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/tavily/senior-product-manager-search-infrastructure-london-244745",
-   "postedAt": "2026-12-19T09:55:14.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-solutions-sales-engineer-london-2",
-   "title": "Senior Solutions/Sales Engineer",
-   "company": "Staffbase",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/staffbase/senior-solutions-sales-engineer-london-284266",
-   "postedAt": "2026-12-19T09:55:14.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_software-engineer-ml-infrastructure-lond",
-   "title": "Software Engineer - ML Infrastructure",
-   "company": "Epicgames",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/software-engineer-ml-infrastructure-london-271654",
-   "postedAt": "2026-12-19T09:55:14.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_ml-engineer-memory-london-150512",
-   "title": "ML Engineer, Memory",
-   "company": "Epicgames",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/ml-engineer-memory-london-150512",
-   "postedAt": "2026-12-19T09:55:13.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_ml-engineer-london-131855",
-   "title": "ML Engineer",
-   "company": "Epicgames",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/ml-engineer-london-131855",
-   "postedAt": "2026-12-19T09:55:13.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_junior-technical-onboarding-engineer-ai-",
-   "title": "Junior Technical Onboarding Engineer – AI Phone Assistant (x/f/m)",
-   "company": "Doctolib",
-   "location": "Berlin",
-   "type": "Full-time",
-   "exp": "Junior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/doctolib/junior-technical-onboarding-engineer-ai-phone-assistant-berlin-300284",
-   "postedAt": "2026-12-19T09:40:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_business-developer-amiens-219636",
-   "title": "Business Developer - Amiens (x/f/m)",
-   "company": "Doctolib",
-   "location": "Amiens",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/business-developer-amiens-219636",
-   "postedAt": "2026-12-19T09:40:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_product-engineer-cards-london-356440",
-   "title": "Product Engineer, Cards",
-   "company": "Evervault",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/evervault/product-engineer-cards-london-356440",
-   "postedAt": "2026-12-19T09:40:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-full-stack-engineer-credit-cards-",
-   "title": "Senior Full-Stack Engineer - Credit Cards",
-   "company": "iwoca",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/senior-full-stack-engineer-credit-cards-london-84371",
-   "postedAt": "2026-12-19T09:40:14.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_sales-engineer-nyon-338630",
-   "title": "Sales Engineer",
-   "company": "Eh Energy",
-   "location": "Nyon",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/sales-engineer-nyon-338630",
-   "postedAt": "2026-12-19T09:40:13.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-business-systems-engineer-united-",
-   "title": "Senior Business Systems Engineer",
-   "company": "Volta",
-   "location": "United Kingdom - London (Hybrid)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/senior-business-systems-engineer-united-kingdom-london-hybrid-191774",
-   "postedAt": "2026-12-19T09:40:13.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_working-student-sap-coc-regensburg-45834",
-   "title": "Working student SAP CoC (m/f/d)",
-   "company": "SGB-SMIT Group",
-   "location": "Regensburg, Bayern, Germany",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/sgb-smit-group/working-student-sap-coc-regensburg-458348",
-   "postedAt": "2026-12-19T09:31:42.000Z",
-   "live": true
-  },
-  {
    "id": "live_RemoteOK_1139269",
    "title": "AI Solutions Specialist Editor",
    "company": "Thomson Reuters",
@@ -7483,36 +8589,6 @@
    "source": "Remote OK",
    "url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269",
    "postedAt": "2026-12-19T08:00:08+00:00",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-machine-learning-scientist-viator",
-   "title": "Senior Machine Learning Scientist (Viator)",
-   "company": "tripadvisor",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/tripadvisor/senior-machine-learning-scientist-viator-london-171740",
-   "postedAt": "2026-12-19T06:55:21.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_engineering-director-eu-cardiff-424690",
-   "title": "Engineering Director, EU",
-   "company": "Monzo",
-   "location": "Cardiff",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/engineering-director-eu-cardiff-424690",
-   "postedAt": "2026-12-19T06:55:21.000Z",
    "live": true
   },
   {
@@ -7549,196 +8625,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_remote-staff-engineer-voyagu-103794",
-   "title": "Staff Engineer | Voyagu",
-   "company": "Hirehire",
-   "location": "Remote (Remote)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/hirehire/remote-staff-engineer-voyagu-103794",
-   "postedAt": "2026-12-19T06:40:28.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_forward-deployed-engineer-munich-3086",
-   "title": "Forward Deployed Engineer",
-   "company": "Sanovio",
-   "location": "Munich",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/sanovio/forward-deployed-engineer-munich-3086",
-   "postedAt": "2026-12-19T06:40:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_head-of-infrastructure-gpu-fleet-berlin-",
-   "title": "Head of Infrastructure (GPU Fleet)",
-   "company": "Lyceum",
-   "location": "Berlin",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Node.js"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/lyceum/head-of-infrastructure-gpu-fleet-berlin-10962",
-   "postedAt": "2026-12-19T06:40:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-senior-developer-machine-identity",
-   "title": "Senior Developer, Machine Identity",
-   "company": "1Password",
-   "location": "Remote (United States | United Kingdom | Canada)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/1password/remote-senior-developer-machine-identity-97817",
-   "postedAt": "2026-12-19T06:40:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-backend-engineer-amsterdam-288702",
-   "title": "Senior Backend Engineer",
-   "company": "Tebi",
-   "location": "Amsterdam",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/tebi/senior-backend-engineer-amsterdam-288702",
-   "postedAt": "2026-12-19T06:40:12.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-sales-engineer-emea-439093",
-   "title": "Sales Engineer (EMEA)",
-   "company": "Constructor",
-   "location": "Remote (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
-   "postedAt": "2026-12-19T06:40:12.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-machine-learning-engineer-ranking",
-   "title": "Machine Learning Engineer: Ranking & Personalization",
-   "company": "Constructor",
-   "location": "Remote (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-machine-learning-engineer-ranking-personalization-263238",
-   "postedAt": "2026-12-19T06:40:12.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_intern-solution-management-ai-emerging-t",
-   "title": "Intern (m/f/d) Solution Management - AI & Emerging Technologies",
-   "company": "Primion Technology GmbH",
-   "location": "Berlin, Berlin, Germany",
-   "type": "Contract",
-   "exp": "Junior",
-   "tech": [
-    "AI/ML",
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/intern-solution-management-ai-emerging-technologies-berlin-268111",
-   "postedAt": "2026-12-19T06:31:44.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-senior-sap-is-u-abap-application-",
-   "title": "Senior SAP IS-U ABAP Application Developer - Produktentwicklung (m/w/d)",
-   "company": "Natuvion GmbH",
-   "location": "Remote job (Remote)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032",
-   "postedAt": "2026-12-19T06:31:43.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-senior-sap-fi-co-abap-application",
-   "title": "Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)",
-   "company": "Natuvion GmbH",
-   "location": "Remote job (Remote)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-fi-co-abap-application-developer-produktentwicklung-berlin-26375",
-   "postedAt": "2026-12-19T06:31:43.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_lead-senior-it-auditor-ai-cyber-and-it-o",
-   "title": "Lead Senior IT Auditor | AI, Cyber and IT-Operational Risk",
-   "company": "coni+partner AG",
-   "location": "Zürich",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML",
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/lead-senior-it-auditor-ai-cyber-and-it-operational-risk-zurich-268716",
-   "postedAt": "2026-12-19T06:30:45.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-cloud-devops-engineer-zurich-1359",
-   "title": "Senior Cloud & DevOps Engineer",
-   "company": "Crypto Finance",
-   "location": "Zürich, Switzerland",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "DevOps"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/crypto-finance/senior-cloud-devops-engineer-zurich-135938",
-   "postedAt": "2026-12-19T06:20:10.000Z",
-   "live": true
-  },
-  {
    "id": "live_Jobicy_169939",
    "title": "Data Scientist, Corporate",
    "company": "YipitData",
@@ -7769,411 +8655,6 @@
    "url": "https://himalayas.app/companies/premiersoft/jobs/desenvolvedor-flutter-senior-remoto",
    "postedAt": "2026-12-19T04:08:50.000Z",
    "expiresAt": "2027-02-17T04:08:50.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_freelance-brand-designer-ai-training-468",
-   "title": "Freelance Brand Designer – AI Training",
-   "company": "Humansignal",
-   "location": "Remote",
-   "type": "Freelance",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/humansignal/freelance-brand-designer-ai-training-468142",
-   "postedAt": "2026-12-19T03:55:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-forward-deployed-engineer-digital",
-   "title": "Senior Forward-Deployed Engineer, Digital & AI Sovereignty",
-   "company": "Tailscale",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/tailscale/senior-forward-deployed-engineer-digital-ai-sovereignty-171841",
-   "postedAt": "2026-12-19T03:55:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_manager-i-engineering-runtime-security-s",
-   "title": "Manager I, Engineering – Runtime Security Sensor",
-   "company": "Datadog",
-   "location": "Paris",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/datadog/manager-i-engineering-runtime-security-sensor-paris-165428",
-   "postedAt": "2026-12-19T03:55:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_manager-i-engineering-error-tracking-par",
-   "title": "Manager I, Engineering - Error Tracking",
-   "company": "Datadog",
-   "location": "Paris",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/datadog/manager-i-engineering-error-tracking-paris-5070",
-   "postedAt": "2026-12-19T03:55:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_solutions-architect-germany-berlin-33555",
-   "title": "Solutions Architect - Germany",
-   "company": "Clickhouse",
-   "location": "Germany",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/clickhouse/solutions-architect-germany-berlin-335552",
-   "postedAt": "2026-12-19T03:40:23.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_langfuse-senior-cloud-infra-engineer-ber",
-   "title": "Langfuse - Senior Cloud Infra Engineer",
-   "company": "Clickhouse",
-   "location": "Germany",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/clickhouse/langfuse-senior-cloud-infra-engineer-berlin-208157",
-   "postedAt": "2026-12-19T03:40:22.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_cloud-qa-engineer-amsterdam-421894",
-   "title": "Cloud QA Engineer",
-   "company": "Clickhouse",
-   "location": "The Netherlands",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AWS",
-    "Azure",
-    "GCP",
-    "QA"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894",
-   "postedAt": "2026-12-19T03:40:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_engineering-manager-clickpipes-platform-",
-   "title": "Engineering Manager - ClickPipes Platform",
-   "company": "Clickhouse",
-   "location": "The Netherlands",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/clickhouse/engineering-manager-clickpipes-platform-amsterdam-100859",
-   "postedAt": "2026-12-19T03:40:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_solutions-architect-netherlands-amsterda",
-   "title": "Solutions Architect - Netherlands",
-   "company": "Clickhouse",
-   "location": "The Netherlands",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/clickhouse/solutions-architect-netherlands-amsterdam-213959",
-   "postedAt": "2026-12-19T03:40:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_solutions-architect-france-paris-269727",
-   "title": "Solutions Architect - France",
-   "company": "Clickhouse",
-   "location": "France",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/clickhouse/solutions-architect-france-paris-269727",
-   "postedAt": "2026-12-19T03:40:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_field-sales-engineer-automotive-oem-tier",
-   "title": "Field Sales Engineer, Automotive OEM & Tier1 (m/w/d)",
-   "company": "Distance Technologies",
-   "location": "Munich, Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/distance-technologies/field-sales-engineer-automotive-oem-tier1-munich-364857",
-   "postedAt": "2026-12-19T03:40:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_platform-partner-manager-amsterdam-23563",
-   "title": "Platform Partner Manager",
-   "company": "Mollie",
-   "location": "Amsterdam",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/mollie/platform-partner-manager-amsterdam-23563",
-   "postedAt": "2026-12-19T03:40:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_systems-engineer-mbse-munich-479685",
-   "title": "Systems Engineer (MBSE)",
-   "company": "The Exploration Company",
-   "location": "Munich, Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/systems-engineer-mbse-munich-479685",
-   "postedAt": "2026-12-19T03:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-mait-electrical-and-test-engineer",
-   "title": "Senior MAIT Electrical and Test Engineer",
-   "company": "The Exploration Company",
-   "location": "Munich, Germany",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-mait-electrical-and-test-engineer-munich-375600",
-   "postedAt": "2026-12-19T03:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_mait-electrical-and-test-engineer-munich",
-   "title": "MAIT Electrical and Test Engineer",
-   "company": "The Exploration Company",
-   "location": "Munich, Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mait-electrical-and-test-engineer-munich-50481",
-   "postedAt": "2026-12-19T03:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_cad-design-engineer-munich-314704",
-   "title": "CAD Design Engineer",
-   "company": "The Exploration Company",
-   "location": "Munich, Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-munich-314704",
-   "postedAt": "2026-12-19T03:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_cad-design-engineer-thermal-control-syst",
-   "title": "CAD Design Engineer -Thermal Control System",
-   "company": "The Exploration Company",
-   "location": "Munich, Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-thermal-control-system-munich-302333",
-   "postedAt": "2026-12-19T03:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-system-engineer-isos-host-munich-",
-   "title": "Senior System Engineer (ISOS Host)",
-   "company": "The Exploration Company",
-   "location": "Munich, Germany",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-system-engineer-isos-host-munich-394463",
-   "postedAt": "2026-12-19T03:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-full-stack-engineer-bordeaux-3376",
-   "title": "Senior Full Stack Engineer",
-   "company": "The Exploration Company",
-   "location": "Bordeaux, France",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-full-stack-engineer-bordeaux-337649",
-   "postedAt": "2026-12-19T03:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_principal-engineer-platform-london-36565",
-   "title": "Principal Engineer - Platform",
-   "company": "Neko Health",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/neko-health/principal-engineer-platform-london-365655",
-   "postedAt": "2026-12-19T03:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_ait-mechanical-engineer-lunar-lander-bor",
-   "title": "AIT Mechanical Engineer (Lunar Lander)",
-   "company": "The Exploration Company",
-   "location": "Bordeaux, France",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/ait-mechanical-engineer-lunar-lander-bordeaux-491773",
-   "postedAt": "2026-12-19T03:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_principal-propulsion-engineer-norfolk-27",
-   "title": "Principal Propulsion Engineer",
-   "company": "Cambridge Aerospace",
-   "location": "Norfolk",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/principal-propulsion-engineer-norfolk-276611",
-   "postedAt": "2026-12-19T03:40:14.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_test-engineer-rocket-propulsion-norfolk-",
-   "title": "Test Engineer (Rocket Propulsion)",
-   "company": "Cambridge Aerospace",
-   "location": "Norfolk",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/test-engineer-rocket-propulsion-norfolk-469871",
-   "postedAt": "2026-12-19T03:40:14.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-propulsion-performance-engineer-m",
-   "title": "Senior Propulsion & Performance Engineer (m/f/d)",
-   "company": "TYTAN Technologies GmbH",
-   "location": "Munich, Bayern, Germany",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-propulsion-performance-engineer-munich-488662",
-   "postedAt": "2026-12-19T03:31:26.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-software-engineer-developer-infra",
-   "title": "Senior Software Engineer - Developer Infrastructure (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-software-engineer-developer-infrastructure-gilching-342071",
-   "postedAt": "2026-12-19T03:31:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-flight-control-law-engineer-gilch",
-   "title": "Senior Flight Control Law Engineer (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-flight-control-law-engineer-gilching-256085",
-   "postedAt": "2026-12-19T03:31:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_microsoft-cloud-infrastructure-architect",
-   "title": "Microsoft Cloud & Infrastructure Architect",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Zurich, Zürich, Switzerland",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "DevOps"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-240408",
-   "postedAt": "2026-12-19T03:31:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_test-engineer-fur-automatisiertes-testin",
-   "title": "Test Engineer für automatisiertes Testing - Digital Key (m/w/d) in Ingolstadt",
-   "company": "Technica Engineering GmbH",
-   "location": "Gaimersheim, Bayern, Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/technica-engineering-gmbh/test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
-   "postedAt": "2026-12-19T03:31:20.000Z",
    "live": true
   },
   {
@@ -8222,48 +8703,6 @@
    "url": "https://himalayas.app/companies/american-systems/jobs/salesforce-enterprise-architect-modernization-lead",
    "postedAt": "2026-12-19T03:10:57.000Z",
    "expiresAt": "2027-02-17T03:10:55.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_solution-architect-frankfurt-dusseldorf-",
-   "title": "Solution Architect (d/f/m)",
-   "company": "Vivenu",
-   "location": "Frankfurt/Düsseldorf",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/vivenu/solution-architect-frankfurt-dusseldorf-335609",
-   "postedAt": "2026-12-19T03:06:56.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-software-engineer-reporting-ia-f-",
-   "title": "Senior Software Engineer – Reporting & IA (F/H)",
-   "company": "Agicap",
-   "location": "Lyon 🇫🇷",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/agicap/senior-software-engineer-reporting-ia-f-h-lyon-307514",
-   "postedAt": "2026-12-19T03:06:51.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_reliability-engineer-zurich-241832",
-   "title": "Reliability Engineer",
-   "company": "Wingtra 2",
-   "location": "Zürich",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/reliability-engineer-zurich-241832",
-   "postedAt": "2026-12-19T03:06:50.000Z",
    "live": true
   },
   {
@@ -8922,119 +9361,6 @@
    "url": "https://himalayas.app/companies/switch-software/jobs/data-scientist-ml-engineer-argentina-uruguay",
    "postedAt": "2026-12-19T01:25:48.000Z",
    "expiresAt": "2027-02-17T01:25:48.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-devops-engineer-271702",
-   "title": "Senior DevOps Engineer",
-   "company": "Duettoresearch",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AWS",
-    "DevOps"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/duettoresearch/senior-devops-engineer-271702",
-   "postedAt": "2026-12-19T00:55:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_solution-engineer-vehicle-os-stuttgart-3",
-   "title": "Solution Engineer - Vehicle OS",
-   "company": "Applied",
-   "location": "Stuttgart",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/applied/solution-engineer-vehicle-os-stuttgart-308295",
-   "postedAt": "2026-12-19T00:40:22.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-ml-engineer-agents-berlin-392501",
-   "title": "Senior ML Engineer - Agents (m/f/d)",
-   "company": "Voize",
-   "location": "Berlin",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-ml-engineer-agents-berlin-392501",
-   "postedAt": "2026-12-19T00:40:21.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_freelance-senior-backend-engineer-kotlin",
-   "title": "Freelance Senior Backend Engineer - Kotlin (m/f/d)",
-   "company": "Voize",
-   "location": "Berlin",
-   "type": "Freelance",
-   "exp": "Senior",
-   "tech": [
-    "Android"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/voize/freelance-senior-backend-engineer-kotlin-berlin-290564",
-   "postedAt": "2026-12-19T00:40:21.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-underwriter-cyber-insurance-amste",
-   "title": "(Senior) Underwriter (m/f/x) Cyber Insurance",
-   "company": "Eye Security",
-   "location": "Netherlands",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/eye-security/senior-underwriter-cyber-insurance-amsterdam-6621",
-   "postedAt": "2026-12-19T00:40:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_ai-scientist-rsi-paris-156117",
-   "title": "AI Scientist, RSI",
-   "company": "Mistral.ai",
-   "location": "Paris",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-rsi-paris-156117",
-   "postedAt": "2026-12-19T00:40:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_site-reliability-engineer-fleet-health-d",
-   "title": "Site Reliability Engineer, Fleet Health & Delivery",
-   "company": "Mistral.ai",
-   "location": "Paris",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/site-reliability-engineer-fleet-health-delivery-paris-443742",
-   "postedAt": "2026-12-19T00:40:16.000Z",
    "live": true
   },
   {
@@ -10723,23 +11049,6 @@
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/169757-lead-applied-data-scientist",
    "postedAt": "2026-12-18T12:23:00.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_gitlab-com-jobs-senior-engineering-manag",
-   "title": "Senior Engineering Manager, GitLab Delivery",
-   "company": "GitLab",
-   "location": "Remote — Canada, United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "DevOps"
-   ],
-   "salary": "$168K–$238K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/gitlab-com/jobs/senior-engineering-manager-gitlab-delivery",
-   "postedAt": "2026-12-18T12:22:41.000Z",
-   "expiresAt": "2027-02-16T12:22:40.000Z",
    "live": true
   },
   {
@@ -20040,22 +20349,6 @@
    "live": true
   },
   {
-   "id": "live_RemoteOK_1139021",
-   "title": "Senior Sales Engineer - Ohio",
-   "company": "Saviynt",
-   "location": "US Only",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "$180K–$210K",
-   "source": "Remote OK",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
-   "postedAt": "2026-12-16T01:20:07+00:00",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_flexq-jobs-contract-full-stack-engineer-",
    "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
    "company": "FlexQ",
@@ -24515,6 +24808,15 @@
    "source": "Remote OK",
    "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
    "closedAt": "2026-12-20T19:23:16.374Z",
+   "reason": "No longer listed by Remote OK"
+  },
+  {
+   "id": "live_RemoteOK_1139021",
+   "title": "Senior Sales Engineer - Ohio",
+   "company": "Saviynt",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
+   "closedAt": "2026-12-21T00:29:00.304Z",
    "reason": "No longer listed by Remote OK"
   }
  ],
