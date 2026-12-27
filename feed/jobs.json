@@ -1,40 +1,1287 @@
 {
- "updatedAt": "2026-12-27T13:33:40.187Z",
+ "updatedAt": "2026-12-27T19:51:30.397Z",
  "refreshEveryHours": 3,
  "attribution": "Jobs from Remote OK (remoteok.com), Remotive (remotive.com), Arbeitnow (arbeitnow.com), Himalayas (himalayas.app) and Jobicy (jobicy.com). Each job links to its original listing.",
  "sources": {
   "Remote OK": {
    "status": "ok",
-   "fetchedAt": "2026-12-27T13:33:40.187Z",
+   "fetchedAt": "2026-12-27T19:51:30.397Z",
    "count": 39,
    "scanned": 100
   },
   "Remotive": {
    "status": "ok",
-   "fetchedAt": "2026-12-27T13:33:40.187Z",
+   "fetchedAt": "2026-12-27T19:51:30.397Z",
    "count": 16,
    "scanned": 44
   },
   "Arbeitnow": {
    "status": "ok",
-   "fetchedAt": "2026-12-27T13:33:40.187Z",
+   "fetchedAt": "2026-12-27T19:51:30.397Z",
    "count": 225,
    "scanned": 900
   },
   "Himalayas": {
-   "status": "ok",
+   "status": "reused",
    "fetchedAt": "2026-12-27T13:33:40.187Z",
-   "count": 1350,
-   "scanned": 1240
+   "count": 964,
+   "scanned": 1240,
+   "note": "fetched at most every 23 h (source's request)"
   },
   "Jobicy": {
    "status": "ok",
-   "fetchedAt": "2026-12-27T13:33:40.187Z",
+   "fetchedAt": "2026-12-27T19:51:30.397Z",
    "count": 225,
    "scanned": 150
   }
  },
  "jobs": [
+  {
+   "id": "live_Jobicy_172214",
+   "title": "Founding Engineer",
+   "company": "3Y Health",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/172214-founding-engineer-3",
+   "postedAt": "2026-12-27T16:23:24.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_172207",
+   "title": "Full Stack Engineer",
+   "company": "3Y Health",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/172207-full-stack-engineer-16",
+   "postedAt": "2026-12-27T16:22:54.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-devsecops-engineer-cardiff-467330",
+   "title": "Senior DevSecOps Engineer",
+   "company": "Ialtaholdings",
+   "location": "Cardiff",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ialtaholdings/senior-devsecops-engineer-cardiff-467330",
+   "postedAt": "2026-12-27T15:55:35.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_composite-design-test-engineer-isle-of-w",
+   "title": "Composite Design & Test Engineer (Isle of Wight, UK)",
+   "company": "Gulfwindtechnology",
+   "location": "Cowes, Isle of Wight",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gulfwindtechnology/composite-design-test-engineer-isle-of-wight-uk-cowes-isle-of-wight-27228",
+   "postedAt": "2026-12-27T15:55:35.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_sr-ai-ml-engineer-uk-london-123390",
+   "title": "Sr. AI/ML Engineer (UK)",
+   "company": "Alertmedia Sourced",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/alertmedia-sourced/sr-ai-ml-engineer-uk-london-123390",
+   "postedAt": "2026-12-27T15:55:35.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-product-analyst-data-scientist-am",
+   "title": "Senior Product Analyst / Data Scientist",
+   "company": "Nebius",
+   "location": "Amsterdam",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-product-analyst-data-scientist-amsterdam-178256",
+   "postedAt": "2026-12-27T15:55:30.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-staff-evaluation-data-analyst-age",
+   "title": "Senior/Staff Evaluation Data Analyst (Agentic Search)",
+   "company": "Nebius",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-staff-evaluation-data-analyst-agentic-search-london-431579",
+   "postedAt": "2026-12-27T15:55:29.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-software-engineer-storage-virtual",
+   "title": "Senior Software Engineer (Storage Virtualization Team)",
+   "company": "Nebius",
+   "location": "Berlin",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-software-engineer-storage-virtualization-team-berlin-14979",
+   "postedAt": "2026-12-27T15:55:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-site-reliability-engineer-token-f",
+   "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
+   "company": "Nebius",
+   "location": "Berlin",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-berlin-440731",
+   "postedAt": "2026-12-27T15:55:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-backend-engineer-323331",
+   "title": "Senior Backend Engineer",
+   "company": "Nebius",
+   "location": "Remote",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-backend-engineer-323331",
+   "postedAt": "2026-12-27T15:55:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_engineering-manager-site-reliability-eng",
+   "title": "Engineering Manager, Site Reliability Engineering",
+   "company": "Baseten",
+   "location": "London",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/baseten/engineering-manager-site-reliability-engineering-london-309103",
+   "postedAt": "2026-12-27T15:40:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_security-engineer-identity-and-devices-l",
+   "title": "Security Engineer (Identity and Devices)",
+   "company": "Plasma",
+   "location": "London, United Kingdom",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/plasma/security-engineer-identity-and-devices-london-united-kingdom-412445",
+   "postedAt": "2026-12-27T15:40:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_technical-program-manager-ai-ml-berlin-1",
+   "title": "Technical Program Manager (AI/ML)",
+   "company": "Cuspai",
+   "location": "Berlin, DE",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cuspai/technical-program-manager-ai-ml-berlin-180308",
+   "postedAt": "2026-12-27T15:40:13.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-application-security-engineer-par",
+   "title": "Senior Application Security Engineer",
+   "company": "Pennylane SAS",
+   "location": "All France (remote)",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-application-security-engineer-paris-269591",
+   "postedAt": "2026-12-27T15:40:13.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_remote-senior-solution-architect-german-",
+   "title": "Senior Solution Architect (German speaking)",
+   "company": "Sanity",
+   "location": "Remote in Germany",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/sanity/remote-senior-solution-architect-german-speaking-43490",
+   "postedAt": "2026-12-27T15:40:12.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-intern-trading-london-",
+   "title": "Software Engineer Intern, Trading",
+   "company": "Talos Trading",
+   "location": "London",
+   "type": "Internship",
+   "exp": "Junior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-trading-london-326744",
+   "postedAt": "2026-12-27T15:40:12.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineer-intern-infrastructure-",
+   "title": "Software Engineer Intern, Infrastructure",
+   "company": "Talos Trading",
+   "location": "London",
+   "type": "Internship",
+   "exp": "Junior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-infrastructure-london-213061",
+   "postedAt": "2026-12-27T15:40:12.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_172190",
+   "title": "AI Engineer",
+   "company": "Makai Labs",
+   "location": "Remote — USA",
+   "type": "Contract",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/172190-ai-engineer-10",
+   "postedAt": "2026-12-27T14:35:57.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_172183",
+   "title": "Sr Manager, Enterprise Data Platform & Governance",
+   "company": "Kestra Medical Technologies, Inc.",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/172183-sr-manager-enterprise-data-platform-governance-2",
+   "postedAt": "2026-12-27T14:02:56.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_172172",
+   "title": "Senior Hypervisor Engineer",
+   "company": "Nebius",
+   "location": "Remote — Europe",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/172172-senior-hypervisor-engineer-3",
+   "postedAt": "2026-12-27T13:37:29.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_software-engineering-manager-almelo-2346",
+   "title": "Software Engineering Manager",
+   "company": "Benchmark",
+   "location": "Almelo, Overijssel, Nederland",
+   "type": "Contract",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/software-engineering-manager-almelo-23469",
+   "postedAt": "2026-12-27T12:51:31.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_remote-senior-consultant-sap-sd-s-4hana-",
+   "title": "Senior Consultant SAP SD (m/w/d) S/4HANA Sales",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Homeoffice (Remote)",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_remote-senior-consultant-sap-fi-co-s-4ha",
+   "title": "Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Homeoffice (Remote)",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-fi-co-application-",
+   "title": "Senior Consultant SAP FI/CO Application Management (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-fi-co-application-management-heidelberg-23569",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-manager-sap-fi-co-s-4hana-finance",
+   "title": "(Senior) Manager SAP FI/CO (m/w/d) – S/4HANA Finance",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-fi-co-s-4hana-finance-heidelberg-440724",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-data-transformatio",
+   "title": "Senior Consultant SAP Data Transformation & Migration (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-data-transformation-migration-heidelberg-416540",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-gts-heidelberg-369",
+   "title": "(Senior Consultant) SAP GTS (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-gts-heidelberg-369097",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-analytics-cloud-sa",
+   "title": "Senior Consultant SAP Analytics Cloud/ SAP Business Data Cloud (m/w/d) SAP BDC",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-authorizations-ber",
+   "title": "(Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d) in Voll- oder Teilzeit",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Freiburg im Breisgau, Baden-Württemberg, Deutschland",
+   "type": "Part-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-solution-architect-sap-mdm-heidel",
+   "title": "(Senior) Solution Architect SAP MDM (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-mdm-heidelberg-195631",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_entwickler-sap-global-trade-services-gts",
+   "title": "Entwickler SAP Global Trade Services (GTS) (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-basis-technology-h",
+   "title": "Senior Consultant SAP Basis Technology (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-basis-technology-heidelberg-390897",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-treasury-risk-mana",
+   "title": "(Senior) Consultant (m/w/d) SAP Treasury & Risk Management",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-treasury-risk-management-heidelberg-648",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-s-4hana-public-clo",
+   "title": "(Senior) Consultant SAP S/4HANA Public Cloud Finance (w/m/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-manager-sap-s-4hana-controlling-s",
+   "title": "(Senior) Manager – SAP S/4HANA Controlling (SAP CO) (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-solution-architect-sap-datasphere",
+   "title": "(Senior) Solution Architect (m/w/d) SAP Datasphere/ SAP Business Data Cloud",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-datasphere-sap-business-data-cloud-heidelberg-279767",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-cloud-und-process-",
+   "title": "Senior Consultant SAP Cloud und Process Integration (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-architect-sap-business",
+   "title": "Senior Consultant / Architect SAP Business Technology Platform (SAP BTP) (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_digital-architect-cloud-heidelberg-37285",
+   "title": "Digital Architect Cloud (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/digital-architect-cloud-heidelberg-372859",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_sap-technical-consultant-solution-archit",
+   "title": "SAP Technical Consultant / Solution Architect (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-technical-consultant-solution-architect-heidelberg-256901",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-abap-entwickler-heidelberg-117436",
+   "title": "(Senior) ABAP Entwickler (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-entwickler-heidelberg-117436",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_salesforce-crm-senior-consultant-heidelb",
+   "title": "Salesforce CRM (Senior) Consultant (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Salesforce"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/salesforce-crm-senior-consultant-heidelberg-258140",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-ewm-fur-applicatio",
+   "title": "(Senior) Consultant SAP EWM für Application Management Support (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-bi-im-application-",
+   "title": "(Senior) Consultant SAP BI (m/w/d) im Application Management Support",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-bi-im-application-management-support-heidelberg-225840",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_remote-senior-consultant-sap-successfact",
+   "title": "(Senior) Consultant SAP SuccessFactors – Employee Central (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Homeoffice (Remote)",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-successfactors-employee-central-munchen-143412",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-security-heidelber",
+   "title": "Senior Consultant SAP Security (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP",
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-security-heidelberg-410376",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-global-e-invoicing-sap",
+   "title": "(Senior) Consultant Global E-invoicing SAP FI (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-global-e-invoicing-sap-fi-heidelberg-436836",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-principal-consultant-sap-ibp-supp",
+   "title": "Senior / Principal Consultant SAP IBP (m/w/d) Supply Chain Planning",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-pp-ds-supply-chain",
+   "title": "(Senior) Consultant SAP PP/DS (m/w/d) Supply Chain Planning",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-dm-digital-manufac",
+   "title": "Senior Consultant SAP DM (m/w/d) Digital Manufacturing",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_werkstudent-sap-beratung-heidelberg-1445",
+   "title": "Werkstudent - SAP Beratung (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Internship",
+   "exp": "Junior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/werkstudent-sap-beratung-heidelberg-144578",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-mm-s-4hana-sourcin",
+   "title": "Senior Consultant SAP MM - S/4HANA Sourcing and Procurement (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-pp-s-4hana-manufac",
+   "title": "Senior Consultant SAP PP - S/4HANA Manufacturing (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-s-4hana-manufacturing-heidelberg-450717",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-ppm-cpm-ps-heidelb",
+   "title": "Senior Consultant SAP PPM/CPM/PS (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ppm-cpm-ps-heidelberg-126420",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-plm-heidelberg-424",
+   "title": "(Senior) Consultant SAP PLM (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-plm-heidelberg-424458",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-qm-heidelberg-3747",
+   "title": "Senior Consultant SAP QM (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-qm-heidelberg-374725",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_remote-solution-architect-sap-dm-dortmun",
+   "title": "Solution Architect SAP DM (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Homeoffice (Remote)",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-solution-architect-sap-dm-dortmund-447217",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-pp-ps-pm-im-applic",
+   "title": "(Senior) Consultant SAP PP/PS/PM im Application Management Support (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ps-pm-im-application-management-support-heidelberg-473602",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-le-mm-im-applicati",
+   "title": "(Senior) Consultant SAP LE/MM im Application Management Support (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-le-mm-im-application-management-support-heidelberg-14737",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_remote-senior-consultant-sap-s-4hana-ser",
+   "title": "Senior Consultant SAP S/4HANA Service (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Homeoffice (Remote)",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-s-4hana-service-heidelberg-480937",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-consultant-sap-system-performance",
+   "title": "(Senior) Consultant SAP System Performance Optimisation (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-system-performance-optimisation-heidelberg-53633",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-sap-hcm-payroll-consultant-all-ge",
+   "title": "(Senior) SAP HCM Payroll Consultant (all genders)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-hcm-payroll-consultant-all-genders-heidelberg-392016",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_remote-senior-sap-successfactors-consult",
+   "title": "(Senior) SAP SuccessFactors Consultant – Onboarding (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Homeoffice (Remote)",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-sap-hcm-allrounder-heidelberg-121",
+   "title": "(Senior) SAP HCM Allrounder (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-hcm-allrounder-heidelberg-121752",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-abap-hcm-developer-heidelberg-510",
+   "title": "(Senior) ABAP HCM Developer (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-hcm-developer-heidelberg-51062",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-cloud-integration-specialist-heid",
+   "title": "(Senior) Cloud Integration Specialist (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-cloud-integration-specialist-heidelberg-468390",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-sap-successfactors-consultant-lea",
+   "title": "(Senior) SAP SuccessFactors Consultant – Learning (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-learning-heidelberg-476101",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-sap-successfactors-consultant-com",
+   "title": "(Senior) SAP SuccessFactors Consultant – Compensation / Performance & Goals (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-compensation-performance-goals-heidelberg-221876",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-sap-successfactors-consultant-all",
+   "title": "(Senior) SAP SuccessFactors Consultant (all genders) - Employee Central (EC) Payroll (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-all-genders-employee-central-ec-payroll-heidelberg-485219",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-sap-successfactors-consultant-emp",
+   "title": "(Senior) SAP SuccessFactors Consultant – Employee Central mit Schwerpunkt Integration (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-employee-central-mit-schwerpunkt-integration-heidelberg-67339",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_solution-architect-sap-successfactors-he",
+   "title": "Solution Architect SAP SuccessFactors (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/solution-architect-sap-successfactors-heidelberg-158562",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_sap-transformation-architect-heidelberg-",
+   "title": "SAP Transformation Architect (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-transformation-architect-heidelberg-426302",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_werkstudent-ai-manager-support-heidelber",
+   "title": "Werkstudent - AI Manager Support (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Internship",
+   "exp": "Junior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/werkstudent-ai-manager-support-heidelberg-110083",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-ai-engineer-bautzen-78927",
+   "title": "(Senior) AI Engineer (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Bautzen, Sachsen, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-ai-engineer-bautzen-78927",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-sap-smartrecruiters-consultant-he",
+   "title": "(Senior) SAP SmartRecruiters Consultant (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-smartrecruiters-consultant-heidelberg-70676",
+   "postedAt": "2026-12-27T12:51:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_machine-learning-engineer-paris-352114",
+   "title": "Machine Learning Engineer",
+   "company": "Linkup",
+   "location": "Paris",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/linkup/machine-learning-engineer-paris-352114",
+   "postedAt": "2026-12-27T12:40:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_forward-deployed-engineer-paris-378396",
+   "title": "Forward Deployed Engineer",
+   "company": "Linkup",
+   "location": "Paris Office",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/linkup/forward-deployed-engineer-paris-378396",
+   "postedAt": "2026-12-27T12:40:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-full-stack-engineer-ai-security-p",
+   "title": "Senior Full Stack Engineer | AI & Security",
+   "company": "Escape",
+   "location": "Paris Office",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML",
+    "Security"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/escape/senior-full-stack-engineer-ai-security-paris-149816",
+   "postedAt": "2026-12-27T12:40:15.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_172163",
+   "title": "Staff Software Engineer - Revenue Intelligence",
+   "company": "Cloudbeds",
+   "location": "Remote — Europe",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2",
+   "postedAt": "2026-12-27T12:36:20.000Z",
+   "live": true
+  },
   {
    "id": "live_Himalayas_hypofriend-jobs-senior-ruby-backend-engi",
    "title": "Senior Ruby Backend Engineer – Path to Backend Team Lead (m/w/d)",
@@ -1108,6 +2355,20 @@
    "live": true
   },
   {
+   "id": "live_Arbeitnow_remote-developer-advocate-france-350338",
+   "title": "Developer Advocate (France)",
+   "company": "Adapty.io",
+   "location": "Remote (Remote)",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338",
+   "postedAt": "2026-12-27T03:40:13.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_software-engineer-ml-ops-london-27369",
    "title": "Software Engineer, ML Ops",
    "company": "Cohere",
@@ -1121,20 +2382,6 @@
    "salary": "",
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/cohere/software-engineer-ml-ops-london-27369",
-   "postedAt": "2026-12-27T03:40:13.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-developer-advocate-france-350338",
-   "title": "Developer Advocate (France)",
-   "company": "Adapty.io",
-   "location": "Remote (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338",
    "postedAt": "2026-12-27T03:40:13.000Z",
    "live": true
   },
@@ -1205,6 +2452,22 @@
    "live": true
   },
   {
+   "id": "live_Arbeitnow_bi-engineer-france-31343",
+   "title": "BI Engineer",
+   "company": "Jobgether",
+   "location": "France",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/bi-engineer-france-31343",
+   "postedAt": "2026-12-27T03:27:35.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_senior-quality-engineer-london-461917",
    "title": "Senior Quality Engineer",
    "company": "Hypersonica",
@@ -1231,22 +2494,6 @@
    "salary": "",
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/cryptocom/trading-analytics-developer-quantitative-trading-london-392843",
-   "postedAt": "2026-12-27T03:27:35.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_bi-engineer-france-31343",
-   "title": "BI Engineer",
-   "company": "Jobgether",
-   "location": "France",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/bi-engineer-france-31343",
    "postedAt": "2026-12-27T03:27:35.000Z",
    "live": true
   },
@@ -3446,22 +4693,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_171821",
-   "title": "Senior Product Analyst / Data Scientist",
-   "company": "Nebius",
-   "location": "Remote — Europe",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/171821-senior-product-analyst-data-scientist-2",
-   "postedAt": "2026-12-26T11:31:10.000Z",
-   "live": true
-  },
-  {
    "id": "live_Jobicy_171819",
    "title": "Senior Fullstack Engineer",
    "company": "Nebius",
@@ -4753,6 +5984,22 @@
    "live": true
   },
   {
+   "id": "live_Jobicy_171695",
+   "title": "Sr Data Platform Engineer",
+   "company": "Dataiku",
+   "location": "Remote — France, Spain, UK",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/171695-sr-data-platform-engineer-2",
+   "postedAt": "2026-12-26T01:30:23.000Z",
+   "live": true
+  },
+  {
    "id": "live_Himalayas_kong-jobs-software-engineer-ai-gateway-7",
    "title": "Software Engineer, AI Gateway",
    "company": "Kong",
@@ -4816,53 +6063,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_senior-sales-engineer-enterprise-uki-401",
-   "title": "Senior Sales Engineer - Enterprise UK&I",
-   "company": "Samsara",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/senior-sales-engineer-enterprise-uki-401214",
-   "postedAt": "2026-12-26T00:55:28.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-sr-data-platform-engineer-440338",
-   "title": "Sr Data Platform Engineer",
-   "company": "dataiku",
-   "location": "Remote (Remote)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338",
-   "postedAt": "2026-12-26T00:55:25.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-devops-engineer-430011",
-   "title": "Senior DevOps Engineer",
-   "company": "nearform",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "DevOps",
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nearform/senior-devops-engineer-430011",
-   "postedAt": "2026-12-26T00:55:22.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_clera-jobs-member-of-technical-staff-app",
    "title": "Member of Technical Staff, Applied AI",
    "company": "Clera",
@@ -4880,55 +6080,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_experienced-data-engineer-paris-247755",
-   "title": "Experienced Data Engineer",
-   "company": "Backmarket",
-   "location": "Paris",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Data"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/experienced-data-engineer-paris-247755",
-   "postedAt": "2026-12-26T00:40:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_head-of-product-sap-berlin-91297",
-   "title": "Head of Product – SAP (f/m/d)",
-   "company": "Qorelo",
-   "location": "Berlin",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML",
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/qorelo/head-of-product-sap-berlin-91297",
-   "postedAt": "2026-12-26T00:40:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-fullstack-engineer-scale-london-1",
-   "title": "Senior Fullstack Engineer, Scale",
-   "company": "Airwallex",
-   "location": "UK - London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-fullstack-engineer-scale-london-125077",
-   "postedAt": "2026-12-26T00:40:15.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_searadar-jobs-data-analyst",
    "title": "Data analyst",
    "company": "SEARADAR",
@@ -4941,34 +6092,6 @@
    "url": "https://himalayas.app/companies/searadar/jobs/data-analyst",
    "postedAt": "2026-12-26T00:33:32.000Z",
    "expiresAt": "2027-02-24T00:33:31.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-platform-engineer-basel-127216",
-   "title": "Senior Platform Engineer",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-127216",
-   "postedAt": "2026-12-26T00:31:36.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-agile-test-engineer-bern-214280",
-   "title": "Senior Agile Test Engineer",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Bern, Berne, Switzerland",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-214280",
-   "postedAt": "2026-12-26T00:31:36.000Z",
    "live": true
   },
   {
@@ -5133,39 +6256,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_staff-product-manager-ai-agents-assistan",
-   "title": "Staff Product Manager, AI Agents & Assistants",
-   "company": "Dashlane",
-   "location": "Paris",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML",
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/dashlane/staff-product-manager-ai-agents-assistants-paris-203845",
-   "postedAt": "2026-12-25T21:55:34.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_manager-forward-deployed-engineering-par",
-   "title": "Manager, Forward Deployed Engineering",
-   "company": "anthropic",
-   "location": "Paris",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/anthropic/manager-forward-deployed-engineering-paris-480758",
-   "postedAt": "2026-12-25T21:55:29.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_hand-talk-jobs-senior-ai-application-eng",
    "title": "Senior AI Application Engineer",
    "company": "Hand Talk",
@@ -5216,70 +6306,6 @@
    "url": "https://himalayas.app/companies/acronis/jobs/lead-backend-developer-saas-backup",
    "postedAt": "2026-12-25T21:51:17.000Z",
    "expiresAt": "2027-02-23T21:51:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_physical-verification-engineer-oxford-40",
-   "title": "Physical Verification Engineer",
-   "company": "Salience Labs",
-   "location": "Oxford, United Kingdom",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/salience-labs/physical-verification-engineer-oxford-403388",
-   "postedAt": "2026-12-25T21:40:14.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_devops-engineer-w-m-remote-134332",
-   "title": "DevOps Engineer W/M (remote) 🇪🇺",
-   "company": "Pennylane SAS",
-   "location": "Remote (Remote)",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "DevOps"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
-   "postedAt": "2026-12-25T21:40:12.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_engineering-manager-compute-and-data-pla",
-   "title": "Engineering Manager - Compute and Data Platform",
-   "company": "Wayve",
-   "location": "London, United Kingdom",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/engineering-manager-compute-and-data-platform-london-223951",
-   "postedAt": "2026-12-25T21:40:11.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_embedded-automotive-platforms-staff-soft",
-   "title": "Embedded Automotive Platforms, Staff Software Engineer",
-   "company": "Wayve",
-   "location": "London, United Kingdom",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/embedded-automotive-platforms-staff-software-engineer-london-91086",
-   "postedAt": "2026-12-25T21:40:11.000Z",
    "live": true
   },
   {
@@ -5622,39 +6648,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_trainee-consultant-microsoft-ce-ai-maart",
-   "title": "Trainee Consultant Microsoft CE & AI (maart 2027 Program)",
-   "company": "Hsogroupbv",
-   "location": "Veenendaal",
-   "type": "Full-time",
-   "exp": "Junior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/hsogroupbv/trainee-consultant-microsoft-ce-ai-maart-2027-program-veenendaal-407474",
-   "postedAt": "2026-12-25T18:55:34.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-software-engineer-golang-engine-b",
-   "title": "Senior Software Engineer (GOlang, Engine)",
-   "company": "workato",
-   "location": "Berlin; Frankfurt; Munich",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Go",
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
-   "postedAt": "2026-12-25T18:55:28.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_magnolia-river-jobs-software-developer",
    "title": "Software Developer",
    "company": "Magnolia River",
@@ -5669,84 +6662,6 @@
    "url": "https://himalayas.app/companies/magnolia-river/jobs/software-developer",
    "postedAt": "2026-12-25T18:41:32.000Z",
    "expiresAt": "2027-02-23T18:41:31.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-staff-engineer-agentic-united-kin",
-   "title": "Senior Staff Engineer - Agentic",
-   "company": "tem",
-   "location": "United Kingdom",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/tem/senior-staff-engineer-agentic-united-kingdom-117771",
-   "postedAt": "2026-12-25T18:40:12.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-delivery-engineer-london-101891",
-   "title": "Senior Delivery Engineer",
-   "company": "hyperexponential",
-   "location": "London (hybrid)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/senior-delivery-engineer-london-101891",
-   "postedAt": "2026-12-25T18:40:12.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-systems-infrastructure-engineer-m",
-   "title": "Senior Systems & Infrastructure Engineer",
-   "company": "Se3",
-   "location": "Munich",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/se3/senior-systems-infrastructure-engineer-munich-11756",
-   "postedAt": "2026-12-25T18:40:11.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_research-communications-lead-physical-ai",
-   "title": "Research Communications Lead, Physical AI",
-   "company": "Encord",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/encord/research-communications-lead-physical-ai-london-454508",
-   "postedAt": "2026-12-25T18:40:10.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_ai-strategy-tech-lead-amsterdam-239433",
-   "title": "AI Strategy / Tech Lead",
-   "company": "The Talent Institute",
-   "location": "Amsterdam, Noord-Holland, Nederland",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-talent-institute/ai-strategy-tech-lead-amsterdam-239433",
-   "postedAt": "2026-12-25T18:31:36.000Z",
    "live": true
   },
   {
@@ -5841,82 +6756,6 @@
    "url": "https://himalayas.app/companies/keyvoto/jobs/net-developer-remote-senior-level",
    "postedAt": "2026-12-25T18:14:34.000Z",
    "expiresAt": "2027-02-23T18:14:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_projektmanager-finanzwesen-sap-munich-48",
-   "title": "Projektmanager Finanzwesen SAP (m/w/d)",
-   "company": "MY Humancapital GmbH",
-   "location": "Munich",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektmanager-finanzwesen-sap-munich-480740",
-   "postedAt": "2026-12-25T18:00:50.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_sap-successfactors-berater-munich-366286",
-   "title": "SAP SuccessFactors Berater (m/w/d)",
-   "company": "MY Humancapital GmbH",
-   "location": "Munich",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sap-successfactors-berater-munich-366286",
-   "postedAt": "2026-12-25T18:00:50.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_sap-hcm-consultant-munich-322906",
-   "title": "SAP HCM Consultant (m/w/d)",
-   "company": "MY Humancapital GmbH",
-   "location": "Munich",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sap-hcm-consultant-munich-322906",
-   "postedAt": "2026-12-25T18:00:49.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_it-system-engineer-augsburg-399289",
-   "title": "IT System Engineer (m/w/d)",
-   "company": "MY Humancapital GmbH",
-   "location": "Augsburg",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-system-engineer-augsburg-399289",
-   "postedAt": "2026-12-25T18:00:49.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_application-engineer-pfaffenhofen-an-der",
-   "title": "Application Engineer (m/w/d)",
-   "company": "MY Humancapital GmbH",
-   "location": "Pfaffenhofen an der Ilm",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/application-engineer-pfaffenhofen-an-der-ilm-282480",
-   "postedAt": "2026-12-25T18:00:49.000Z",
    "live": true
   },
   {
@@ -6215,22 +7054,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_cyber-defense-engineer-80-bis-100-a-bern",
-   "title": "Cyber Defense Engineer 80 bis 100% (a)",
-   "company": "cyberunity AG",
-   "location": "Bern",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/cyber-defense-engineer-80-bis-100-a-bern-71641",
-   "postedAt": "2026-12-25T16:31:12.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_semtech-jobs-sap-systems-analyst-supply-",
    "title": "SAP Systems Analyst, Supply Planning",
    "company": "Semtech",
@@ -6262,468 +7085,6 @@
    "url": "https://himalayas.app/companies/quilr-inc/jobs/malware-reverse-engineering-researcher",
    "postedAt": "2026-12-25T16:09:50.000Z",
    "expiresAt": "2027-02-23T16:09:49.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_cloud-infrastructure-capacity-manager-ag",
-   "title": "Cloud Infrastructure Capacity Manager (Agentic Search)",
-   "company": "Nebius",
-   "location": "Amsterdam",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/cloud-infrastructure-capacity-manager-agentic-search-amsterdam-306631",
-   "postedAt": "2026-12-25T15:55:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_staff-software-engineer-agentic-search-i",
-   "title": "Staff Software Engineer (Agentic Search) - Index",
-   "company": "Nebius",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/staff-software-engineer-agentic-search-index-london-54645",
-   "postedAt": "2026-12-25T15:55:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-technical-product-manager-inferen",
-   "title": "Senior Technical Product Manager - Inference Platform",
-   "company": "Nebius",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-technical-product-manager-inference-platform-281432",
-   "postedAt": "2026-12-25T15:55:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-software-engineer-serverless-lond",
-   "title": "Senior Software Engineer (Serverless)",
-   "company": "Nebius",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-software-engineer-serverless-london-409733",
-   "postedAt": "2026-12-25T15:55:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-software-engineer-data-platform-c",
-   "title": "Senior Software Engineer (Data Platform, C++)",
-   "company": "Nebius",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-software-engineer-data-platform-c-london-314824",
-   "postedAt": "2026-12-25T15:55:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-site-reliability-engineer-token-f",
-   "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
-   "company": "Nebius",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-london-18105",
-   "postedAt": "2026-12-25T15:55:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-site-reliability-engineer-sre-lon",
-   "title": "Senior Site Reliability Engineer (SRE)",
-   "company": "Nebius",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-sre-london-246806",
-   "postedAt": "2026-12-25T15:55:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-site-reliability-engineer-devtool",
-   "title": "Senior Site Reliability Engineer (DevTools)",
-   "company": "Nebius",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-devtools-london-470543",
-   "postedAt": "2026-12-25T15:55:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-hpc-engineer-gpu-compute-london-1",
-   "title": "Senior HPC Engineer, GPU Compute",
-   "company": "Nebius",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-hpc-engineer-gpu-compute-london-16965",
-   "postedAt": "2026-12-25T15:55:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-backend-engineer-25483",
-   "title": "Senior Backend Engineer",
-   "company": "Nebius",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-backend-engineer-25483",
-   "postedAt": "2026-12-25T15:55:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_2027-software-engineer-digital-transform",
-   "title": "2027 - Software Engineer, Digital Transformation",
-   "company": "Capstoneinvestmentadvisors",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capstoneinvestmentadvisors/2027-software-engineer-digital-transformation-london-207459",
-   "postedAt": "2026-12-25T15:55:30.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_software-engineer-ii-code-context-london",
-   "title": "Software Engineer II - Code Context",
-   "company": "Deliveroo",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-ii-code-context-london-415287",
-   "postedAt": "2026-12-25T15:55:27.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-security-engineer-proactive-secur",
-   "title": "Senior Security Engineer, Proactive Security",
-   "company": "Deliveroo",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-security-engineer-proactive-security-london-342830",
-   "postedAt": "2026-12-25T15:55:27.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_machine-learning-compiler-engineer-londo",
-   "title": "Machine Learning Compiler Engineer",
-   "company": "Janestreet",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/machine-learning-compiler-engineer-london-260516",
-   "postedAt": "2026-12-25T15:55:25.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-data-scientist-425566",
-   "title": "Senior Data Scientist",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-scientist-425566",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-data-engineer-aws-436404",
-   "title": "Senior Data Engineer - AWS",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AWS",
-    "Data"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-engineer-aws-436404",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-data-architect-478066",
-   "title": "Senior Data Architect",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-architect-478066",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-backend-engineer-java-488609",
-   "title": "Senior Backend Engineer - Java",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Java"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-backend-engineer-java-488609",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-azure-data-engineer-databricks-34",
-   "title": "Senior Azure Data Engineer (Databricks)",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Azure",
-    "Data"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-341061",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-ai-product-manager-product-experi",
-   "title": "Senior AI Product Manager - Product & Experience",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-ai-product-manager-product-experience-70019",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-ai-engineer-1465",
-   "title": "Senior AI Engineer",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-ai-engineer-1465",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_principal-data-engineer-aws-86982",
-   "title": "Principal Data Engineer - AWS",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AWS",
-    "Data"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/principal-data-engineer-aws-86982",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_principal-consultant-senior-manager-cybe",
-   "title": "Principal Consultant (Senior Manager) - Cyber",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/principal-consultant-senior-manager-cyber-197582",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_principal-backend-developer-java-151197",
-   "title": "Principal Backend Developer (Java)",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Java"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/principal-backend-developer-java-151197",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_principal-azure-data-engineer-databricks",
-   "title": "Principal Azure Data Engineer (Databricks)",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Azure",
-    "Data"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/principal-azure-data-engineer-databricks-80652",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_lead-ai-engineer-482965",
-   "title": "Lead AI Engineer",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/lead-ai-engineer-482965",
-   "postedAt": "2026-12-25T15:55:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_data-ai-strategy-consultant-manager-seni",
-   "title": "Data & AI Strategy Consultant - Manager/Senior Manager",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/data-ai-strategy-consultant-manager-senior-manager-278712",
-   "postedAt": "2026-12-25T15:55:23.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_applied-ai-analytics-principal-consultan",
-   "title": "Applied AI & Analytics - Principal Consultant",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/applied-ai-analytics-principal-consultant-192821",
-   "postedAt": "2026-12-25T15:55:23.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_ai-strategy-transformation-managing-prin",
-   "title": "AI Strategy & Transformation – Managing Principal",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/ai-strategy-transformation-managing-principal-97493",
-   "postedAt": "2026-12-25T15:55:23.000Z",
    "live": true
   },
   {
@@ -6771,54 +7132,6 @@
    "url": "https://himalayas.app/companies/velera/jobs/data-architect",
    "postedAt": "2026-12-25T15:34:48.000Z",
    "expiresAt": "2027-02-23T15:34:47.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-ai-solution-architect-nurnberg-mi",
-   "title": "AI Solution Architect (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Homeoffice (Remote)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-68916",
-   "postedAt": "2026-12-25T15:31:28.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-senior-oracle-data-engineer-karls",
-   "title": "Senior Oracle Data Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Homeoffice (Remote)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Data"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
-   "postedAt": "2026-12-25T15:31:28.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_interim-azure-data-platform-engineer-ams",
-   "title": "Interim - Azure Data Platform Engineer",
-   "company": "Athora Netherlands",
-   "location": "Amsterdam, Noord-Holland, Nederland",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "Azure"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/interim-azure-data-platform-engineer-amsterdam-65779",
-   "postedAt": "2026-12-25T15:31:24.000Z",
    "live": true
   },
   {
@@ -7314,36 +7627,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_senior-devops-engineer-london-392076",
-   "title": "Senior DevOps Engineer",
-   "company": "Ripple",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "DevOps"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ripple/senior-devops-engineer-london-392076",
-   "postedAt": "2026-12-25T12:55:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-controls-engineer-gorinchem-42149",
-   "title": "Senior Controls Engineer",
-   "company": "AMF Bakery Systems B.V.",
-   "location": "Gorinchem, Zuid-Holland, Nederland",
-   "type": "Contract",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-421496",
-   "postedAt": "2026-12-25T12:51:49.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_mantech-jobs-senior-data-platform-engine",
    "title": "Senior Data Platform Engineer",
    "company": "ManTech",
@@ -7390,84 +7673,6 @@
    "url": "https://himalayas.app/companies/spring-eq-llc/jobs/software-engineer-i",
    "postedAt": "2026-12-25T12:40:39.000Z",
    "expiresAt": "2027-02-23T12:40:38.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-full-stack-engineer-paris-387739",
-   "title": "Senior full stack engineer",
-   "company": "Nabla",
-   "location": "Paris office",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/nabla/senior-full-stack-engineer-paris-387739",
-   "postedAt": "2026-12-25T12:40:27.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_flight-mechanics-engineer-system-identif",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/flight-mechanics-engineer-system-identification-paris-279917",
-   "postedAt": "2026-12-25T12:40:25.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_embedded-software-engineer-cybersecurity",
-   "title": "Embedded Software Engineer - Cybersecurity",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/embedded-software-engineer-cybersecurity-paris-115832",
-   "postedAt": "2026-12-25T12:40:25.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_flight-mechanics-engineer-system-identif",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
-   "postedAt": "2026-12-25T12:40:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_mobile-service-engineer-south-england-bi",
-   "title": "Mobile Service Engineer – South England",
-   "company": "Hozah",
-   "location": "Remote – South England",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/mobile-service-engineer-south-england-birmingham-240266",
-   "postedAt": "2026-12-25T12:40:23.000Z",
    "live": true
   },
   {
@@ -15405,38 +15610,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_170786",
-   "title": "Application Integration Developer",
-   "company": "Nebius",
-   "location": "Remote — Europe",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/170786-application-integration-developer-3",
-   "postedAt": "2026-12-23T09:19:54.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_170781",
-   "title": "Engineering Manager I, Creatives AI",
-   "company": "StackAdapt",
-   "location": "Remote — Canada, USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/170781-engineering-manager-i-creatives-ai",
-   "postedAt": "2026-12-23T09:19:46.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_psi-cro-jobs-full-stack-net-developer-da",
    "title": "Full stack .NET Developer (Data Management solutions)",
    "company": "PSI CRO",
@@ -16928,38 +17101,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_170747",
-   "title": "Senior Data Engineer",
-   "company": "SmithRx",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Data"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/170747-senior-data-engineer-15",
-   "postedAt": "2026-12-23T03:09:02.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_170731",
-   "title": "Salesforce Technical Lead Engineer",
-   "company": "Tekion",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Salesforce"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/170731-salesforce-technical-lead-engineer",
-   "postedAt": "2026-12-23T03:07:56.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_bjak-jobs-lead-engineer-ai-payments-app-",
    "title": "Lead Engineer - AI Payments App",
    "company": "Bjak",
@@ -16974,38 +17115,6 @@
    "url": "https://himalayas.app/companies/bjak/jobs/lead-engineer-ai-payments-app-9362174191",
    "postedAt": "2026-12-23T03:06:56.000Z",
    "expiresAt": "2027-02-21T03:06:55.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_170728",
-   "title": "Senior Software Engineer II, Mobile - On App Ads (AI Native)",
-   "company": "Life360",
-   "location": "Remote — Canada, USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/170728-senior-software-engineer-ii-mobile-on-app-ads-ai-native",
-   "postedAt": "2026-12-23T03:05:39.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_170712",
-   "title": "Database Developer, PL/SQL",
-   "company": "Banyan Software",
-   "location": "Remote — Canada",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "SQL"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/170712-database-developer-pl-sql",
-   "postedAt": "2026-12-23T03:03:58.000Z",
    "live": true
   },
   {
@@ -22574,33 +22683,6 @@
   }
  ],
  "closed": [
-  {
-   "id": "live_RemoteOK_1138483",
-   "title": "Senior iOS Engineer, Core Engagement",
-   "company": "Raya",
-   "source": "Remote OK",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-core-engagement-raya-1138483",
-   "closedAt": "2026-12-06T17:58:01.894Z",
-   "reason": "No longer listed by Remote OK"
-  },
-  {
-   "id": "live_RemoteOK_1138481",
-   "title": "Senior Sales Engineer - Bay Area",
-   "company": "Saviynt",
-   "source": "Remote OK",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-bay-area-saviynt-1138481",
-   "closedAt": "2026-12-06T17:58:01.894Z",
-   "reason": "No longer listed by Remote OK"
-  },
-  {
-   "id": "live_RemoteOK_1138480",
-   "title": "Senior Sales Engineer - San Francisco, Bay Area",
-   "company": "Saviynt",
-   "source": "Remote OK",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-san-francisco-bay-area-saviynt-1138480",
-   "closedAt": "2026-12-06T17:58:01.894Z",
-   "reason": "No longer listed by Remote OK"
-  },
   {
    "id": "live_RemoteOK_1138498",
    "title": "Senior Mainframe Systems Programmer - Network",
