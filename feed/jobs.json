@@ -1,41 +1,796 @@
 {
- "updatedAt": "2027-01-01T17:34:07.957Z",
+ "updatedAt": "2027-01-01T23:49:21.274Z",
  "refreshEveryHours": 3,
  "attribution": "Jobs from Remote OK (remoteok.com), Remotive (remotive.com), Arbeitnow (arbeitnow.com), Himalayas (himalayas.app) and Jobicy (jobicy.com). Each job links to its original listing.",
  "sources": {
   "Remote OK": {
    "status": "ok",
-   "fetchedAt": "2027-01-01T17:34:07.957Z",
+   "fetchedAt": "2027-01-01T23:49:21.274Z",
    "count": 36,
    "scanned": 100
   },
   "Remotive": {
    "status": "ok",
-   "fetchedAt": "2027-01-01T17:34:07.957Z",
+   "fetchedAt": "2027-01-01T23:49:21.274Z",
    "count": 8,
    "scanned": 36
   },
   "Arbeitnow": {
    "status": "ok",
-   "fetchedAt": "2027-01-01T17:34:07.957Z",
+   "fetchedAt": "2027-01-01T23:49:21.274Z",
    "count": 225,
    "scanned": 900
   },
   "Himalayas": {
-   "status": "reused",
-   "fetchedAt": "2026-12-31T23:42:13.560Z",
-   "count": 1001,
-   "scanned": 1240,
-   "note": "fetched at most every 23 h (source's request)"
+   "status": "ok",
+   "fetchedAt": "2027-01-01T23:49:21.274Z",
+   "count": 1350,
+   "scanned": 1240
   },
   "Jobicy": {
    "status": "ok",
-   "fetchedAt": "2027-01-01T17:34:07.957Z",
+   "fetchedAt": "2027-01-01T23:49:21.274Z",
    "count": 225,
    "scanned": 150
   }
  },
  "jobs": [
+  {
+   "id": "live_Himalayas_fluent-jobs-senior-data-engineer-databri",
+   "title": "Senior Data Engineer (Databricks)",
+   "company": "Fluent",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Data"
+   ],
+   "salary": "CAD 110K–CAD 135K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/fluent/jobs/senior-data-engineer-databricks",
+   "postedAt": "2027-01-01T22:29:42.000Z",
+   "expiresAt": "2027-03-02T22:29:42.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_data-platform-engineer-edinburgh-284055",
+   "title": "Data Platform Engineer",
+   "company": "Fanduel",
+   "location": "Edinburgh",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-platform-engineer-edinburgh-284055",
+   "postedAt": "2027-01-01T21:55:16.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_staff-data-scientist-trust-safety-amster",
+   "title": "Staff Data Scientist, Trust & Safety",
+   "company": "Vinteden",
+   "location": "Amsterdam",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/staff-data-scientist-trust-safety-amsterdam-127159",
+   "postedAt": "2027-01-01T21:55:16.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-sales-engineer-421383",
+   "title": "Senior Sales Engineer",
+   "company": "Elitetechnology",
+   "location": "Remote",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/elitetechnology/senior-sales-engineer-421383",
+   "postedAt": "2027-01-01T21:55:15.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_outsystems-jobs-senior-security-engineer",
+   "title": "Senior Security Engineer - Cloud Security",
+   "company": "OutSystems",
+   "location": "Remote — Portugal",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/outsystems/jobs/senior-security-engineer-cloud-security",
+   "postedAt": "2027-01-01T21:37:07.000Z",
+   "expiresAt": "2027-03-02T21:37:06.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_data-scientist-h-f-paris-378765",
+   "title": "Data Scientist H/F - Paris",
+   "company": "AVISIA",
+   "location": "Paris, Île-de-France, France",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/avisia/data-scientist-h-f-paris-378765",
+   "postedAt": "2027-01-01T21:31:35.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_porch-group-jobs-staff-data-scientist-in",
+   "title": "Staff Data Scientist (Insurance Risk and Pricing)",
+   "company": "Porch Group",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "$169K–$236K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/porch-group/jobs/staff-data-scientist-insurance-risk-and-pricing",
+   "postedAt": "2027-01-01T21:26:30.000Z",
+   "expiresAt": "2027-03-02T21:26:30.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_shi-international-corp-jobs-presales-sol",
+   "title": "Presales Solutions Architect - Cloud Security",
+   "company": "SHI International Corp.",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "$180K–$250K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/shi-international-corp/jobs/presales-solutions-architect-cloud-security",
+   "postedAt": "2027-01-01T21:22:19.000Z",
+   "expiresAt": "2027-03-02T21:22:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_monks-jobs-fullstack-engineer",
+   "title": "Fullstack Engineer",
+   "company": "Monks",
+   "location": "Remote — Brazil",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/monks/jobs/fullstack-engineer",
+   "postedAt": "2027-01-01T21:19:19.000Z",
+   "expiresAt": "2027-03-02T21:19:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_allot-jobs-devops-engineer",
+   "title": "DevOps Engineer",
+   "company": "Allot",
+   "location": "Remote — Spain",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "DevOps",
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/allot/jobs/devops-engineer",
+   "postedAt": "2027-01-01T21:01:37.000Z",
+   "expiresAt": "2027-03-02T21:01:36.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_decisionpoint-corporation-jobs-ai-ml-eng",
+   "title": "AI/ML Engineer",
+   "company": "DecisionPoint Corporation",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/decisionpoint-corporation/jobs/ai-ml-engineer",
+   "postedAt": "2027-01-01T20:57:59.000Z",
+   "expiresAt": "2027-03-02T20:57:58.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174404",
+   "title": "Principal Engineering Manager, AI Care",
+   "company": "Pair Team",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174404-principal-engineering-manager-ai-care-2",
+   "postedAt": "2027-01-01T20:41:45.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174399",
+   "title": "Senior AI/ML Engineer",
+   "company": "Limbic",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174399-senior-ai-ml-engineer-3",
+   "postedAt": "2027-01-01T20:41:19.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_ge-aerospace-jobs-staff-software-enginee",
+   "title": "Staff Software Engineer",
+   "company": "GE Aerospace",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "$114K–$152K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ge-aerospace/jobs/staff-software-engineer",
+   "postedAt": "2027-01-01T20:39:19.000Z",
+   "expiresAt": "2027-03-02T20:39:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_credit-acceptance-jobs-director-predicti",
+   "title": "Director, Predictive Modeling and Machine Learning",
+   "company": "Credit Acceptance",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "$206K–$301K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/credit-acceptance/jobs/director-predictive-modeling-and-machine-learning",
+   "postedAt": "2027-01-01T20:28:39.000Z",
+   "expiresAt": "2027-03-02T20:28:39.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_cco-certification-jobs-data-analyst",
+   "title": "Data Analyst",
+   "company": "CCO Certification",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/cco-certification/jobs/data-analyst",
+   "postedAt": "2027-01-01T20:03:47.000Z",
+   "expiresAt": "2027-03-02T20:03:44.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_crowdstrike-jobs-manager-network-enginee",
+   "title": "Manager, Network Engineering - Transport",
+   "company": "Crowdstrike",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$140K–$215K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/crowdstrike/jobs/manager-network-engineering-transport",
+   "postedAt": "2027-01-01T20:03:45.000Z",
+   "expiresAt": "2027-03-02T20:03:45.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174387",
+   "title": "Senior Machine Learning Engineer",
+   "company": "SeatGeek",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174387-senior-machine-learning-engineer-2",
+   "postedAt": "2027-01-01T19:55:37.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_dacodes-jobs-design-engineer-react-types",
+   "title": "Design Engineer (React & TypeScript) - México Only",
+   "company": "DaCodes",
+   "location": "Remote — Mexico",
+   "type": "Contract",
+   "exp": "Mid",
+   "tech": [
+    "TypeScript",
+    "React"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dacodes/jobs/design-engineer-react-typescript-mexico-only",
+   "postedAt": "2027-01-01T19:53:12.000Z",
+   "expiresAt": "2027-03-02T19:53:12.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174383",
+   "title": "Senior Fullstack Engineer, FanX AI",
+   "company": "SeatGeek",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174383-senior-fullstack-engineer-fanx-ai",
+   "postedAt": "2027-01-01T19:52:53.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174378",
+   "title": "Senior Data Analyst, Supply",
+   "company": "SeatGeek",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174378-senior-data-analyst-supply",
+   "postedAt": "2027-01-01T19:52:47.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_fico-jobs-software-engineering-senior-en",
+   "title": "Software Engineering – Senior Engineer",
+   "company": "FICO",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "$123K–$193K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/fico/jobs/software-engineering-senior-engineer",
+   "postedAt": "2027-01-01T19:51:17.000Z",
+   "expiresAt": "2027-03-02T19:51:16.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_yousign-jobs-security-engineer",
+   "title": "Security Engineer",
+   "company": "Yousign",
+   "location": "Remote — Afghanistan, Albania, Algeria +",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "EUR 53K–EUR 79K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/yousign/jobs/security-engineer",
+   "postedAt": "2027-01-01T19:47:25.000Z",
+   "expiresAt": "2027-03-02T19:47:24.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_premium-brands-opco-llc-jobs-senior-secu",
+   "title": "Senior Security Engineer, Vulnerability Management",
+   "company": "Premium Brands Opco LLC",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "$110K–$135K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/premium-brands-opco-llc/jobs/senior-security-engineer-vulnerability-management",
+   "postedAt": "2027-01-01T19:17:25.000Z",
+   "expiresAt": "2027-03-02T19:17:25.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_aircompany-jobs-analista-de-sustentacao-",
+   "title": "Analista de Sustentação AEM (Java /Vue.js) | Junior (Remoto)",
+   "company": "AIR",
+   "location": "Remote — Brazil",
+   "type": "Full-time",
+   "exp": "Junior",
+   "tech": [
+    "Java",
+    "Vue",
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/aircompany/jobs/analista-de-sustentacao-aem-java-vue-js-junior-remoto",
+   "postedAt": "2027-01-01T19:17:15.000Z",
+   "expiresAt": "2027-03-02T19:17:15.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_cognna-jobs-staff-ai-engineer",
+   "title": "Staff AI Engineer",
+   "company": "COGNNA",
+   "location": "Remote — Egypt",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/cognna/jobs/staff-ai-engineer",
+   "postedAt": "2027-01-01T19:06:42.000Z",
+   "expiresAt": "2027-03-02T19:06:42.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_relx-jobs-senior-ml-ops-engineer",
+   "title": "Senior ML Ops Engineer",
+   "company": "RELX",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "$95K–$159K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/relx/jobs/senior-ml-ops-engineer",
+   "postedAt": "2027-01-01T19:01:53.000Z",
+   "expiresAt": "2027-03-02T19:01:50.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_mojotech-jobs-principal-consultant-softw",
+   "title": "Principal Consultant, Software Engineering",
+   "company": "MojoTech",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/mojotech/jobs/principal-consultant-software-engineering",
+   "postedAt": "2027-01-01T18:53:57.000Z",
+   "expiresAt": "2027-03-02T18:53:56.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_model-based-systems-engineer-delft-47629",
+   "title": "Model-Based Systems Engineer",
+   "company": "Quantware",
+   "location": "Delft",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.nl/jobs/companies/quantware/model-based-systems-engineer-delft-476293",
+   "postedAt": "2027-01-01T18:40:15.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_senior-backend-engineer-berlin-138038",
+   "title": "(Senior) Backend Engineer (f/m/d)",
+   "company": "bunch",
+   "location": "Berlin",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/bunch/senior-backend-engineer-berlin-138038",
+   "postedAt": "2027-01-01T18:40:11.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_kainos-jobs-data-architect",
+   "title": "Data Architect",
+   "company": "Kainos",
+   "location": "Remote — United Kingdom",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/kainos/jobs/data-architect",
+   "postedAt": "2027-01-01T18:32:59.000Z",
+   "expiresAt": "2027-03-02T18:32:57.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_backup-recovery-engineer-basel-68156",
+   "title": "Backup & Recovery Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "DevOps"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/backup-recovery-engineer-basel-68156",
+   "postedAt": "2027-01-01T18:31:34.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174365",
+   "title": "Staff Forward Deployed Engineer",
+   "company": "hims hers",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174365-staff-forward-deployed-engineer-2",
+   "postedAt": "2027-01-01T18:31:32.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_dragonfli-group-jobs-disaster-recovery-a",
+   "title": "Disaster Recovery and Cyber Resilience Engineer",
+   "company": "Dragonfli Group",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dragonfli-group/jobs/disaster-recovery-and-cyber-resilience-engineer",
+   "postedAt": "2027-01-01T18:29:27.000Z",
+   "expiresAt": "2027-03-02T18:29:22.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_workmotion-jobs-gtm-engineer-revenue-sys",
+   "title": "GTM Engineer (Revenue Systems & Automation)",
+   "company": "WorkMotion",
+   "location": "Remote — Spain",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "EUR 60K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/workmotion/jobs/gtm-engineer-revenue-systems-automation",
+   "postedAt": "2027-01-01T18:22:45.000Z",
+   "expiresAt": "2027-03-02T18:22:12.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_newbridge-jobs-head-of-engineering",
+   "title": "Head of Engineering",
+   "company": "Newbridge",
+   "location": "Remote — Singapore",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/newbridge/jobs/head-of-engineering",
+   "postedAt": "2027-01-01T18:01:00.000Z",
+   "expiresAt": "2027-03-02T18:00:59.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_projektmanager-finanzwesen-sap-munich-16",
+   "title": "Projektmanager Finanzwesen SAP (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektmanager-finanzwesen-sap-munich-161583",
+   "postedAt": "2027-01-01T18:00:41.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_sap-successfactors-berater-munich-433150",
+   "title": "SAP SuccessFactors Berater (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sap-successfactors-berater-munich-433150",
+   "postedAt": "2027-01-01T18:00:41.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_sap-hcm-consultant-munich-415650",
+   "title": "SAP HCM Consultant (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sap-hcm-consultant-munich-415650",
+   "postedAt": "2027-01-01T18:00:40.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_it-system-engineer-augsburg-30027",
+   "title": "IT System Engineer (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Augsburg",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-system-engineer-augsburg-30027",
+   "postedAt": "2027-01-01T18:00:40.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Arbeitnow_application-engineer-pfaffenhofen-an-der",
+   "title": "Application Engineer (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Pfaffenhofen an der Ilm",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/application-engineer-pfaffenhofen-an-der-ilm-282314",
+   "postedAt": "2027-01-01T18:00:39.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174350",
+   "title": "Senior Power System Engineer – AI Grid Studies",
+   "company": "GridUnity",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174350-senior-power-system-engineer-ai-grid-studies",
+   "postedAt": "2027-01-01T17:55:22.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174347",
+   "title": "Staff Motion Planning Engineer",
+   "company": "Motional",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174347-staff-motion-planning-engineer",
+   "postedAt": "2027-01-01T17:52:50.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174346",
+   "title": "Engineering Manager - Americas",
+   "company": "Ashby",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174346-engineering-manager-americas-2",
+   "postedAt": "2027-01-01T17:52:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174340",
+   "title": "Staff Engineer Team Lead, Autonomy Actions Sustaining",
+   "company": "Motional",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174340-staff-engineer-team-lead-autonomy-actions-sustaining",
+   "postedAt": "2027-01-01T17:52:15.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174338",
+   "title": "Engineering Manager - Canada",
+   "company": "Ashby",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174338-engineering-manager-canada-2",
+   "postedAt": "2027-01-01T17:52:12.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174334",
+   "title": "iOS Developer",
+   "company": "Airalo",
+   "location": "Remote — Spain",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "iOS"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174334-ios-developer-2",
+   "postedAt": "2027-01-01T17:50:17.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_south-college-jobs-sis-software-engineer",
+   "title": "SIS Software Engineer",
+   "company": "South College",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/south-college/jobs/sis-software-engineer",
+   "postedAt": "2027-01-01T17:23:31.000Z",
+   "expiresAt": "2027-03-02T17:23:30.000Z",
+   "live": true
+  },
   {
    "id": "live_Arbeitnow_lead-consultant-cyber-security-berlin-42",
    "title": "Lead Consultant Cyber Security (m/w/d)",
@@ -50,6 +805,137 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.com/jobs/companies/jamorie-consulting-gmbh/lead-consultant-cyber-security-berlin-425697",
    "postedAt": "2027-01-01T17:00:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_beon-tech-jobs-integrations-engineer",
+   "title": "Integrations Engineer",
+   "company": "BEON.tech",
+   "location": "Remote — Brazil",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$5K/monthly",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/beon-tech/jobs/integrations-engineer",
+   "postedAt": "2027-01-01T16:59:45.000Z",
+   "expiresAt": "2027-03-02T16:59:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_decisionpoint-corporation-jobs-senior-se",
+   "title": "Senior Security/Threat Engineer",
+   "company": "DecisionPoint Corporation",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/decisionpoint-corporation/jobs/senior-security-threat-engineer",
+   "postedAt": "2027-01-01T16:59:32.000Z",
+   "expiresAt": "2027-03-02T16:59:32.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_dragonfli-group-jobs-cloud-and-identity-",
+   "title": "Cloud and Identity Security Engineer",
+   "company": "Dragonfli Group",
+   "location": "Remote — United States",
+   "type": "Contract",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dragonfli-group/jobs/cloud-and-identity-security-engineer",
+   "postedAt": "2027-01-01T16:53:00.000Z",
+   "expiresAt": "2027-03-02T16:53:00.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_icf-jobs-data-integration-engineer",
+   "title": "Data Integration Engineer",
+   "company": "ICF",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Data"
+   ],
+   "salary": "$81K–$139K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/icf/jobs/data-integration-engineer",
+   "postedAt": "2027-01-01T16:51:46.000Z",
+   "expiresAt": "2027-03-02T16:51:45.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_red-hat-jobs-job-description-ai-platform",
+   "title": "Job Description : AI Platform Senior Consultant - EMEA",
+   "company": "Red Hat",
+   "location": "Remote — United Kingdom",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/red-hat/jobs/job-description-ai-platform-senior-consultant-emea",
+   "postedAt": "2027-01-01T16:30:54.000Z",
+   "expiresAt": "2027-03-02T16:30:53.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_avary-ai-jobs-full-stack-software-engine",
+   "title": "Full-Stack Software Engineer Intern",
+   "company": "Avary.ai",
+   "location": "Remote — United States",
+   "type": "Internship",
+   "exp": "Junior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/avary-ai/jobs/full-stack-software-engineer-intern",
+   "postedAt": "2027-01-01T16:27:27.000Z",
+   "expiresAt": "2027-03-02T16:27:26.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_softtek-jobs-consultor-abap-btp-senior",
+   "title": "Consultor ABAP BTP Sênior",
+   "company": "Softtek",
+   "location": "Remote — Brazil",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/softtek/jobs/consultor-abap-btp-senior",
+   "postedAt": "2027-01-01T15:59:49.000Z",
+   "expiresAt": "2027-03-02T15:59:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Jobicy_174317",
+   "title": "Engineering Manager",
+   "company": "Kin Insurance",
+   "location": "Remote — USA",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AWS"
+   ],
+   "salary": "",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/174317-engineering-manager-3",
+   "postedAt": "2027-01-01T15:56:59.000Z",
    "live": true
   },
   {
@@ -126,6 +1012,23 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_amira-learning-jobs-ai-enablement-engine",
+   "title": "AI Enablement Engineer",
+   "company": "Amira Learning",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "$200K–$240K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/amira-learning/jobs/ai-enablement-engineer",
+   "postedAt": "2027-01-01T15:50:31.000Z",
+   "expiresAt": "2027-03-02T15:50:30.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_implementation-consultant-legal-engineer",
    "title": "Implementation Consultant (Legal Engineer)",
    "company": "Juro",
@@ -182,6 +1085,40 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_arangodb-jobs-database-and-ai-support-en",
+   "title": "Database and AI Support Engineer",
+   "company": "ArangoDB",
+   "location": "Remote — India",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/arangodb/jobs/database-and-ai-support-engineer",
+   "postedAt": "2027-01-01T15:38:44.000Z",
+   "expiresAt": "2027-03-02T15:38:39.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_purple-squirrel-enterprises-jobs-senior-",
+   "title": "Senior / Principal Security Engineer and Consultant (1099 As-Needed)",
+   "company": "Purple Squirrel Enterprises",
+   "location": "Remote — United States",
+   "type": "Contract",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "$0K–$0K/hourly",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-engineer-and-consultant-1099-as-needed",
+   "postedAt": "2027-01-01T15:35:49.000Z",
+   "expiresAt": "2027-03-02T15:35:48.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_devops-engineer-darmstadt-43152",
    "title": "Senior DevOps Engineer & AI Lead (m/w/d)",
    "company": "VanSprint GmbH",
@@ -196,6 +1133,122 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/devops-engineer-darmstadt-43152",
    "postedAt": "2027-01-01T15:32:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_k5-business-jobs-mid-to-senior-sap-auth-",
+   "title": "Mid to Senior SAP Auth and GRC Consultant - Remote within South Africa",
+   "company": "K5 Business",
+   "location": "Remote — South Africa",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP",
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/k5-business/jobs/mid-to-senior-sap-auth-and-grc-consultant-remote-within-south-africa",
+   "postedAt": "2027-01-01T15:25:41.000Z",
+   "expiresAt": "2027-03-02T15:25:41.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_concentrix-jobs-job-posting-title-exchan",
+   "title": "Job Posting Title Exchange Security Customer Engineer (Bilingual English)",
+   "company": "Concentrix",
+   "location": "Remote — Nicaragua",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/concentrix/jobs/job-posting-title-exchange-security-customer-engineer-bilingual-english",
+   "postedAt": "2027-01-01T15:20:24.000Z",
+   "expiresAt": "2027-03-02T15:20:24.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_guidehouse-jobs-servicenow-developer",
+   "title": "ServiceNow Developer",
+   "company": "Guidehouse",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "ServiceNow"
+   ],
+   "salary": "$70K–$116K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/guidehouse/jobs/servicenow-developer",
+   "postedAt": "2027-01-01T15:16:31.000Z",
+   "expiresAt": "2027-03-02T15:16:30.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_agfa-jobs-product-manager-aws-enterprise",
+   "title": "Product Manager - AWS Enterprise Imaging (Remote, CA)",
+   "company": "Agfa",
+   "location": "Remote — Anguilla, Antigua and Barbuda, Aruba +",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AWS"
+   ],
+   "salary": "CAD 115K–CAD 150K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/agfa/jobs/product-manager-aws-enterprise-imaging-remote-ca",
+   "postedAt": "2027-01-01T15:14:10.000Z",
+   "expiresAt": "2027-03-02T15:14:10.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_decisionpoint-corporation-jobs-applicati",
+   "title": "Application Security Engineer",
+   "company": "DecisionPoint Corporation",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/decisionpoint-corporation/jobs/application-security-engineer",
+   "postedAt": "2027-01-01T15:12:16.000Z",
+   "expiresAt": "2027-03-02T15:12:15.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_aurora-healthcare-jobs-workday-software-",
+   "title": "Workday Software Engineer",
+   "company": "Aurora Healthcare",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$0K–$0K/hourly",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/aurora-healthcare/jobs/workday-software-engineer",
+   "postedAt": "2027-01-01T14:48:31.000Z",
+   "expiresAt": "2027-03-02T14:48:30.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_remote-employee-ph-jobs-principal-mining",
+   "title": "Principal Mining Engineer (Australian Mining Experience)",
+   "company": "Remote Employee PH",
+   "location": "Remote — Philippines",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/remote-employee-ph/jobs/principal-mining-engineer-australian-mining-experience",
+   "postedAt": "2027-01-01T14:41:46.000Z",
+   "expiresAt": "2027-03-02T14:41:46.000Z",
    "live": true
   },
   {
@@ -215,6 +1268,70 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_centene-corporation-jobs-data-analyst-ii",
+   "title": "Data Analyst III",
+   "company": "Centene Corporation",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$70K–$126K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/centene-corporation/jobs/data-analyst-iii",
+   "postedAt": "2027-01-01T14:25:05.000Z",
+   "expiresAt": "2027-03-02T14:25:05.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_dropbox-jobs-infrastructure-software-eng",
+   "title": "Infrastructure Software Engineer, Fleet Automation",
+   "company": "Dropbox",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$163K–$248K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dropbox/jobs/infrastructure-software-engineer-fleet-automation",
+   "postedAt": "2027-01-01T14:18:37.000Z",
+   "expiresAt": "2027-03-02T14:18:36.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_citibank-switzerland-ag-jobs-quality-ass",
+   "title": "Quality Assurance and User Acceptance Testing Analyst",
+   "company": "Citibank (Switzerland) AG",
+   "location": "Remote — India",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "QA"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/citibank-switzerland-ag/jobs/quality-assurance-and-user-acceptance-testing-analyst",
+   "postedAt": "2027-01-01T14:17:07.000Z",
+   "expiresAt": "2027-03-02T14:17:07.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_grupo-data-jobs-senior-java-backend-engi",
+   "title": "Senior Java Backend Engineer | Remote",
+   "company": "Grupo Data",
+   "location": "Remote — Portugal",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Java"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/grupo-data/jobs/senior-java-backend-engineer-remote",
+   "postedAt": "2027-01-01T14:11:05.000Z",
+   "expiresAt": "2027-03-02T14:11:04.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_ki-entwickler-fullstack-ki-agenten-und-s",
    "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
    "company": "Rockstardevelopers GmbH",
@@ -229,6 +1346,87 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
    "postedAt": "2027-01-01T14:02:16.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_strada-jobs-payroll-portugal-senior-asso",
+   "title": "Payroll Portugal, Senior Associate (with SAP)",
+   "company": "Strada",
+   "location": "Remote — Portugal",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/strada/jobs/payroll-portugal-senior-associate-with-sap",
+   "postedAt": "2027-01-01T13:17:55.000Z",
+   "expiresAt": "2027-03-02T13:17:54.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_astreya-jobs-ai-ml-engineer-ii",
+   "title": "AI/ML Engineer II",
+   "company": "Astreya",
+   "location": "Remote — India",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/astreya/jobs/ai-ml-engineer-ii",
+   "postedAt": "2027-01-01T13:11:33.000Z",
+   "expiresAt": "2027-03-02T13:11:33.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_exclusive-networks-usa-jobs-presales-eng",
+   "title": "PreSales Engineer - Security",
+   "company": "Exclusive Networks USA",
+   "location": "Remote — Croatia",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/exclusive-networks-usa/jobs/presales-engineer-security",
+   "postedAt": "2027-01-01T13:09:43.000Z",
+   "expiresAt": "2027-03-02T13:09:42.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_micro1-jobs-software-engineer-platform-e",
+   "title": "Software Engineer, Platform Engineering",
+   "company": "micro1",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$200K–$300K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering",
+   "postedAt": "2027-01-01T13:00:03.000Z",
+   "expiresAt": "2027-02-26T23:20:23.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_nestle-foods-jobs-project-engineering-ex",
+   "title": "Project Engineering Expert - Remote (Solon, OH, US, 44139)",
+   "company": "Nestlé Foods",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$116K–$169K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/nestle-foods/jobs/project-engineering-expert-remote-solon-oh-us-44139",
+   "postedAt": "2027-01-01T12:59:03.000Z",
+   "expiresAt": "2027-03-02T12:59:03.000Z",
    "live": true
   },
   {
@@ -354,6 +1552,41 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_dacodes-jobs-senior-applied-ai-engineer-",
+   "title": "Senior Applied AI Engineer (Python & AI Agents) - México Only",
+   "company": "DaCodes",
+   "location": "Remote — Mexico",
+   "type": "Contract",
+   "exp": "Senior",
+   "tech": [
+    "Python",
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dacodes/jobs/senior-applied-ai-engineer-python-ai-agents-mexico-only",
+   "postedAt": "2027-01-01T12:29:52.000Z",
+   "expiresAt": "2027-03-02T12:29:51.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_cognna-jobs-senior-data-engineer-3-month",
+   "title": "Senior Data Engineer - 3-months Contract",
+   "company": "COGNNA",
+   "location": "Remote — Egypt",
+   "type": "Contract",
+   "exp": "Senior",
+   "tech": [
+    "Data"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/cognna/jobs/senior-data-engineer-3-months-contract",
+   "postedAt": "2027-01-01T12:29:25.000Z",
+   "expiresAt": "2027-03-02T12:29:24.000Z",
+   "live": true
+  },
+  {
    "id": "live_Jobicy_174222",
    "title": "Mobile Engineer",
    "company": "Fin",
@@ -401,6 +1634,89 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_centurylink-jobs-principal-forward-deplo",
+   "title": "PRINCIPAL FORWARD DEPLOYED ENGINEER (Alkira) (HOME, GB)",
+   "company": "CenturyLink",
+   "location": "Remote — United Kingdom",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/centurylink/jobs/principal-forward-deployed-engineer-alkira-home-gb",
+   "postedAt": "2027-01-01T12:22:26.000Z",
+   "expiresAt": "2027-03-02T12:22:25.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_concentrix-jobs-exchange-security-custom",
+   "title": "Exchange Security Customer Engineer (Bilingual English)",
+   "company": "Concentrix",
+   "location": "Remote — Costa Rica, Mexico, Nicaragua",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/concentrix/jobs/exchange-security-customer-engineer-bilingual-english",
+   "postedAt": "2027-01-01T12:19:53.000Z",
+   "expiresAt": "2027-03-02T12:19:52.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_beon-tech-jobs-security-engineer",
+   "title": "Security Engineer",
+   "company": "BEON.tech",
+   "location": "Remote — Brazil",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "$6K/monthly",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/beon-tech/jobs/security-engineer",
+   "postedAt": "2027-01-01T12:19:52.000Z",
+   "expiresAt": "2027-03-02T12:19:52.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_infios-jobs-senior-software-engineer",
+   "title": "Senior Software Engineer",
+   "company": "Infios",
+   "location": "Remote — Mexico",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/infios/jobs/senior-software-engineer",
+   "postedAt": "2027-01-01T12:19:29.000Z",
+   "expiresAt": "2027-03-02T12:19:29.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_sapfioneer-jobs-senior-endpoint-manageme",
+   "title": "Senior Endpoint Management Engineer",
+   "company": "SAP Fioneer",
+   "location": "Remote — Romania",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/sapfioneer/jobs/senior-endpoint-management-engineer",
+   "postedAt": "2027-01-01T12:08:13.000Z",
+   "expiresAt": "2027-03-02T12:08:13.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_junior-ai-automation-engineer-vollzeit-o",
    "title": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit",
    "company": "VanSprint GmbH",
@@ -414,6 +1730,55 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
    "postedAt": "2027-01-01T12:02:19.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_wintermeyer-ventures-jobs-director-data-",
+   "title": "Director, Data & AI Product Management",
+   "company": "Wintermeyer Ventures",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "$185K–$210K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/wintermeyer-ventures/jobs/director-data-ai-product-management",
+   "postedAt": "2027-01-01T11:20:25.000Z",
+   "expiresAt": "2027-03-02T11:20:24.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_cognna-jobs-senior-full-stack-engineer-3",
+   "title": "Senior Full-Stack Engineer - 3-Months Contract",
+   "company": "COGNNA",
+   "location": "Remote — India",
+   "type": "Contract",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/cognna/jobs/senior-full-stack-engineer-3-months-contract",
+   "postedAt": "2027-01-01T11:18:22.000Z",
+   "expiresAt": "2027-03-02T11:18:22.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_curtiss-wright-corporation-jobs-lead-emb",
+   "title": "Lead Embedded Software Engineer",
+   "company": "Curtiss-Wright Corporation",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "$109K–$145K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/curtiss-wright-corporation/jobs/lead-embedded-software-engineer",
+   "postedAt": "2027-01-01T11:18:06.000Z",
+   "expiresAt": "2027-03-02T11:18:05.000Z",
    "live": true
   },
   {
@@ -433,6 +1798,23 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_palo-alto-networks-jobs-senior-technical",
+   "title": "Senior Technical Support Engineer - Cortex XDR",
+   "company": "Palo Alto Networks",
+   "location": "Remote — Poland",
+   "type": "Part-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/palo-alto-networks/jobs/senior-technical-support-engineer-cortex-xdr",
+   "postedAt": "2027-01-01T11:06:46.000Z",
+   "expiresAt": "2027-03-02T11:06:45.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_robotics-software-engineer-perception-au",
    "title": "Robotics Software Engineer – Perception & Autonomy",
    "company": "Kestling",
@@ -444,6 +1826,53 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.ch/jobs/companies/kestling/robotics-software-engineer-perception-autonomy-fullinsdorf-345963",
    "postedAt": "2027-01-01T11:00:43.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_donorbox-jobs-business-automation-engine",
+   "title": "Business Automation Engineer",
+   "company": "Donorbox",
+   "location": "Remote — Anguilla, Antigua and Barbuda, Argentina +",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "$52K–$64K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/donorbox/jobs/business-automation-engineer",
+   "postedAt": "2027-01-01T10:54:08.000Z",
+   "expiresAt": "2027-03-02T10:54:07.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_network-connex-jobs-field-engineering-su",
+   "title": "Field Engineering Supervisor",
+   "company": "Network Connex",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$120K–$150K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/network-connex/jobs/field-engineering-supervisor",
+   "postedAt": "2027-01-01T10:48:58.000Z",
+   "expiresAt": "2027-03-02T10:48:58.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_netsmart-jobs-technical-solution-archite",
+   "title": "Technical Solution Architect Consulting- myAvatar",
+   "company": "Netsmart",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/netsmart/jobs/technical-solution-architect-consulting-myavatar",
+   "postedAt": "2027-01-01T10:18:26.000Z",
+   "expiresAt": "2027-03-02T10:18:26.000Z",
    "live": true
   },
   {
@@ -490,6 +1919,36 @@
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/174185-lead-engineer-south-korea-2",
    "postedAt": "2027-01-01T10:10:20.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_harris-jobs-developpeur-full-stack",
+   "title": "Développeur Full Stack",
+   "company": "Harris",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/harris/jobs/developpeur-full-stack",
+   "postedAt": "2027-01-01T10:02:51.000Z",
+   "expiresAt": "2027-03-02T10:02:51.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_evercommerce-jobs-everhealth-staff-softw",
+   "title": "EverHealth - Staff Software Engineer (Remote, US)",
+   "company": "EverCommerce",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "$150K–$175K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/evercommerce/jobs/everhealth-staff-software-engineer-remote-us",
+   "postedAt": "2027-01-01T09:57:17.000Z",
+   "expiresAt": "2027-03-02T09:57:16.000Z",
    "live": true
   },
   {
@@ -663,6 +2122,70 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_s-p-global-jobs-forward-deployed-enginee",
+   "title": "Forward Deployed Engineer",
+   "company": "S&P Global",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$123K–$215K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/s-p-global/jobs/forward-deployed-engineer",
+   "postedAt": "2027-01-01T09:14:01.000Z",
+   "expiresAt": "2027-03-02T09:14:00.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_centurylink-jobs-staff-applied-ai-scient",
+   "title": "Staff Applied AI Scientist (Remote, US)",
+   "company": "CenturyLink",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "$152K–$279K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/centurylink/jobs/staff-applied-ai-scientist-remote-us",
+   "postedAt": "2027-01-01T08:57:58.000Z",
+   "expiresAt": "2027-03-02T08:57:57.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_tier-one-technologies-jobs-cloud-securit",
+   "title": "Cloud Security Engineer/Architect",
+   "company": "Tier One Technologies",
+   "location": "Remote — United States",
+   "type": "Contract",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/tier-one-technologies/jobs/cloud-security-engineer-architect",
+   "postedAt": "2027-01-01T08:55:16.000Z",
+   "expiresAt": "2027-03-02T08:55:15.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_pol-3m-poland-employer-jobs-field-applic",
+   "title": "Field Application Engineer - High Speed Interconnects",
+   "company": "POL 3M Poland Employer",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$146K–$178K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/pol-3m-poland-employer/jobs/field-application-engineer-high-speed-interconnects",
+   "postedAt": "2027-01-01T08:53:02.000Z",
+   "expiresAt": "2027-03-02T08:53:01.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_senior-software-engineer-event-streaming",
    "title": "Senior Software Engineer, Event Streaming Systems",
    "company": "Deliveroo",
@@ -674,6 +2197,72 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-software-engineer-event-streaming-systems-london-449082",
    "postedAt": "2027-01-01T08:45:23.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_decisionpoint-corporation-jobs-senior-se",
+   "title": "Senior Security Engineer",
+   "company": "DecisionPoint Corporation",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/decisionpoint-corporation/jobs/senior-security-engineer",
+   "postedAt": "2027-01-01T08:26:10.000Z",
+   "expiresAt": "2027-03-02T08:26:09.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_newfold-digital-jobs-lead-ai-back-end-en",
+   "title": "Lead AI Back-End Engineer",
+   "company": "Newfold Digital",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "CAD 100K–CAD 180K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/newfold-digital/jobs/lead-ai-back-end-engineer",
+   "postedAt": "2027-01-01T07:57:56.000Z",
+   "expiresAt": "2027-03-02T07:57:55.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_s-p-global-jobs-senior-forward-deployed-",
+   "title": "Senior Forward Deployed Engineer",
+   "company": "S&P Global",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "$149K–$260K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/s-p-global/jobs/senior-forward-deployed-engineer",
+   "postedAt": "2027-01-01T07:55:19.000Z",
+   "expiresAt": "2027-03-02T07:55:19.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_fpt-asia-pacific-pte-ltd-jobs-practice-l",
+   "title": "Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC",
+   "company": "FPT Asia Pacific Pte Ltd",
+   "location": "Remote — Singapore",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/fpt-asia-pacific-pte-ltd/jobs/practice-lead-capability-lead-modernisation-cloud-ai-ops-apac",
+   "postedAt": "2027-01-01T07:53:45.000Z",
+   "expiresAt": "2027-03-02T07:53:44.000Z",
    "live": true
   },
   {
@@ -763,6 +2352,23 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_rest-solution-jobs-network-engineer-tier",
+   "title": "Network Engineer Tier 3",
+   "company": "REST Solution",
+   "location": "Remote — Mauritius",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/rest-solution/jobs/network-engineer-tier-3",
+   "postedAt": "2027-01-01T07:50:22.000Z",
+   "expiresAt": "2027-03-02T07:50:22.000Z",
+   "live": true
+  },
+  {
    "id": "live_Jobicy_174158",
    "title": "Lead Engineer - Travel FX App",
    "company": "BJAK",
@@ -774,6 +2380,70 @@
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/174158-lead-engineer-travel-fx-app-2",
    "postedAt": "2027-01-01T07:50:20.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_lithia-driveway-jobs-endpoint-systems-en",
+   "title": "Endpoint & Systems Engineer",
+   "company": "Lithia & Driveway",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$75K–$100K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lithia-driveway/jobs/endpoint-systems-engineer",
+   "postedAt": "2027-01-01T07:50:11.000Z",
+   "expiresAt": "2027-03-02T07:50:11.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_navina-jobs-implementation-engineer-team",
+   "title": "Implementation Engineer Team Lead",
+   "company": "Navina",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/navina/jobs/implementation-engineer-team-lead",
+   "postedAt": "2027-01-01T07:19:57.000Z",
+   "expiresAt": "2027-03-02T07:19:57.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_accenture-jobs-palo-alto-network-securit",
+   "title": "Palo Alto - Network Security Consultant",
+   "company": "Accenture",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "$54K–$206K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/accenture/jobs/palo-alto-network-security-consultant",
+   "postedAt": "2027-01-01T07:04:02.000Z",
+   "expiresAt": "2027-03-02T07:04:02.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_dragonfli-group-jobs-vulnerability-manag",
+   "title": "Vulnerability Management Analyst / Patch Engineer",
+   "company": "Dragonfli Group",
+   "location": "Remote — United States",
+   "type": "Contract",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dragonfli-group/jobs/vulnerability-management-analyst-patch-engineer",
+   "postedAt": "2027-01-01T07:02:33.000Z",
+   "expiresAt": "2027-03-02T07:02:32.000Z",
    "live": true
   },
   {
@@ -926,6 +2596,23 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/ensono/cloud-platform-engineer-aws-london-249623",
    "postedAt": "2027-01-01T06:55:16.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_vorkis-knows-what-employer-wants-jobs-te",
+   "title": "Test Jr. QA Manager",
+   "company": "VORKIS knows what employer wants",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Junior",
+   "tech": [
+    "QA"
+   ],
+   "salary": "$69K–$97K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/vorkis-knows-what-employer-wants/jobs/test-jr-qa-manager",
+   "postedAt": "2027-01-01T06:45:48.000Z",
+   "expiresAt": "2027-03-02T06:45:48.000Z",
    "live": true
   },
   {
@@ -1129,6 +2816,38 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_blue-acorn-ici-jobs-aep-data-architect-c",
+   "title": "AEP Data Architect Consultant",
+   "company": "Blue Acorn iCi",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "$135K–$185K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/blue-acorn-ici/jobs/aep-data-architect-consultant",
+   "postedAt": "2027-01-01T06:26:52.000Z",
+   "expiresAt": "2027-03-02T06:26:52.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_shi-international-corp-jobs-sr-solutions",
+   "title": "Sr. Solutions Architect - Microsoft AI",
+   "company": "SHI International Corp.",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "$175K–$235K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/shi-international-corp/jobs/sr-solutions-architect-microsoft-ai",
+   "postedAt": "2027-01-01T06:22:45.000Z",
+   "expiresAt": "2027-03-02T06:22:45.000Z",
+   "live": true
+  },
+  {
    "id": "live_Jobicy_174146",
    "title": "Principal Data Architect",
    "company": "ParetoHealth",
@@ -1140,6 +2859,23 @@
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/174146-principal-data-architect-2",
    "postedAt": "2027-01-01T06:17:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_neo-security-inc-jobs-escalation-enginee",
+   "title": "Escalation Engineer, Extended Hours",
+   "company": "Neo Security Inc",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/neo-security-inc/jobs/escalation-engineer-extended-hours",
+   "postedAt": "2027-01-01T06:08:57.000Z",
+   "expiresAt": "2027-03-02T06:08:56.000Z",
    "live": true
   },
   {
@@ -1212,6 +2948,23 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-senior-software-engineer-front-end-pay-web-437526",
    "postedAt": "2027-01-01T06:07:31.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_avary-ai-jobs-forward-deployed-engineer-",
+   "title": "Forward Deployed Engineer Intern (FDE)",
+   "company": "Avary.ai",
+   "location": "Remote — United States",
+   "type": "Internship",
+   "exp": "Junior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/avary-ai/jobs/forward-deployed-engineer-intern-fde",
+   "postedAt": "2027-01-01T05:48:50.000Z",
+   "expiresAt": "2027-03-02T05:48:50.000Z",
    "live": true
   },
   {
@@ -1331,6 +3084,154 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_bjak-jobs-lead-software-engineer-4433779",
+   "title": "Lead Software Engineer",
+   "company": "Bjak",
+   "location": "Remote — Spain",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Java",
+    "Python"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bjak/jobs/lead-software-engineer-443377959",
+   "postedAt": "2027-01-01T05:14:14.000Z",
+   "expiresAt": "2027-03-02T05:14:13.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_franciscan-health-jobs-data-system-engin",
+   "title": "Data System Engineer III",
+   "company": "Franciscan Health",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Azure",
+    "DevOps",
+    "Data",
+    "SQL"
+   ],
+   "salary": "$83K–$114K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/franciscan-health/jobs/data-system-engineer-iii",
+   "postedAt": "2027-01-01T04:51:17.000Z",
+   "expiresAt": "2027-03-02T04:51:17.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_bjak-jobs-technical-lead-5000837390",
+   "title": "Technical Lead",
+   "company": "Bjak",
+   "location": "Remote — Sweden",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bjak/jobs/technical-lead-5000837390",
+   "postedAt": "2027-01-01T04:42:17.000Z",
+   "expiresAt": "2027-03-02T04:42:17.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_the-jackson-laboratory-jobs-associate-sc",
+   "title": "Associate Scientific Software Engineer",
+   "company": "The Jackson Laboratory",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Junior",
+   "tech": [],
+   "salary": "$75K–$125K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/the-jackson-laboratory/jobs/associate-scientific-software-engineer",
+   "postedAt": "2027-01-01T04:37:29.000Z",
+   "expiresAt": "2027-03-02T04:37:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_shi-international-corp-jobs-presales-sol",
+   "title": "Presales Solutions Engineer - Endpoint Security",
+   "company": "SHI International Corp.",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "$120K–$230K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/shi-international-corp/jobs/presales-solutions-engineer-endpoint-security",
+   "postedAt": "2027-01-01T04:34:49.000Z",
+   "expiresAt": "2027-03-02T04:34:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_bjak-jobs-staff-software-engineer-569441",
+   "title": "Staff Software Engineer",
+   "company": "Bjak",
+   "location": "Remote — Australia",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bjak/jobs/staff-software-engineer-569441639",
+   "postedAt": "2027-01-01T04:32:58.000Z",
+   "expiresAt": "2027-03-02T04:32:57.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_itech-ag-jobs-servicenow-irm-practice-le",
+   "title": "ServiceNow IRM Practice Lead - Level 3 (Integrated Risk Management) (408)",
+   "company": "iTech AG",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "ServiceNow",
+    "Security"
+   ],
+   "salary": "$150K–$250K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/itech-ag/jobs/servicenow-irm-practice-lead-level-3-integrated-risk-management-408",
+   "postedAt": "2027-01-01T04:25:58.000Z",
+   "expiresAt": "2027-03-02T04:25:57.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_pavebank-jobs-data-analyst",
+   "title": "Data Analyst",
+   "company": "Pavebank",
+   "location": "Remote — Georgia",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/pavebank/jobs/data-analyst",
+   "postedAt": "2027-01-01T04:17:24.000Z",
+   "expiresAt": "2027-03-02T04:17:24.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_bjak-jobs-engineering-lead-6672386568",
+   "title": "Engineering Lead",
+   "company": "Bjak",
+   "location": "Remote — United Kingdom",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bjak/jobs/engineering-lead-6672386568",
+   "postedAt": "2027-01-01T04:13:06.000Z",
+   "expiresAt": "2027-03-02T04:13:05.000Z",
+   "live": true
+  },
+  {
    "id": "live_Jobicy_174123",
    "title": "Analytics Manager, Full Stack",
    "company": "Affirm",
@@ -1342,6 +3243,21 @@
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/174123-analytics-manager-full-stack",
    "postedAt": "2027-01-01T04:12:33.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_bjak-jobs-principal-software-engineer-22",
+   "title": "Principal Software Engineer",
+   "company": "Bjak",
+   "location": "Remote — Sweden",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bjak/jobs/principal-software-engineer-228659235",
+   "postedAt": "2027-01-01T03:57:46.000Z",
+   "expiresAt": "2027-03-02T03:57:46.000Z",
    "live": true
   },
   {
@@ -1410,6 +3326,56 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_blacksemi-jobs-pic-layout-engineer-f-m-d",
+   "title": "PIC Layout Engineer (f/m/d)",
+   "company": "Black Semiconductor",
+   "location": "Remote — Germany",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/blacksemi/jobs/pic-layout-engineer-f-m-d-5659227492",
+   "postedAt": "2027-01-01T03:54:40.000Z",
+   "expiresAt": "2027-03-02T03:54:39.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_clera-jobs-data-scientist-9360640446",
+   "title": "Data Scientist",
+   "company": "Clera",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "$120K–$180K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/clera/jobs/data-scientist-9360640446",
+   "postedAt": "2027-01-01T03:52:25.000Z",
+   "expiresAt": "2027-03-02T03:52:25.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_tecdata-engineering-jobs-backend-softwar",
+   "title": "Backend / Software Engineer sénior (IC) en Python, Django y AWS Serverless",
+   "company": "TECDATA ENGINEERING",
+   "location": "Remote — Spain",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Python",
+    "AWS"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/tecdata-engineering/jobs/backend-software-engineer-senior-ic-en-python-django-y-aws-serverless",
+   "postedAt": "2027-01-01T03:50:05.000Z",
+   "expiresAt": "2027-03-02T03:50:04.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_software-frontend-engineer-payment-lifec",
    "title": "Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)",
    "company": "Alma",
@@ -1474,6 +3440,87 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_vision33-jobs-erp-implementation-consult",
+   "title": "ERP Implementation Consultant, SAP Business One (Bilingual)",
+   "company": "Vision33",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/vision33/jobs/erp-implementation-consultant-sap-business-one-bilingual",
+   "postedAt": "2027-01-01T03:36:24.000Z",
+   "expiresAt": "2027-03-02T03:36:24.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_masabi-jobs-jobs-systems-engineer-remote",
+   "title": "Systems Engineer (Remote - Contractor)",
+   "company": "Masabi Jobs",
+   "location": "Remote — India",
+   "type": "Contract",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/masabi-jobs/jobs/systems-engineer-remote-contractor-1301080855",
+   "postedAt": "2027-01-01T03:30:48.000Z",
+   "expiresAt": "2027-03-02T03:30:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_bjak-jobs-applied-ai-engineer",
+   "title": "Applied AI Engineer",
+   "company": "Bjak",
+   "location": "Remote — United Kingdom",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bjak/jobs/applied-ai-engineer",
+   "postedAt": "2027-01-01T03:30:31.000Z",
+   "expiresAt": "2027-03-02T03:30:30.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_americanflat-jobs-data-ai-engineer",
+   "title": "Data & AI Engineer",
+   "company": "Americanflat",
+   "location": "Remote — Anguilla, Antigua and Barbuda, Argentina +",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "$45K–$50K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/americanflat/jobs/data-ai-engineer",
+   "postedAt": "2027-01-01T03:30:03.000Z",
+   "expiresAt": "2027-03-02T03:30:03.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_unisys-jobs-cobol-programmer-zos-mainfra",
+   "title": "COBOL Programmer, zOS Mainframe",
+   "company": "Unisys",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/unisys/jobs/cobol-programmer-zos-mainframe",
+   "postedAt": "2027-01-01T03:27:25.000Z",
+   "expiresAt": "2027-03-02T03:27:24.000Z",
+   "live": true
+  },
+  {
    "id": "live_Jobicy_174110",
    "title": "Engineering Manager - Stock Trading App",
    "company": "BJAK",
@@ -1501,6 +3548,38 @@
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/174109-engineering-manager-ai-native-email-app-2",
    "postedAt": "2027-01-01T03:26:28.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_walmart-com-jobs-usa-principal-systems-a",
+   "title": "(USA) Principal, Systems and Infrastructure Engineer, Information Security",
+   "company": "Walmart - Internal",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "$110K–$220K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/walmart-com/jobs/usa-principal-systems-and-infrastructure-engineer-information-security",
+   "postedAt": "2027-01-01T03:09:49.000Z",
+   "expiresAt": "2027-03-02T03:09:48.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_eclypsium-jobs-senior-network-devices-so",
+   "title": "Senior Network Devices Software Engineer",
+   "company": "Eclypsium",
+   "location": "Remote — Argentina",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/eclypsium/jobs/senior-network-devices-software-engineer",
+   "postedAt": "2027-01-01T03:08:47.000Z",
+   "expiresAt": "2027-03-02T03:08:47.000Z",
    "live": true
   },
   {
@@ -1543,6 +3622,243 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/solutions-engineer-cs-edinburgh-scotland-376834",
    "postedAt": "2027-01-01T03:07:55.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_infracloud-jobs-senior-spark-qa-engineer",
+   "title": "Senior Spark QA Engineer",
+   "company": "InfraCloud",
+   "location": "Remote — India",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Data",
+    "QA"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/infracloud/jobs/senior-spark-qa-engineer",
+   "postedAt": "2027-01-01T03:07:17.000Z",
+   "expiresAt": "2027-03-02T03:07:17.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_infracloud-jobs-spark-developer",
+   "title": "Spark Developer",
+   "company": "InfraCloud",
+   "location": "Remote — India",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Data"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/infracloud/jobs/spark-developer",
+   "postedAt": "2027-01-01T03:07:17.000Z",
+   "expiresAt": "2027-03-02T03:07:17.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_clera-jobs-machine-learning-engineer-142",
+   "title": "Machine Learning Engineer",
+   "company": "Clera",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML",
+    "Security"
+   ],
+   "salary": "$175K–$180K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/clera/jobs/machine-learning-engineer-1429671415",
+   "postedAt": "2027-01-01T03:02:54.000Z",
+   "expiresAt": "2027-03-02T03:02:54.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_bjak-jobs-senior-backend-engineer-platfo",
+   "title": "Senior Backend Engineer, Platform & Integrations",
+   "company": "Bjak",
+   "location": "Remote — United Kingdom",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Java",
+    "Android"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bjak/jobs/senior-backend-engineer-platform-integrations",
+   "postedAt": "2027-01-01T03:02:47.000Z",
+   "expiresAt": "2027-03-02T03:02:47.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_kong-jobs-senior-software-engineer-meter",
+   "title": "Senior Software Engineer, Metering & Billing",
+   "company": "Kong",
+   "location": "Remote — Hungary",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/kong/jobs/senior-software-engineer-metering-billing-3802085206",
+   "postedAt": "2027-01-01T03:01:19.000Z",
+   "expiresAt": "2027-03-02T03:01:17.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_bjak-jobs-frontend-engineer-uk",
+   "title": "Frontend Engineer (UK)",
+   "company": "Bjak",
+   "location": "Remote — United Kingdom",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "TypeScript",
+    "React",
+    "Angular"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bjak/jobs/frontend-engineer-uk",
+   "postedAt": "2027-01-01T02:48:35.000Z",
+   "expiresAt": "2027-03-02T02:48:35.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_jerry-jobs-staff-data-scientist-growth-s",
+   "title": "Staff Data Scientist (growth-stage startup)",
+   "company": "Jerry",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "$200K–$230K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/jerry/jobs/staff-data-scientist-growth-stage-startup-9643550341",
+   "postedAt": "2027-01-01T02:43:47.000Z",
+   "expiresAt": "2027-03-02T02:43:46.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_clera-jobs-senior-solutions-engineer-999",
+   "title": "Senior Solutions Engineer",
+   "company": "Clera",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "$140K–$180K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/clera/jobs/senior-solutions-engineer-9998018994",
+   "postedAt": "2027-01-01T02:37:11.000Z",
+   "expiresAt": "2027-03-02T02:37:10.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_kestra-technologies-jobs-senior-sre",
+   "title": "Senior SRE",
+   "company": "Kestra Technologies",
+   "location": "Remote — France",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/kestra-technologies/jobs/senior-sre",
+   "postedAt": "2027-01-01T02:32:57.000Z",
+   "expiresAt": "2027-03-02T02:32:57.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_keyrock-com-jobs-senior-data-engineer",
+   "title": "Senior Data Engineer",
+   "company": "Keyrock",
+   "location": "Remote — Austria, Bahrain, Bulgaria +",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Data"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/keyrock-com/jobs/senior-data-engineer",
+   "postedAt": "2027-01-01T02:23:39.000Z",
+   "expiresAt": "2027-03-02T02:23:38.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_kong-jobs-engineering-manager-managed-ga",
+   "title": "Engineering Manager, Managed Gateways",
+   "company": "Kong",
+   "location": "Remote — India",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/kong/jobs/engineering-manager-managed-gateways",
+   "postedAt": "2027-01-01T02:19:29.000Z",
+   "expiresAt": "2027-03-02T02:19:29.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_datavail-jobs-power-bi-developer",
+   "title": "Power BI Developer",
+   "company": "Datavail",
+   "location": "Remote — United States",
+   "type": "Contract",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/datavail/jobs/power-bi-developer",
+   "postedAt": "2027-01-01T02:19:18.000Z",
+   "expiresAt": "2027-03-02T02:19:18.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_clera-jobs-applied-ai-researcher-2718198",
+   "title": "Applied AI Researcher",
+   "company": "Clera",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/clera/jobs/applied-ai-researcher-2718198694",
+   "postedAt": "2027-01-01T02:18:50.000Z",
+   "expiresAt": "2027-03-02T02:18:50.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_capx-jobs-software-engineer",
+   "title": "Software Engineer",
+   "company": "CapX",
+   "location": "Remote — Canada, United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/capx/jobs/software-engineer",
+   "postedAt": "2027-01-01T02:16:42.000Z",
+   "expiresAt": "2027-03-02T02:16:42.000Z",
    "live": true
   },
   {
@@ -1590,6 +3906,72 @@
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/174094-ai-engineer-federal-health-it-2",
    "postedAt": "2027-01-01T02:12:03.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_ninecon-jobs-consultor-funcional-sap-fie",
+   "title": "CONSULTOR FUNCIONAL SAP FIELDGLASS PLENO – AMS",
+   "company": "Ninecon",
+   "location": "Remote — Brazil",
+   "type": "Contract",
+   "exp": "Mid",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ninecon/jobs/consultor-funcional-sap-fieldglass-pleno-ams",
+   "postedAt": "2027-01-01T02:09:27.000Z",
+   "expiresAt": "2027-03-02T02:09:26.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_refold-ai-jobs-senior-solutions-engineer",
+   "title": "Senior Solutions Engineer",
+   "company": "Refold AI",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/refold-ai/jobs/senior-solutions-engineer-5284292764",
+   "postedAt": "2027-01-01T02:04:41.000Z",
+   "expiresAt": "2027-03-02T02:04:41.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_clera-jobs-forward-deployed-engineer-121",
+   "title": "Forward Deployed Engineer",
+   "company": "Clera",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/clera/jobs/forward-deployed-engineer-1218982798",
+   "postedAt": "2027-01-01T01:52:20.000Z",
+   "expiresAt": "2027-03-02T01:52:19.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_vision33-jobs-senior-erp-implementation-",
+   "title": "Senior ERP Implementation Consultant, SAP Business One (Bilingual)",
+   "company": "Vision33",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "SAP"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/vision33/jobs/senior-erp-implementation-consultant-sap-business-one-bilingual",
+   "postedAt": "2027-01-01T01:51:12.000Z",
+   "expiresAt": "2027-03-02T01:51:11.000Z",
    "live": true
   },
   {
@@ -1681,6 +4063,55 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_veripark-jobs-senior-software-developer-",
+   "title": "Senior Software Developer CRM+SSIS",
+   "company": "VeriPark",
+   "location": "Remote — India",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/veripark/jobs/senior-software-developer-crm-ssis",
+   "postedAt": "2027-01-01T01:15:10.000Z",
+   "expiresAt": "2027-03-02T01:15:09.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_superplay-jobs-middle-qa-manual-engineer",
+   "title": "Middle QA Manual Engineer",
+   "company": "SuperPlay",
+   "location": "Remote — Poland",
+   "type": "Contract",
+   "exp": "Mid",
+   "tech": [
+    "QA"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/superplay/jobs/middle-qa-manual-engineer-5568814506",
+   "postedAt": "2027-01-01T01:10:26.000Z",
+   "expiresAt": "2027-03-02T01:10:25.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_refold-ai-jobs-senior-integration-archit",
+   "title": "Senior Integration Architect",
+   "company": "Refold AI",
+   "location": "Remote — India",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/refold-ai/jobs/senior-integration-architect",
+   "postedAt": "2027-01-01T00:55:57.000Z",
+   "expiresAt": "2027-03-02T00:55:57.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_forward-deployed-engineering-senior-arch",
    "title": "Forward Deployed Engineering - Senior Architect",
    "company": "databricks",
@@ -1715,6 +4146,21 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_array-technologies-jobs-field-applicatio",
+   "title": "Field Applications Engineer I",
+   "company": "Array Technologies",
+   "location": "Remote — Turkey",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/array-technologies/jobs/field-applications-engineer-i",
+   "postedAt": "2027-01-01T00:51:36.000Z",
+   "expiresAt": "2027-03-02T00:51:35.000Z",
+   "live": true
+  },
+  {
    "id": "live_Arbeitnow_senior-product-engineer-ps80k-130k-equit",
    "title": "Senior Product Engineer (£80k-130k + Equity)",
    "company": "Conveo",
@@ -1728,6 +4174,21 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/conveo/senior-product-engineer-ps80k-130k-equity-london-133846",
    "postedAt": "2027-01-01T00:40:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_network-connex-jobs-field-engineer-iii",
+   "title": "Field Engineer III",
+   "company": "Network Connex",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$110K–$130K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/network-connex/jobs/field-engineer-iii",
+   "postedAt": "2027-01-01T00:32:03.000Z",
+   "expiresAt": "2027-03-02T00:32:02.000Z",
    "live": true
   },
   {
@@ -1838,6 +4299,87 @@
    "source": "Arbeitnow",
    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
    "postedAt": "2027-01-01T00:31:54.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_imaginary-cloud-jobs-senior-kotlin-back-",
+   "title": "Senior Kotlin Back-End Developer",
+   "company": "Imaginary Cloud",
+   "location": "Remote — Portugal",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Android"
+   ],
+   "salary": "EUR 35K–EUR 54K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/imaginary-cloud/jobs/senior-kotlin-back-end-developer-3518656852",
+   "postedAt": "2027-01-01T00:30:12.000Z",
+   "expiresAt": "2027-03-02T00:30:12.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_ardent-mills-jobs-solution-architect-erp",
+   "title": "Solution Architect, ERP",
+   "company": "Ardent Mills",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "$138K–$177K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ardent-mills/jobs/solution-architect-erp",
+   "postedAt": "2027-01-01T00:20:50.000Z",
+   "expiresAt": "2027-03-02T00:20:49.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_justplay-gmbh-jobs-platform-quality-engi",
+   "title": "Platform Quality Engineer (all genders)",
+   "company": "JustPlay GmbH",
+   "location": "Remote — Austria, Belgium, Bulgaria +",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "QA"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/justplay-gmbh/jobs/platform-quality-engineer-all-genders",
+   "postedAt": "2027-01-01T00:17:37.000Z",
+   "expiresAt": "2027-03-02T00:17:37.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_applaudo-jobs-senior-shopify-full-stack-",
+   "title": "Senior Shopify Full Stack Engineer",
+   "company": "Applaudo",
+   "location": "Remote — Costa Rica",
+   "type": "Part-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/applaudo/jobs/senior-shopify-full-stack-engineer",
+   "postedAt": "2027-01-01T00:14:45.000Z",
+   "expiresAt": "2027-03-02T00:14:45.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_kong-jobs-staff-software-engineer-meteri",
+   "title": "Staff Software Engineer, Metering and Billing",
+   "company": "Kong",
+   "location": "Remote — Hungary",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/kong/jobs/staff-software-engineer-metering-and-billing-1830585579",
+   "postedAt": "2027-01-01T00:12:13.000Z",
+   "expiresAt": "2027-03-02T00:12:12.000Z",
    "live": true
   },
   {
@@ -1991,6 +4533,38 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_nationsbenefits-llc-jobs-principal-engin",
+   "title": "Principal Engineer",
+   "company": "NationsBenefits, LLC",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/nationsbenefits-llc/jobs/principal-engineer",
+   "postedAt": "2027-01-01T00:07:40.000Z",
+   "expiresAt": "2027-03-02T00:07:39.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_percona-jobs-practice-lead-aws",
+   "title": "Practice Lead: AWS",
+   "company": "Percona",
+   "location": "Remote — Argentina, Bulgaria, Canada +",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AWS"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/percona/jobs/practice-lead-aws",
+   "postedAt": "2027-01-01T00:03:40.000Z",
+   "expiresAt": "2027-03-02T00:03:40.000Z",
+   "live": true
+  },
+  {
    "id": "live_Jobicy_174063",
    "title": "Senior Software Engineer (Applied AI)",
    "company": "Teamworks",
@@ -2051,6 +4625,53 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_dyopath-jobs-systems-engineer-ii-mexico",
+   "title": "Systems Engineer II (Mexico)",
+   "company": "DYOPATH",
+   "location": "Remote — Mexico",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "MXN 38K–MXN 42K/monthly",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dyopath/jobs/systems-engineer-ii-mexico",
+   "postedAt": "2026-12-31T23:44:01.000Z",
+   "expiresAt": "2027-03-01T23:44:00.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_evercommerce-jobs-everpro-senior-softwar",
+   "title": "EverPro - Senior Software Engineer - Lifecycle Growth",
+   "company": "EverCommerce",
+   "location": "Remote — Canada",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "CAD 130K–CAD 150K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/evercommerce/jobs/everpro-senior-software-engineer-lifecycle-growth",
+   "postedAt": "2026-12-31T23:37:20.000Z",
+   "expiresAt": "2027-03-01T23:37:20.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_myflexbox-austria-gmbh-jobs-it-security-",
+   "title": "IT-Security Manager (m/w/d)",
+   "company": "MYFLEXBOX Austria GmbH",
+   "location": "Remote — Austria",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "Security"
+   ],
+   "salary": "EUR 3K/monthly",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/myflexbox-austria-gmbh/jobs/it-security-manager-m-w-d",
+   "postedAt": "2026-12-31T23:29:22.000Z",
+   "expiresAt": "2027-03-01T23:29:22.000Z",
+   "live": true
+  },
+  {
    "id": "live_Himalayas_centurylink-jobs-lead-information-securi",
    "title": "Lead Information Security Engineer - Red Team (Remote, US)",
    "company": "CenturyLink",
@@ -2066,6 +4687,41 @@
    "url": "https://himalayas.app/companies/centurylink/jobs/lead-information-security-engineer-red-team-remote-us",
    "postedAt": "2026-12-31T23:14:55.000Z",
    "expiresAt": "2027-03-01T23:14:54.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_oneforma-jobs-malay-language-qa-tester",
+   "title": "Malay Language QA Tester",
+   "company": "OneForma",
+   "location": "Remote — United States",
+   "type": "Part-time",
+   "exp": "Mid",
+   "tech": [
+    "AI/ML",
+    "QA"
+   ],
+   "salary": "$0K/hourly",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/oneforma/jobs/malay-language-qa-tester",
+   "postedAt": "2026-12-31T22:50:13.000Z",
+   "expiresAt": "2027-03-01T22:50:12.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_mind-computing-jobs-automation-tester-re",
+   "title": "Automation Tester (Remote Opportunity)",
+   "company": "Mind Computing",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [
+    "QA"
+   ],
+   "salary": "$95K–$105K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/mind-computing/jobs/automation-tester-remote-opportunity",
+   "postedAt": "2026-12-31T22:47:07.000Z",
+   "expiresAt": "2027-03-01T22:47:07.000Z",
    "live": true
   },
   {
@@ -2131,6 +4787,42 @@
    "url": "https://himalayas.app/companies/gft/jobs/arquitetura-de-solucoes-senior-kotlin-aws-remoto-137794-alphaville-ba",
    "postedAt": "2026-12-31T22:33:34.000Z",
    "expiresAt": "2027-03-01T22:33:34.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_fpt-asia-pacific-pte-ltd-jobs-m13-soluti",
+   "title": "M13 - Solution Architect",
+   "company": "FPT Asia Pacific Pte Ltd",
+   "location": "Remote — Singapore",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Security"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/fpt-asia-pacific-pte-ltd/jobs/m13-solution-architect",
+   "postedAt": "2026-12-31T22:13:53.000Z",
+   "expiresAt": "2027-03-01T22:13:52.000Z",
+   "live": true
+  },
+  {
+   "id": "live_Himalayas_everbridge-jobs-senior-python-cloud-infr",
+   "title": "Senior Python, Cloud Infrastructure & AI Engineer",
+   "company": "Everbridge",
+   "location": "Remote — India",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "Python",
+    "DevOps",
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/everbridge/jobs/senior-python-cloud-infrastructure-ai-engineer",
+   "postedAt": "2026-12-31T22:13:03.000Z",
+   "expiresAt": "2027-03-01T22:13:02.000Z",
    "live": true
   },
   {
@@ -2583,6 +5275,22 @@
    "url": "https://himalayas.app/companies/vsolvit/jobs/senior-atlassian-platform-engineer-sme",
    "postedAt": "2026-12-31T20:46:15.000Z",
    "expiresAt": "2027-03-01T20:46:14.000Z",
+   "live": true
+  },
+  {
+   "id": "live_RemoteOK_1139624",
+   "title": "Applied AI Solution Architect (Remote Opportunity)",
+   "company": "VetsEZ",
+   "location": "US Only",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [
+    "AI/ML"
+   ],
+   "salary": "",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+   "postedAt": "2026-12-31T20:45:02+00:00",
    "live": true
   },
   {
@@ -4306,21 +7014,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_micro1-jobs-software-engineer-platform-e",
-   "title": "Software Engineer, Platform Engineering",
-   "company": "micro1",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "$200K–$300K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering",
-   "postedAt": "2026-12-31T13:00:03.000Z",
-   "expiresAt": "2027-02-26T23:20:23.000Z",
-   "live": true
-  },
-  {
    "id": "live_Arbeitnow_engineer-principal-post-silicon-validati",
    "title": "Engineer, Principal Post-Silicon Validation | 1788",
    "company": "Sitimecorporation",
@@ -5138,192 +7831,6 @@
    "live": true
   },
   {
-   "id": "live_Arbeitnow_cybersecurity-engineer-vulnerability-man",
-   "title": "Cybersecurity Engineer - Vulnerability Management",
-   "company": "Janestreet",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/cybersecurity-engineer-vulnerability-management-london-63612",
-   "postedAt": "2026-12-31T09:55:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_cybersecurity-engineer-threat-modelling-",
-   "title": "Cybersecurity Engineer - Threat Modelling",
-   "company": "Janestreet",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/cybersecurity-engineer-threat-modelling-london-39265",
-   "postedAt": "2026-12-31T09:55:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_cybersecurity-engineer-london-248196",
-   "title": "Cybersecurity Engineer",
-   "company": "Janestreet",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/cybersecurity-engineer-london-248196",
-   "postedAt": "2026-12-31T09:55:16.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-security-engineer-detection-and-r",
-   "title": "Senior Security Engineer, Detection and Response",
-   "company": "Roblox",
-   "location": "London",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/roblox/senior-security-engineer-detection-and-response-london-243801",
-   "postedAt": "2026-12-31T09:55:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-azure-data-engineer-databricks-22",
-   "title": "Senior Azure Data Engineer (Databricks)",
-   "company": "capco",
-   "location": "Remote",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Azure",
-    "Data"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-221478",
-   "postedAt": "2026-12-31T09:55:14.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_m365-workplace-engineer-zurich-bern-hybr",
-   "title": "M365 Workplace Engineer (Zürich/Bern/hybrid) 70-100%",
-   "company": "Epic Fusion AG",
-   "location": "Zürich-Flughafen, Zürich, Schweiz",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/epic-fusion-ag/m365-workplace-engineer-zurich-bern-hybrid-70-100-zurich-flughafen-262223",
-   "postedAt": "2026-12-31T09:51:53.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_ai-ready-solutions-architect-workplace-s",
-   "title": "AI-ready Solutions Architect - Workplace & Security",
-   "company": "Epic Fusion AG",
-   "location": "Zürich-Flughafen, Zürich, Schweiz",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML",
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/epic-fusion-ag/ai-ready-solutions-architect-workplace-security-zurich-flughafen-446009",
-   "postedAt": "2026-12-31T09:51:53.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_m365-operations-support-engineer-bern-zu",
-   "title": "M365 Operations & Support Engineer (Bern/Zürich/hybrid) 60-100%",
-   "company": "Epic Fusion AG",
-   "location": "Bern, Bern, Schweiz",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/epic-fusion-ag/m365-operations-support-engineer-bern-zurich-hybrid-60-100-204783",
-   "postedAt": "2026-12-31T09:51:53.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-senior-data-scientist-research-eu",
-   "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-   "company": "Makersite GmbH",
-   "location": "Remote job (Remote)",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-474828",
-   "postedAt": "2026-12-31T09:51:52.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_senior-cloud-developer-bonn-265738",
-   "title": "Senior Cloud Developer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Bonn, Nordrhein-Westfalen, Deutschland",
-   "type": "Freelance",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-265738",
-   "postedAt": "2026-12-31T09:51:50.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-senior-network-engineer-bonn-3955",
-   "title": "Senior Network Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Homeoffice (Remote)",
-   "type": "Freelance",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-395545",
-   "postedAt": "2026-12-31T09:51:50.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Arbeitnow_remote-cloud-platform-engineer-betrieb-b",
-   "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Homeoffice (Remote)",
-   "type": "Freelance",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-23235",
-   "postedAt": "2026-12-31T09:51:50.000Z",
-   "live": true
-  },
-  {
    "id": "live_Jobicy_173801",
    "title": "Senior Software Engineer, Ad Platform",
    "company": "Wurl",
@@ -5768,23 +8275,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_crowdstrike-jobs-forward-deployed-sales-",
-   "title": "Forward Deployed Sales Engineer, Platform (Remote, KOR)",
-   "company": "Crowdstrike",
-   "location": "Remote — South Korea",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/crowdstrike/jobs/forward-deployed-sales-engineer-platform-remote-kor",
-   "postedAt": "2026-12-31T06:39:16.000Z",
-   "expiresAt": "2027-03-01T06:39:16.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_ultraviolet-cyber-jobs-splunk-engineer",
    "title": "Splunk Engineer",
    "company": "UltraViolet Cyber",
@@ -5819,6 +8309,21 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_guidehouse-jobs-agile-coach-release-trai",
+   "title": "Agile Coach (Release Train Engineer)",
+   "company": "Guidehouse",
+   "location": "Remote — United States",
+   "type": "Full-time",
+   "exp": "Mid",
+   "tech": [],
+   "salary": "$118K–$196K",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/guidehouse/jobs/agile-coach-release-train-engineer",
+   "postedAt": "2026-12-31T06:10:06.000Z",
+   "expiresAt": "2027-03-01T06:10:06.000Z",
+   "live": true
+  },
+  {
    "id": "live_Himalayas_tecdata-engineering-jobs-data-engineer-p",
    "title": "Data Engineer - Palantir Foundry",
    "company": "TECDATA ENGINEERING",
@@ -5831,21 +8336,6 @@
    "salary": "",
    "source": "Himalayas",
    "url": "https://himalayas.app/companies/tecdata-engineering/jobs/data-engineer-palantir-foundry",
-   "postedAt": "2026-12-31T06:10:06.000Z",
-   "expiresAt": "2027-03-01T06:10:06.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_guidehouse-jobs-agile-coach-release-trai",
-   "title": "Agile Coach (Release Train Engineer)",
-   "company": "Guidehouse",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "$118K–$196K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/guidehouse/jobs/agile-coach-release-train-engineer",
    "postedAt": "2026-12-31T06:10:06.000Z",
    "expiresAt": "2027-03-01T06:10:06.000Z",
    "live": true
@@ -6947,23 +9437,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_iconit-nextgen-solutions-jobs-consultor-",
-   "title": "Consultor(a) SAP TSW - Sênior (Remoto)",
-   "company": "Iconit Nextgen Solutions",
-   "location": "Remote — Brazil",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/iconit-nextgen-solutions/jobs/consultor-a-sap-tsw-senior-remoto",
-   "postedAt": "2026-12-30T22:30:12.000Z",
-   "expiresAt": "2027-02-28T22:30:11.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_am53-tech-recruitment-jobs-sap-mdg-techn",
    "title": "SAP MDG Techno-Functional Architect",
    "company": "AM53 Tech Recruitment",
@@ -7461,23 +9934,6 @@
    "url": "https://himalayas.app/companies/caci-international-inc/jobs/abms-di-icam-privileged-access-management-pam-engineering-lead",
    "postedAt": "2026-12-30T20:14:44.000Z",
    "expiresAt": "2027-02-28T20:14:43.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_iconit-nextgen-solutions-jobs-consultor-",
-   "title": "Consultor SAP SD Retail - Sênior (Remoto)",
-   "company": "Iconit Nextgen Solutions",
-   "location": "Remote — Brazil",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/iconit-nextgen-solutions/jobs/consultor-sap-sd-retail-senior-remoto",
-   "postedAt": "2026-12-30T20:13:21.000Z",
-   "expiresAt": "2027-02-28T20:13:20.000Z",
    "live": true
   },
   {
@@ -8510,23 +10966,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_evercommerce-jobs-everpro-senior-softwar",
-   "title": "EverPro - Senior Software Developer",
-   "company": "EverCommerce",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    ".NET"
-   ],
-   "salary": "$110K–$130K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/evercommerce/jobs/everpro-senior-software-developer",
-   "postedAt": "2026-12-30T13:37:01.000Z",
-   "expiresAt": "2027-02-28T13:37:00.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_gathern-jobs-data-analyst",
    "title": "Data Analyst",
    "company": "Gathern",
@@ -9382,24 +11821,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_general-dynamics-information-technology-",
-   "title": "Integration Developer - Mid",
-   "company": "General Dynamics Information Technology",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "JavaScript",
-    "Data"
-   ],
-   "salary": "$113K–$153K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/integration-developer-mid-3750573257",
-   "postedAt": "2026-12-30T09:06:11.000Z",
-   "expiresAt": "2027-02-28T09:06:10.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_ci-t-jobs-job-32084-fullstack-net-tech-l",
    "title": "[Job - 32084] FullStack .NET Tech Lead, Brazil",
    "company": "CI&T",
@@ -9545,23 +11966,6 @@
    "url": "https://himalayas.app/companies/miratech/jobs/senior-full-stack-java-engineer-cx-domain-3558490895",
    "postedAt": "2026-12-30T07:49:51.000Z",
    "expiresAt": "2027-02-28T07:49:51.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_tangoanalytics-jobs-principal-software-e",
-   "title": "Principal Software Engineer, Platform Engineering",
-   "company": "Tango",
-   "location": "Remote — Canada, United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "DevOps"
-   ],
-   "salary": "$200K–$240K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/tangoanalytics/jobs/principal-software-engineer-platform-engineering",
-   "postedAt": "2026-12-30T07:49:00.000Z",
-   "expiresAt": "2027-02-28T07:48:59.000Z",
    "live": true
   },
   {
@@ -10204,41 +12608,6 @@
    "url": "https://himalayas.app/companies/system/jobs/senior-research-engineer",
    "postedAt": "2026-12-30T03:04:25.000Z",
    "expiresAt": "2027-02-28T03:04:25.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_infracloud-jobs-senior-spark-qa-engineer",
-   "title": "Senior Spark QA Engineer",
-   "company": "InfraCloud",
-   "location": "Remote — India",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Data",
-    "QA"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/infracloud/jobs/senior-spark-qa-engineer",
-   "postedAt": "2026-12-30T02:47:54.000Z",
-   "expiresAt": "2027-02-28T02:47:53.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_infracloud-jobs-spark-developer",
-   "title": "Spark Developer",
-   "company": "InfraCloud",
-   "location": "Remote — India",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Data"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/infracloud/jobs/spark-developer",
-   "postedAt": "2026-12-30T02:47:54.000Z",
-   "expiresAt": "2027-02-28T02:47:54.000Z",
    "live": true
   },
   {
@@ -11991,23 +14360,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_purple-squirrel-enterprises-jobs-senior-",
-   "title": "Senior / Principal Security Consultant",
-   "company": "Purple Squirrel Enterprises",
-   "location": "Remote — United States",
-   "type": "Contract",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "$0K–$0K/hourly",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/purple-squirrel-enterprises/jobs/senior-principal-security-consultant",
-   "postedAt": "2026-12-29T13:37:00.000Z",
-   "expiresAt": "2027-02-27T13:36:59.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_7comm-jobs-desenvolvedor-mobile-pleno-fl",
    "title": "Desenvolvedor Mobile Pleno (Flutter)",
    "company": "7COMm",
@@ -13215,76 +15567,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_172936",
-   "title": "Senior Software Engineer, Back-end, (Fraud)",
-   "company": "Affirm",
-   "location": "Remote — Spain",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172936-senior-software-engineer-back-end-fraud",
-   "postedAt": "2026-12-29T01:20:25.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_172934",
-   "title": "Senior Software Engineer, Back-end (Fraud)",
-   "company": "Affirm",
-   "location": "Remote — Poland",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172934-senior-software-engineer-back-end-fraud-2",
-   "postedAt": "2026-12-29T01:20:23.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_172932",
-   "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
-   "company": "Affirm",
-   "location": "Remote — Poland",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172932-senior-software-engineer-backend-card-integrations-and-payments-experience",
-   "postedAt": "2026-12-29T01:18:07.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_172930",
-   "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
-   "company": "Affirm",
-   "location": "Remote — Poland",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172930-senior-software-engineer-backend-analytics-engineering-eu",
-   "postedAt": "2026-12-29T01:18:05.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_172924",
-   "title": "Senior Manager, Software Engineering (Card)",
-   "company": "Affirm",
-   "location": "Remote — Spain",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172924-senior-manager-software-engineering-card",
-   "postedAt": "2026-12-29T01:17:40.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_ci-t-jobs-job-33172-senior-sdet-full-sta",
    "title": "[Job - 33172] Senior SDET (Full Stack & Salesforce), Brazil",
    "company": "CI&T",
@@ -13322,36 +15604,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_172920",
-   "title": "Email Developer & QA Specialist",
-   "company": "Imprint",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172920-email-developer-qa-specialist",
-   "postedAt": "2026-12-29T00:17:13.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_172909",
-   "title": "Staff Software Engineer – Web",
-   "company": "A Place For Mom",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172909-staff-software-engineer-web-2",
-   "postedAt": "2026-12-29T00:16:20.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_npr-national-public-radio-jobs-senior-sa",
    "title": "Senior Salesforce Administrator",
    "company": "NPR (National Public Radio)",
@@ -13383,36 +15635,6 @@
    "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-sap-papm-developer",
    "postedAt": "2026-12-28T23:47:20.000Z",
    "expiresAt": "2027-02-26T23:47:19.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_172903",
-   "title": "Manager, Software Engineering",
-   "company": "Affirm",
-   "location": "Remote — UK",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172903-manager-software-engineering",
-   "postedAt": "2026-12-28T23:30:35.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_172902",
-   "title": "Manager, Machine Learning Engineering, Checkout",
-   "company": "Affirm",
-   "location": "Remote — UK",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172902-manager-machine-learning-engineering-checkout",
-   "postedAt": "2026-12-28T23:30:16.000Z",
    "live": true
   },
   {
@@ -13551,40 +15773,6 @@
    "live": true
   },
   {
-   "id": "live_Jobicy_172888",
-   "title": "Vice President of Engineering | US",
-   "company": "Neuron7.ai",
-   "location": "Remote — USA",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172888-vice-president-of-engineering-us",
-   "postedAt": "2026-12-28T22:16:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_172879",
-   "title": "Solution Architect – AI / GenAI (Salesforce / ServiceNow)",
-   "company": "Neuron7.ai",
-   "location": "Remote — APAC, USA",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Salesforce",
-    "AI/ML",
-    "ServiceNow"
-   ],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow",
-   "postedAt": "2026-12-28T22:16:03.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_intetics-jobs-1279-technical-project-man",
    "title": "1279 | Technical Project Manager / Technical Lead",
    "company": "Intetics",
@@ -13616,34 +15804,6 @@
    "url": "https://himalayas.app/companies/twtspain/jobs/desarrollador-full-stack-senior-node-js-angular-100-remoto",
    "postedAt": "2026-12-28T21:55:33.000Z",
    "expiresAt": "2027-02-26T21:55:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_172853",
-   "title": "Senior Frontend Software Engineer | Fraud Services",
-   "company": "Wellhub",
-   "location": "Remote — Brazil",
-   "type": "Part-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/172853-senior-frontend-software-engineer-fraud-services",
-   "postedAt": "2026-12-28T21:51:23.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Jobicy_169220",
-   "title": "Staff Engineer (100% Remote within Spain)",
-   "company": "Docplanner",
-   "location": "Remote — Spain",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169220-staff-engineer-100-remote-within-spain",
-   "postedAt": "2026-12-28T21:40:21.000Z",
    "live": true
   },
   {
@@ -15793,21 +17953,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_clera-jobs-senior-solutions-engineer-528",
-   "title": "Senior Solutions Engineer",
-   "company": "Clera",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "$140K–$180K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/clera/jobs/senior-solutions-engineer-5280178017",
-   "postedAt": "2026-12-26T03:20:11.000Z",
-   "expiresAt": "2027-02-24T03:20:11.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_pavebank-jobs-senior-qa-automation-engin",
    "title": "Senior QA Automation Engineer",
    "company": "Pavebank",
@@ -17382,23 +19527,6 @@
    "url": "https://himalayas.app/companies/ppl-dynamics/jobs/microsoft-azure-systems-administrator",
    "postedAt": "2026-12-25T11:31:17.000Z",
    "expiresAt": "2027-02-23T11:31:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_citibank-switzerland-ag-jobs-quality-ass",
-   "title": "Quality Assurance and User Acceptance Testing Analyst",
-   "company": "Citibank (Switzerland) AG",
-   "location": "Remote — India",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/citibank-switzerland-ag/jobs/quality-assurance-and-user-acceptance-testing-analyst",
-   "postedAt": "2026-12-25T11:28:55.000Z",
-   "expiresAt": "2027-02-23T11:28:55.000Z",
    "live": true
   },
   {
@@ -19202,23 +21330,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_general-dynamics-information-technology-",
-   "title": "Test Engineer",
-   "company": "General Dynamics Information Technology",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "QA"
-   ],
-   "salary": "$98K–$133K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/test-engineer",
-   "postedAt": "2026-12-25T03:23:59.000Z",
-   "expiresAt": "2027-02-23T03:23:58.000Z",
-   "live": true
-  },
-  {
    "id": "live_Himalayas_intetics-jobs-data-scientist-part-time-f",
    "title": "Data Scientist (Part-Time | French & English)",
    "company": "Intetics",
@@ -19839,23 +21950,6 @@
    "url": "https://himalayas.app/companies/altia/jobs/60318-devsecops-architect-advanced",
    "postedAt": "2026-12-25T02:02:16.000Z",
    "expiresAt": "2027-02-23T02:02:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_jerry-jobs-staff-data-scientist-growth-s",
-   "title": "Staff Data Scientist (growth-stage startup)",
-   "company": "Jerry",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "$200K–$230K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/jerry/jobs/staff-data-scientist-growth-stage-startup-3321378721",
-   "postedAt": "2026-12-25T01:58:37.000Z",
-   "expiresAt": "2027-02-23T01:58:36.000Z",
    "live": true
   },
   {
@@ -20583,6 +22677,21 @@
    "live": true
   },
   {
+   "id": "live_Himalayas_oportun-jobs-senior-staff-software-engin",
+   "title": "Senior Staff Software Engineer (R14418)",
+   "company": "Oportun",
+   "location": "Remote — India",
+   "type": "Full-time",
+   "exp": "Senior",
+   "tech": [],
+   "salary": "",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/oportun/jobs/senior-staff-software-engineer-r14418",
+   "postedAt": "2026-12-24T22:37:59.000Z",
+   "expiresAt": "2027-02-22T22:37:59.000Z",
+   "live": true
+  },
+  {
    "id": "live_Himalayas_censys-jobs-senior-networking-systems-en",
    "title": "Senior Networking Systems Engineer- Scanning",
    "company": "Censys",
@@ -21260,707 +23369,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_tech6-group-jobs-it-software-engineer",
-   "title": "IT Software Engineer",
-   "company": "Tech6 Group",
-   "location": "Remote — Brazil",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/tech6-group/jobs/it-software-engineer",
-   "postedAt": "2026-12-24T17:10:25.000Z",
-   "expiresAt": "2027-02-22T17:10:25.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_agile-defense-jobs-senior-ai-engineer",
-   "title": "Senior AI Engineer",
-   "company": "Agile Defense",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML",
-    "Security"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/agile-defense/jobs/senior-ai-engineer",
-   "postedAt": "2026-12-24T17:06:22.000Z",
-   "expiresAt": "2027-02-22T17:06:21.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_model-n-jobs-principal-software-engineer",
-   "title": "Principal Software Engineer I",
-   "company": "Model N",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "$135K–$177K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/model-n/jobs/principal-software-engineer-i",
-   "postedAt": "2026-12-24T16:33:39.000Z",
-   "expiresAt": "2027-02-22T16:33:39.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_global-healthcare-exchange-ghx-jobs-solu",
-   "title": "Solution Engineer",
-   "company": "Global Healthcare Exchange (GHX)",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "$74K–$99K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/global-healthcare-exchange-ghx/jobs/solution-engineer",
-   "postedAt": "2026-12-24T16:29:53.000Z",
-   "expiresAt": "2027-02-22T16:29:53.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_kooth-jobs-senior-product-manager-platfo",
-   "title": "Senior Product Manager, Platform",
-   "company": "Kooth",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "$175K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/kooth/jobs/senior-product-manager-platform",
-   "postedAt": "2026-12-24T16:08:51.000Z",
-   "expiresAt": "2027-02-22T16:08:50.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_valtech-us-jobs-senior-node-js-engineer",
-   "title": "Senior Node.js Engineer",
-   "company": "Valtech",
-   "location": "Remote — Poland",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Node.js"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/valtech-us/jobs/senior-node-js-engineer",
-   "postedAt": "2026-12-24T15:31:12.000Z",
-   "expiresAt": "2027-02-22T15:31:11.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_gx2-tecnologia-jobs-fullstack-developer-",
-   "title": "👨🏻‍💻 | FullStack Developer (Java 6 + React/Angular) | Mid-level",
-   "company": "GX2 Tecnologia",
-   "location": "Remote — Brazil",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Java",
-    "React",
-    "Angular"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/gx2-tecnologia/jobs/fullstack-developer-java-6-react-angular-mid-level",
-   "postedAt": "2026-12-24T15:16:04.000Z",
-   "expiresAt": "2027-02-22T15:16:03.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_wilcore-technologies-inc-jobs-salesforce",
-   "title": "Salesforce Developer",
-   "company": "Wilcore Technologies, Inc.",
-   "location": "Remote — United States",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "Salesforce"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/wilcore-technologies-inc/jobs/salesforce-developer",
-   "postedAt": "2026-12-24T15:08:06.000Z",
-   "expiresAt": "2027-02-22T15:08:05.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_milltech-jobs-front-end-engineer",
-   "title": "Front End Engineer",
-   "company": "MillTech",
-   "location": "Remote — Hungary, Italy, Romania +",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "TypeScript",
-    "React"
-   ],
-   "salary": "GBP 50K–GBP 65K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/milltech/jobs/front-end-engineer",
-   "postedAt": "2026-12-24T14:32:43.000Z",
-   "expiresAt": "2027-02-22T14:32:42.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_robots-pencils-jobs-principal-data-scien",
-   "title": "Principal Data Scientist",
-   "company": "Robots & Pencils",
-   "location": "Remote — Canada",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "CAD 20K–CAD 300K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/robots-pencils/jobs/principal-data-scientist",
-   "postedAt": "2026-12-24T14:28:11.000Z",
-   "expiresAt": "2027-02-22T14:28:10.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_momentus-technologies-group-jobs-ai-appl",
-   "title": "AI Applications Engineer",
-   "company": "Momentus Technologies Group",
-   "location": "Remote — India",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/momentus-technologies-group/jobs/ai-applications-engineer",
-   "postedAt": "2026-12-24T14:14:38.000Z",
-   "expiresAt": "2027-02-22T14:14:38.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_nielseniq-jobs-senior-data-scientist",
-   "title": "Senior Data Scientist",
-   "company": "NielsenIQ",
-   "location": "Remote — Poland",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/nielseniq/jobs/senior-data-scientist",
-   "postedAt": "2026-12-24T13:43:18.000Z",
-   "expiresAt": "2027-02-22T13:43:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_kinter-ai-jobs-staff-senior-software-eng",
-   "title": "Staff/Senior Software Engineer",
-   "company": "Kinter",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/kinter-ai/jobs/staff-senior-software-engineer",
-   "postedAt": "2026-12-24T13:23:49.000Z",
-   "expiresAt": "2027-02-22T13:23:48.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_micro1-jobs-software-engineer-mobile-app",
-   "title": "Software Engineer, Mobile App",
-   "company": "micro1",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "iOS",
-    "Android"
-   ],
-   "salary": "$220K–$350K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-mobile-app",
-   "postedAt": "2026-12-24T13:20:47.000Z",
-   "expiresAt": "2027-02-22T13:20:47.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_fortive-jobs-senior-software-engineering",
-   "title": "Senior Software Engineering P17",
-   "company": "Fortive",
-   "location": "Remote — Canada",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/fortive/jobs/senior-software-engineering-p17",
-   "postedAt": "2026-12-24T13:05:46.000Z",
-   "expiresAt": "2027-02-22T13:05:46.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_milltech-jobs-full-stack-engineer",
-   "title": "Full Stack Engineer",
-   "company": "MillTech",
-   "location": "Remote — Hungary, Italy, Romania +",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "GBP 60K–GBP 75K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/milltech/jobs/full-stack-engineer",
-   "postedAt": "2026-12-24T12:38:16.000Z",
-   "expiresAt": "2027-02-22T12:38:15.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_wadhwani-ai-jobs-associate-machine-learn",
-   "title": "Associate Machine Learning Scientist",
-   "company": "Wadhwani AI",
-   "location": "Remote — India",
-   "type": "Full-time",
-   "exp": "Junior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist",
-   "postedAt": "2026-12-24T12:37:17.000Z",
-   "expiresAt": "2027-02-22T12:37:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_experience-it-jobs-senior-developer-java",
-   "title": "Senior Developer Java / Spring Boot (inglés alto). Remoto",
-   "company": "Experience IT",
-   "location": "Remote — Spain",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Java"
-   ],
-   "salary": "EUR 33K–EUR 35K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/experience-it/jobs/senior-developer-java-spring-boot-ingles-alto-remoto",
-   "postedAt": "2026-12-24T12:14:57.000Z",
-   "expiresAt": "2027-02-22T12:14:56.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_ascendion-jobs-senior-qa-tester",
-   "title": "Senior QA Tester",
-   "company": "Ascendion",
-   "location": "Remote — India",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML",
-    "QA"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/ascendion/jobs/senior-qa-tester",
-   "postedAt": "2026-12-24T12:11:01.000Z",
-   "expiresAt": "2027-02-22T12:11:00.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_dataiku-jobs-sr-data-scientist-299673146",
-   "title": "Sr Data Scientist",
-   "company": "Dataiku",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "$160K–$200K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/dataiku/jobs/sr-data-scientist-2996731467",
-   "postedAt": "2026-12-24T11:31:04.000Z",
-   "expiresAt": "2027-02-22T11:31:04.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_wilcore-technologies-inc-jobs-qa-enginee",
-   "title": "QA Engineer",
-   "company": "Wilcore Technologies, Inc.",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/wilcore-technologies-inc/jobs/qa-engineer",
-   "postedAt": "2026-12-24T11:19:55.000Z",
-   "expiresAt": "2027-02-22T11:19:54.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_redox-com-jobs-staff-security-engineer",
-   "title": "Staff Security Engineer",
-   "company": "Redox",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "$165K–$190K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/redox-com/jobs/staff-security-engineer",
-   "postedAt": "2026-12-24T11:10:21.000Z",
-   "expiresAt": "2027-02-22T11:10:20.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_expression-networks-jobs-senior-full-sta",
-   "title": "Senior Full Stack Developer",
-   "company": "Expression Networks",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/expression-networks/jobs/senior-full-stack-developer",
-   "postedAt": "2026-12-24T11:06:55.000Z",
-   "expiresAt": "2027-02-22T11:06:54.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_xcalibur-multiphysics-jobs-software-deve",
-   "title": "Software Developer, AI/ML & Automation",
-   "company": "Xcalibur Multiphysics",
-   "location": "Remote — Canada",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "CAD 90K–CAD 115K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/xcalibur-multiphysics/jobs/software-developer-ai-ml-automation",
-   "postedAt": "2026-12-24T10:46:23.000Z",
-   "expiresAt": "2027-02-22T10:46:23.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_overwolf-jobs-staff-backend-engineer-nod",
-   "title": "Staff Backend Engineer (Node.js and TypeScript)",
-   "company": "Overwolf",
-   "location": "Remote — United Kingdom",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "TypeScript",
-    "Node.js"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/overwolf/jobs/staff-backend-engineer-node-js-and-typescript",
-   "postedAt": "2026-12-24T10:10:23.000Z",
-   "expiresAt": "2027-02-22T10:10:22.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_pearson-jobs-senior-quality-assurance-en",
-   "title": "Senior Quality Assurance Engineer",
-   "company": "Pearson",
-   "location": "Remote — India",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/pearson/jobs/senior-quality-assurance-engineer-5075179395",
-   "postedAt": "2026-12-24T10:07:07.000Z",
-   "expiresAt": "2027-02-22T10:07:06.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_aledade-jobs-senior-software-engineer-ii",
-   "title": "Senior Software Engineer II- Full Stack",
-   "company": "Aledade",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "$153K–$207K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/aledade/jobs/senior-software-engineer-ii-full-stack",
-   "postedAt": "2026-12-24T10:06:04.000Z",
-   "expiresAt": "2027-02-22T10:06:04.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_milltech-jobs-senior-full-stack-engineer",
-   "title": "Senior Full Stack Engineer",
-   "company": "MillTech",
-   "location": "Remote — Hungary, Italy, Romania +",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "GBP 80K–GBP 100K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/milltech/jobs/senior-full-stack-engineer",
-   "postedAt": "2026-12-24T09:39:06.000Z",
-   "expiresAt": "2027-02-22T09:39:06.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_capgemini-technology-services-jobs-fbs-d",
-   "title": "FBS - Data Engineer - SQL and Snowflake",
-   "company": "Capgemini Technology Services",
-   "location": "Remote — India",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Data",
-    "SQL"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-engineer-sql-and-snowflake",
-   "postedAt": "2026-12-24T09:36:52.000Z",
-   "expiresAt": "2027-02-22T09:36:51.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_lyncas-jobs-engenheiro-a-de-qualidade-sr",
-   "title": "Engenheiro(a) de Qualidade Sr | IA + Python",
-   "company": "Lyncas",
-   "location": "Remote — Brazil",
-   "type": "Contract",
-   "exp": "Senior",
-   "tech": [
-    "Python",
-    "QA"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/lyncas/jobs/engenheiro-a-de-qualidade-sr-ia-python-4622998996",
-   "postedAt": "2026-12-24T09:36:45.000Z",
-   "expiresAt": "2027-02-22T09:36:44.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_mercor-jobs-audiobook-qa-specialist-germ",
-   "title": "Audiobook QA Specialist - German",
-   "company": "Mercor",
-   "location": "Remote — Albania, Algeria, Angola +",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML",
-    "QA"
-   ],
-   "salary": "$0K–$0K/hourly",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-german",
-   "postedAt": "2026-12-24T09:32:03.000Z",
-   "expiresAt": "2027-02-22T09:32:02.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_notarpartner-gmbh-jobs-engineering-lead-",
-   "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
-   "company": "NotarPartner GmbH",
-   "location": "Remote — Germany",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "React",
-    "AI/ML"
-   ],
-   "salary": "EUR 90K–EUR 120K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/notarpartner-gmbh/jobs/engineering-lead-m-w-d-ts-react-next-js-ai-100-remote-2350513206",
-   "postedAt": "2026-12-24T09:22:28.000Z",
-   "expiresAt": "2027-02-22T09:22:28.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_lodgify-jobs-automation-qa-engineer",
-   "title": "Automation QA Engineer",
-   "company": "Lodgify",
-   "location": "Remote — Spain",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/lodgify/jobs/automation-qa-engineer",
-   "postedAt": "2026-12-24T09:16:03.000Z",
-   "expiresAt": "2027-02-22T09:16:03.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_tomorrow-hire-jobs-cloud-forensic-invest",
-   "title": "Cloud Forensic Investigator - Digital Forensics & Incident Response (DFIR)",
-   "company": "TOMORROW HIRE",
-   "location": "Remote — United States",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "$0K–$0K/hourly",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/tomorrow-hire/jobs/cloud-forensic-investigator-digital-forensics-incident-response-dfir",
-   "postedAt": "2026-12-24T08:51:19.000Z",
-   "expiresAt": "2027-02-22T08:51:19.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_ahead-jobs-senior-security-engineer",
-   "title": "Senior Security Engineer",
-   "company": "AHEAD",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "$135K–$165K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/ahead/jobs/senior-security-engineer",
-   "postedAt": "2026-12-24T08:44:34.000Z",
-   "expiresAt": "2027-02-22T08:44:34.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_oddball-jobs-full-stack-engineer-6111357",
-   "title": "Full Stack Engineer",
-   "company": "Oddball",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "$100K–$135K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/oddball/jobs/full-stack-engineer-6111357123",
-   "postedAt": "2026-12-24T08:39:59.000Z",
-   "expiresAt": "2027-02-22T08:39:59.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_expression-networks-jobs-full-stack-deve",
-   "title": "Full Stack Developer",
-   "company": "Expression Networks",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/expression-networks/jobs/full-stack-developer",
-   "postedAt": "2026-12-24T08:36:25.000Z",
-   "expiresAt": "2027-02-22T08:36:24.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_nerdy-jobs-staff-security-engineer",
-   "title": "Staff Security Engineer",
-   "company": "Nerdy",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AWS",
-    "AI/ML",
-    "Security"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/nerdy/jobs/staff-security-engineer",
-   "postedAt": "2026-12-24T08:32:14.000Z",
-   "expiresAt": "2027-02-22T08:32:13.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_idenhaus-consulting-inc-jobs-pingone-iam",
-   "title": "PingOne IAM Engineer",
-   "company": "Idenhaus Consulting, Inc.",
-   "location": "Remote — United States",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/idenhaus-consulting-inc/jobs/pingone-iam-engineer",
-   "postedAt": "2026-12-24T08:24:14.000Z",
-   "expiresAt": "2027-02-22T08:24:13.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_proarch-jobs-spm-functional-lead-service",
-   "title": "SPM Functional Lead (Servicenow)",
-   "company": "ProArch",
-   "location": "Remote — India",
-   "type": "Contract",
-   "exp": "Senior",
-   "tech": [
-    "ServiceNow"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/proarch/jobs/spm-functional-lead-servicenow",
-   "postedAt": "2026-12-24T08:23:18.000Z",
-   "expiresAt": "2027-02-22T08:23:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_kope-jobs-software-engineer-computationa",
-   "title": "Software Engineer - Computational",
-   "company": "KOPE",
-   "location": "Remote — United Kingdom",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/kope/jobs/software-engineer-computational",
-   "postedAt": "2026-12-24T08:21:35.000Z",
-   "expiresAt": "2027-02-22T08:21:34.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_kope-jobs-lead-software-engineer",
-   "title": "Lead Software Engineer",
-   "company": "KOPE",
-   "location": "Remote — United Kingdom",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    ".NET"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/kope/jobs/lead-software-engineer",
-   "postedAt": "2026-12-24T08:20:49.000Z",
-   "expiresAt": "2027-02-22T08:20:49.000Z",
-   "live": true
-  },
-  {
    "id": "live_RemoteOK_1139508",
    "title": "AI/ML Engineer",
    "company": "Solvative",
@@ -21977,203 +23385,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_kope-jobs-full-stack-developer",
-   "title": "Full Stack Developer",
-   "company": "KOPE",
-   "location": "Remote — United Kingdom",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    ".NET"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/kope/jobs/full-stack-developer",
-   "postedAt": "2026-12-24T08:20:08.000Z",
-   "expiresAt": "2027-02-22T08:20:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_lightforce-jobs-senior-machine-learning-",
-   "title": "Senior Machine Learning Researcher - 3D Deep Learning",
-   "company": "LightForce",
-   "location": "Remote — Israel",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/lightforce/jobs/senior-machine-learning-researcher-3d-deep-learning-7800859752",
-   "postedAt": "2026-12-24T08:15:30.000Z",
-   "expiresAt": "2027-02-22T08:15:29.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_control-plane-limited-jobs-principal-con",
-   "title": "Principal Consultant - Supply Chain Security",
-   "company": "Control Plane Limited",
-   "location": "Remote — Albania, Andorra, Austria +",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "GBP 130K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/control-plane-limited/jobs/principal-consultant-supply-chain-security",
-   "postedAt": "2026-12-24T08:11:36.000Z",
-   "expiresAt": "2027-02-22T08:11:35.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_upwind-security-jobs-field-cto",
-   "title": "Field CTO",
-   "company": "Upwind Security",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/upwind-security/jobs/field-cto",
-   "postedAt": "2026-12-24T07:50:29.000Z",
-   "expiresAt": "2027-02-22T07:50:29.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_develcode-informatica-ltda-jobs-220-dese",
-   "title": "220 - Desenvolvedor(a) .NET | Backend e APIs",
-   "company": "DEVELCODE INFORMATICA LTDA",
-   "location": "Remote — Brazil",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    ".NET"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/develcode-informatica-ltda/jobs/220-desenvolvedor-a-net-backend-e-apis",
-   "postedAt": "2026-12-24T07:33:18.000Z",
-   "expiresAt": "2027-02-22T07:33:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_milltech-jobs-full-stack-engineer-fx",
-   "title": "Full Stack Engineer (FX)",
-   "company": "MillTech",
-   "location": "Remote — Hungary, Italy, Romania +",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "GBP 60K–GBP 75K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/milltech/jobs/full-stack-engineer-fx",
-   "postedAt": "2026-12-24T07:32:20.000Z",
-   "expiresAt": "2027-02-22T07:32:19.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_twilio-jobs-software-engineer-l3-8233768",
-   "title": "Software Engineer (L3)",
-   "company": "Twilio",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "$145K–$163K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/twilio/jobs/software-engineer-l3-8233768278",
-   "postedAt": "2026-12-24T07:18:44.000Z",
-   "expiresAt": "2027-02-22T07:18:43.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_momentus-technologies-group-jobs-custome",
-   "title": "Customer Operations System Administrator",
-   "company": "Momentus Technologies Group",
-   "location": "Remote — India",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/momentus-technologies-group/jobs/customer-operations-system-administrator",
-   "postedAt": "2026-12-24T07:15:08.000Z",
-   "expiresAt": "2027-02-22T07:15:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_miratech-jobs-amazon-connect-genai-solut",
-   "title": "Amazon Connect & GenAI Solutions Architect",
-   "company": "Miratech",
-   "location": "Remote — Canada",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AWS"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/miratech/jobs/amazon-connect-genai-solutions-architect-6361066142",
-   "postedAt": "2026-12-24T07:06:46.000Z",
-   "expiresAt": "2027-02-22T07:06:45.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_coopers-iet-jobs-data-engineer-azure-dat",
-   "title": "Data Engineer – Azure Databricks / Data Lakehouse",
-   "company": "Coopers iET",
-   "location": "Remote — Austria",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "Azure",
-    "Data"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/coopers-iet/jobs/data-engineer-azure-databricks-data-lakehouse",
-   "postedAt": "2026-12-24T06:50:18.000Z",
-   "expiresAt": "2027-02-22T06:50:17.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_aledade-jobs-software-engineer-ii-backen",
-   "title": "Software Engineer II- Backend/Data",
-   "company": "Aledade",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "$124K–$167K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/aledade/jobs/software-engineer-ii-backend-data",
-   "postedAt": "2026-12-24T06:30:53.000Z",
-   "expiresAt": "2027-02-22T06:30:52.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_characters-connection-ltd-jobs-senior-qa",
-   "title": "SENIOR QA ENGINEER – TEST AUTOMATION (F/M/D)",
-   "company": "CHARACTERS CONNECTION LTD",
-   "location": "Remote — Albania, Andorra, Austria +",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/characters-connection-ltd/jobs/senior-qa-engineer-test-automation-f-m-d",
-   "postedAt": "2026-12-24T06:30:29.000Z",
-   "expiresAt": "2027-02-22T06:30:28.000Z",
-   "live": true
-  },
-  {
    "id": "live_RemoteOK_1139507",
    "title": "CUDA Python Technical Product Manager",
    "company": "NVIDIA",
@@ -22187,56 +23398,6 @@
    "source": "Remote OK",
    "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
    "postedAt": "2026-12-24T06:20:22+00:00",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_gainwell-technologies-jobs-advisor-net-f",
-   "title": "Advisor .NET Full Stack Developer (C#, ASP.NET, SQL) (Any city, OK, US, 99999)",
-   "company": "Gainwell Technologies",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    ".NET",
-    "SQL"
-   ],
-   "salary": "$85K–$121K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/gainwell-technologies/jobs/advisor-net-full-stack-developer-c-asp-net-sql-any-city-ok-us-99999",
-   "postedAt": "2026-12-24T06:14:44.000Z",
-   "expiresAt": "2027-02-22T06:14:43.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_aledade-jobs-soc-engineer-ii",
-   "title": "SOC Engineer II",
-   "company": "Aledade",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/aledade/jobs/soc-engineer-ii",
-   "postedAt": "2026-12-24T05:50:25.000Z",
-   "expiresAt": "2027-02-22T05:50:25.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_aledade-jobs-software-engineer-ii-front-",
-   "title": "Software Engineer II- Front End",
-   "company": "Aledade",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "$124K–$167K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/aledade/jobs/software-engineer-ii-front-end",
-   "postedAt": "2026-12-24T05:35:58.000Z",
-   "expiresAt": "2027-02-22T05:35:57.000Z",
    "live": true
   },
   {
@@ -22258,56 +23419,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_permhunt-jobs-senior-it-support-engineer",
-   "title": "Senior IT Support Engineer (Australia)",
-   "company": "Permhunt",
-   "location": "Remote — Australia",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/permhunt/jobs/senior-it-support-engineer-australia",
-   "postedAt": "2026-12-24T05:18:22.000Z",
-   "expiresAt": "2027-02-22T05:18:22.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_squadmakers-jobs-cybersecurity-engineer",
-   "title": "Cybersecurity Engineer",
-   "company": "SquadMakers",
-   "location": "Remote — United States",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/squadmakers/jobs/cybersecurity-engineer",
-   "postedAt": "2026-12-24T05:13:59.000Z",
-   "expiresAt": "2027-02-22T05:13:58.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_miratech-jobs-senior-back-end-java-engin",
-   "title": "Senior Back-End Java Engineer (CX domain)",
-   "company": "Miratech",
-   "location": "Remote — Canada",
-   "type": "Contract",
-   "exp": "Senior",
-   "tech": [
-    "Java",
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/miratech/jobs/senior-back-end-java-engineer-cx-domain-4188458396",
-   "postedAt": "2026-12-24T04:44:57.000Z",
-   "expiresAt": "2027-02-22T04:44:56.000Z",
-   "live": true
-  },
-  {
    "id": "live_RemoteOK_1139500",
    "title": "Customer Reliability Engineer",
    "company": "Vultr",
@@ -22321,23 +23432,6 @@
    "source": "Remote OK",
    "url": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
    "postedAt": "2026-12-24T04:00:21+00:00",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_lumen-technologies-jobs-senior-finance-a",
-   "title": "Senior Finance Analyst, DataFin AI Transformation",
-   "company": "Lumen Technologies",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "$68K–$99K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/lumen-technologies/jobs/senior-finance-analyst-datafin-ai-transformation",
-   "postedAt": "2026-12-24T03:31:33.000Z",
-   "expiresAt": "2027-02-22T03:31:32.000Z",
    "live": true
   },
   {
@@ -22357,23 +23451,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_fusion-consulting-jobs-senior-it-project",
-   "title": "Senior IT Project Manager - SAP Supply Chain in Pharma",
-   "company": "Fusion Consulting",
-   "location": "Remote — Spain",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-sap-supply-chain-in-pharma-9245879817",
-   "postedAt": "2026-12-24T03:11:45.000Z",
-   "expiresAt": "2027-02-22T03:11:44.000Z",
-   "live": true
-  },
-  {
    "id": "live_RemoteOK_1139497",
    "title": "Resident Network Engineer",
    "company": "Vultr",
@@ -22387,75 +23464,6 @@
    "source": "Remote OK",
    "url": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497",
    "postedAt": "2026-12-24T03:00:21+00:00",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_american-red-cross-jobs-senior-platform-",
-   "title": "Senior Platform Engineer, Databricks, MLOps and GenAI Ops",
-   "company": "American Red Cross",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "DevOps",
-    "Data"
-   ],
-   "salary": "$125K–$150K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/american-red-cross/jobs/senior-platform-engineer-databricks-mlops-and-genai-ops",
-   "postedAt": "2026-12-24T01:21:06.000Z",
-   "expiresAt": "2027-02-22T01:21:06.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_home-depot-u-s-a-inc-jobs-machine-learni",
-   "title": "Machine Learning Engineer II",
-   "company": "HOME DEPOT U.S.A., INC.",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "$90K–$170K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/home-depot-u-s-a-inc/jobs/machine-learning-engineer-ii",
-   "postedAt": "2026-12-24T01:10:31.000Z",
-   "expiresAt": "2027-02-22T01:10:30.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_bosch-group-jobs-sap-intralogistics-to-d",
-   "title": "SAP Intralogistics to Demand (I2D) Functional Consultant",
-   "company": "Bosch Group",
-   "location": "Remote — Romania",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/bosch-group/jobs/sap-intralogistics-to-demand-i2d-functional-consultant",
-   "postedAt": "2026-12-24T00:53:23.000Z",
-   "expiresAt": "2027-02-22T00:53:22.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_proofpoint-jobs-security-research-engine",
-   "title": "Security Research Engineer",
-   "company": "Proofpoint",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "$102K–$214K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/proofpoint/jobs/security-research-engineer",
-   "postedAt": "2026-12-24T00:50:06.000Z",
-   "expiresAt": "2027-02-22T00:50:05.000Z",
    "live": true
   },
   {
@@ -22476,25 +23484,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_premier-global-links-jobs-senior-platfor",
-   "title": "Senior Platform Engineer (AWS & Kubernetes)",
-   "company": "Premier Global Links",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AWS",
-    "DevOps",
-    "Kubernetes"
-   ],
-   "salary": "$214K–$285K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/premier-global-links/jobs/senior-platform-engineer-aws-kubernetes",
-   "postedAt": "2026-12-24T00:15:31.000Z",
-   "expiresAt": "2027-02-22T00:15:30.000Z",
-   "live": true
-  },
-  {
    "id": "live_RemoteOK_1139488",
    "title": "Solution Architect - US",
    "company": "Stardog",
@@ -22506,125 +23495,6 @@
    "source": "Remote OK",
    "url": "https://remoteOK.com/remote-jobs/remote-solution-architect-us-stardog-1139488",
    "postedAt": "2026-12-24T00:00:28+00:00",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_customertimes-jobs-jr-243552-salesforce-",
-   "title": "JR-243552 Salesforce Technical Business Analyst",
-   "company": "Customertimes",
-   "location": "Remote — Anguilla, Antigua and Barbuda, Argentina +",
-   "type": "Contract",
-   "exp": "Junior",
-   "tech": [
-    "Salesforce"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/customertimes/jobs/jr-243552-salesforce-technical-business-analyst",
-   "postedAt": "2026-12-23T23:31:07.000Z",
-   "expiresAt": "2027-02-21T23:31:06.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_mercor-jobs-android-developer-macos-spec",
-   "title": "Android Developer - macOS Specialist",
-   "company": "Mercor",
-   "location": "Remote — Albania, Algeria, Angola +",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML",
-    "Android"
-   ],
-   "salary": "$0K–$0K/hourly",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/mercor/jobs/android-developer-macos-specialist-4551858102",
-   "postedAt": "2026-12-23T23:13:20.000Z",
-   "expiresAt": "2027-02-21T23:13:20.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_characters-connection-ltd-jobs-senior-ai",
-   "title": "SENIOR AI SOFTWARE ENGINEER – KOTLIN/JAVA (F/M/D)",
-   "company": "CHARACTERS CONNECTION LTD",
-   "location": "Remote — Albania, Andorra, Austria +",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Java",
-    "AI/ML",
-    "Android"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/characters-connection-ltd/jobs/senior-ai-software-engineer-kotlin-java-f-m-d",
-   "postedAt": "2026-12-23T22:59:39.000Z",
-   "expiresAt": "2027-02-21T22:59:38.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_user-experience-researchers-pte-ltd-jobs",
-   "title": "Solutions Architect",
-   "company": "User Experience Researchers Pte Ltd",
-   "location": "Remote — Singapore",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/user-experience-researchers-pte-ltd/jobs/solutions-architect",
-   "postedAt": "2026-12-23T22:43:47.000Z",
-   "expiresAt": "2027-02-21T22:43:47.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_turing-jobs-android-personal-account-rat",
-   "title": "Android Personal Account Rater",
-   "company": "Turing",
-   "location": "Remote — Afghanistan, Algeria, Angola +",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML",
-    "Android"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/turing/jobs/android-personal-account-rater",
-   "postedAt": "2026-12-23T22:27:30.000Z",
-   "expiresAt": "2027-02-21T22:27:30.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_bizmoni-corp-jobs-ai-engineer-brazil-217",
-   "title": "AI Engineer - Brazil",
-   "company": "Bizmoni Corp.",
-   "location": "Remote — Brazil",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/bizmoni-corp/jobs/ai-engineer-brazil-2179620265",
-   "postedAt": "2026-12-23T21:32:19.000Z",
-   "expiresAt": "2027-02-21T21:32:18.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_cargill-jobs-electrical-instrumentation-",
-   "title": "Electrical & Instrumentation Senior Project Engineer",
-   "company": "Cargill",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "$97K–$143K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/cargill/jobs/electrical-instrumentation-senior-project-engineer",
-   "postedAt": "2026-12-23T21:30:43.000Z",
-   "expiresAt": "2027-02-21T21:30:42.000Z",
    "live": true
   },
   {
@@ -22645,107 +23515,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_sysdig-jobs-senior-staff-security-engine",
-   "title": "Senior Staff Security Engineer",
-   "company": "Sysdig",
-   "location": "Remote — Italy",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML",
-    "Security"
-   ],
-   "salary": "EUR 79K–EUR 99K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/sysdig/jobs/senior-staff-security-engineer",
-   "postedAt": "2026-12-23T20:26:31.000Z",
-   "expiresAt": "2027-02-21T20:26:31.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_stripe-jobs-forward-deployed-ai-accelera",
-   "title": "Forward-Deployed AI Accelerator (FDA)",
-   "company": "Stripe",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/stripe/jobs/forward-deployed-ai-accelerator-fda",
-   "postedAt": "2026-12-23T20:17:38.000Z",
-   "expiresAt": "2027-02-21T20:17:37.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_miratech-jobs-junior-ai-automation-engin",
-   "title": "Junior AI Automation Engineer",
-   "company": "Miratech",
-   "location": "Remote — Canada, United States",
-   "type": "Full-time",
-   "exp": "Junior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/miratech/jobs/junior-ai-automation-engineer",
-   "postedAt": "2026-12-23T19:51:30.000Z",
-   "expiresAt": "2027-02-21T19:51:29.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_veeam-software-jobs-senior-sales-systems",
-   "title": "Senior Sales Systems Engineer",
-   "company": "Veeam Software",
-   "location": "Remote — Italy",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/veeam-software/jobs/senior-sales-systems-engineer",
-   "postedAt": "2026-12-23T19:27:54.000Z",
-   "expiresAt": "2027-02-21T19:27:53.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_art2hire-jobs-mobile-qa-engineer",
-   "title": "Mobile QA Engineer",
-   "company": "ART2HIRE",
-   "location": "Remote — Ukraine",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/art2hire/jobs/mobile-qa-engineer",
-   "postedAt": "2026-12-23T18:51:50.000Z",
-   "expiresAt": "2027-02-21T18:51:49.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_civil-recruit-jobs-workday-integration-e",
-   "title": "Workday Integration Engineer",
-   "company": "Civil Recruit",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/civil-recruit/jobs/workday-integration-engineer-6131978570",
-   "postedAt": "2026-12-23T18:49:52.000Z",
-   "expiresAt": "2027-02-21T18:49:52.000Z",
-   "live": true
-  },
-  {
    "id": "live_RemoteOK_1139476",
    "title": "Principal Solutions Engineer, Amazon Connect",
    "company": "CDW",
@@ -22760,310 +23529,6 @@
    "source": "Remote OK",
    "url": "https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476",
    "postedAt": "2026-12-23T18:40:21+00:00",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_codilime-jobs-senior-principal-network-a",
-   "title": "Senior / Principal Network Automation Engineer (Data Center)",
-   "company": "CodiLime",
-   "location": "Remote — Brazil",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/codilime/jobs/senior-principal-network-automation-engineer-data-center-46523332",
-   "postedAt": "2026-12-23T18:30:09.000Z",
-   "expiresAt": "2027-02-21T18:30:08.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_fcamara-jobs-arquiteto-a-de-software-sec",
-   "title": "Arquiteto(a) de Software – Security by Design e DevSecOps (IA)",
-   "company": "FCamara",
-   "location": "Remote — Brazil",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/fcamara/jobs/arquiteto-a-de-software-security-by-design-e-devsecops-ia",
-   "postedAt": "2026-12-23T18:19:35.000Z",
-   "expiresAt": "2027-02-21T18:19:35.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_the-branding-people-sdn-bhd-jobs-full-st",
-   "title": "Full-Stack Developer (AI & Automation)",
-   "company": "The Branding People Sdn Bhd",
-   "location": "Remote — Malaysia",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "PHP",
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/the-branding-people-sdn-bhd/jobs/full-stack-developer-ai-automation",
-   "postedAt": "2026-12-23T18:17:51.000Z",
-   "expiresAt": "2027-02-21T18:17:51.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_softdesign-jobs-qa-engineer-6769489399",
-   "title": "QA Engineer",
-   "company": "SoftDesign",
-   "location": "Remote — Brazil",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "QA"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/softdesign/jobs/qa-engineer-6769489399",
-   "postedAt": "2026-12-23T18:17:11.000Z",
-   "expiresAt": "2027-02-21T18:17:11.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_nbcuniversal-jobs-senior-staff-ai-engine",
-   "title": "Senior Staff AI Engineer - Content Velocity",
-   "company": "NBCUniversal",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "$145K–$210K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/nbcuniversal/jobs/senior-staff-ai-engineer-content-velocity",
-   "postedAt": "2026-12-23T17:44:23.000Z",
-   "expiresAt": "2027-02-21T17:44:22.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_welyk-jobs-software-architect-cloud-nati",
-   "title": "Software Architect (Cloud Native e AI) | CoNDENSE",
-   "company": "Welyk",
-   "location": "Remote — Italy",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Python",
-    "TypeScript",
-    "Kubernetes",
-    "AI/ML"
-   ],
-   "salary": "EUR 50K–EUR 60K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/welyk/jobs/software-architect-cloud-native-e-ai-condense",
-   "postedAt": "2026-12-23T17:33:11.000Z",
-   "expiresAt": "2027-02-21T17:33:10.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_hr-ways-jobs-senior-network-engineer-rem",
-   "title": "Senior Network Engineer | Remote from Pakistan | Night Shift | USD Pay",
-   "company": "HR Ways",
-   "location": "Remote — Pakistan",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/hr-ways/jobs/senior-network-engineer-remote-from-pakistan-night-shift-usd-pay",
-   "postedAt": "2026-12-23T17:31:50.000Z",
-   "expiresAt": "2027-02-21T17:31:49.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_stefanini-jobs-backend-developer-7426358",
-   "title": "Backend Developer",
-   "company": "Stefanini",
-   "location": "Remote — Panama",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "Java"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/stefanini/jobs/backend-developer-7426358188",
-   "postedAt": "2026-12-23T17:19:02.000Z",
-   "expiresAt": "2027-02-21T17:19:02.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_softexpert-jobs-desenvolvedor-a-full-sta",
-   "title": "Desenvolvedor(a) Full Stack Pleno (PHP/ReactJS)",
-   "company": "SoftExpert",
-   "location": "Remote — Brazil",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "React",
-    "PHP"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/softexpert/jobs/desenvolvedor-a-full-stack-pleno-php-reactjs",
-   "postedAt": "2026-12-23T17:17:39.000Z",
-   "expiresAt": "2027-02-21T17:17:38.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_the-quality-group-gmbh-jobs-php-engineer",
-   "title": "PHP Engineer (gn)",
-   "company": "The Quality Group GmbH",
-   "location": "Remote — Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "PHP"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/the-quality-group-gmbh/jobs/php-engineer-gn",
-   "postedAt": "2026-12-23T17:03:45.000Z",
-   "expiresAt": "2027-02-21T17:03:44.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_cloudflare-jobs-principal-forward-deploy",
-   "title": "Principal Forward Deployed Engineer",
-   "company": "Cloudflare",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "$212K–$290K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/cloudflare/jobs/principal-forward-deployed-engineer",
-   "postedAt": "2026-12-23T16:58:14.000Z",
-   "expiresAt": "2027-02-21T16:58:13.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_bridge-351-jobs-solution-architect-digit",
-   "title": "Solution Architect (DIGIT, remote)",
-   "company": "Bridge 351",
-   "location": "Remote — Austria, Belgium, Bulgaria +",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/bridge-351/jobs/solution-architect-digit-remote",
-   "postedAt": "2026-12-23T16:42:12.000Z",
-   "expiresAt": "2027-02-21T16:42:11.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_cintra-jobs-aws-partner-manager",
-   "title": "AWS Partner Manager",
-   "company": "Cintra",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AWS"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/cintra/jobs/aws-partner-manager",
-   "postedAt": "2026-12-23T16:36:35.000Z",
-   "expiresAt": "2027-02-21T16:36:34.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_forbes-jobs-mlops-engineer-l3",
-   "title": "MLOps Engineer – L3",
-   "company": "Forbes",
-   "location": "Remote — India",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/forbes/jobs/mlops-engineer-l3",
-   "postedAt": "2026-12-23T16:35:34.000Z",
-   "expiresAt": "2027-02-21T16:35:33.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_consultec-ti-jobs-backend-developer-net-",
-   "title": "Backend Developer .NET – SQL",
-   "company": "Consultec-TI",
-   "location": "Remote — Mexico",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    ".NET",
-    "SQL"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/consultec-ti/jobs/backend-developer-net-sql",
-   "postedAt": "2026-12-23T16:32:07.000Z",
-   "expiresAt": "2027-02-21T16:32:06.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_characters-connection-ltd-jobs-informati",
-   "title": "INFORMATION SECURITY LEAD (F/M/D)",
-   "company": "CHARACTERS CONNECTION LTD",
-   "location": "Remote — Albania, Andorra, Austria +",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "Security"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/characters-connection-ltd/jobs/information-security-lead-f-m-d",
-   "postedAt": "2026-12-23T16:27:27.000Z",
-   "expiresAt": "2027-02-21T16:27:26.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_motive-jobs-manager-solutions-engineerin",
-   "title": "Manager, Solutions Engineering — Mid Market",
-   "company": "Motive",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "$170K–$230K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/motive/jobs/manager-solutions-engineering-mid-market",
-   "postedAt": "2026-12-23T16:05:03.000Z",
-   "expiresAt": "2027-02-21T16:05:02.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_asg-company-jobs-senior-software-enginee",
-   "title": "Senior Software Engineer / Solutions Architect",
-   "company": "ASG Company",
-   "location": "Remote — Philippines",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    ".NET"
-   ],
-   "salary": "PHP 45K–PHP 72K/monthly",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/asg-company/jobs/senior-software-engineer-solutions-architect",
-   "postedAt": "2026-12-23T16:02:09.000Z",
-   "expiresAt": "2027-01-22T16:01:52.000Z",
    "live": true
   },
   {
@@ -23084,140 +23549,6 @@
    "live": true
   },
   {
-   "id": "live_Himalayas_netforemost-inc-jobs-software-developer-",
-   "title": "Software Developer – Junior to Senior (LATAM)",
-   "company": "NetForemost, Inc",
-   "location": "Remote — Anguilla, Antigua and Barbuda, Argentina +",
-   "type": "Contract",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/netforemost-inc/jobs/software-developer-junior-to-senior-latam",
-   "postedAt": "2026-12-23T15:48:03.000Z",
-   "expiresAt": "2027-02-21T15:48:02.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_inetum-jobs-consultor-a-sap-ewm-sr",
-   "title": "Consultor (a) SAP EWM SR",
-   "company": "Inetum",
-   "location": "Remote — Brazil",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/inetum/jobs/consultor-a-sap-ewm-sr",
-   "postedAt": "2026-12-23T15:43:38.000Z",
-   "expiresAt": "2027-02-21T15:43:38.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_genlogs-corporation-jobs-senior-platform",
-   "title": "Senior Platform Engineer",
-   "company": "GenLogs Corporation",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "DevOps"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/genlogs-corporation/jobs/senior-platform-engineer",
-   "postedAt": "2026-12-23T15:29:02.000Z",
-   "expiresAt": "2027-02-21T15:29:02.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_syseleven-gmbh-jobs-network-engineer-bac",
-   "title": "Network Engineer Backbone & Data Center Fabrics (m/w/d)",
-   "company": "SysEleven GmbH",
-   "location": "Remote — Germany",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/syseleven-gmbh/jobs/network-engineer-backbone-data-center-fabrics-m-w-d",
-   "postedAt": "2026-12-23T15:23:22.000Z",
-   "expiresAt": "2027-02-21T15:23:21.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_montreal-tecnologia-e-inovacao-jobs-dese",
-   "title": "Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)",
-   "company": "Montreal | Tecnologia e Inovação",
-   "location": "Remote — Brazil",
-   "type": "Full-time",
-   "exp": "Junior",
-   "tech": [
-    "Java"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/montreal-tecnologia-e-inovacao/jobs/desenvolvedor-java-junior-trainee-exclusiva-pcd",
-   "postedAt": "2026-12-23T15:22:00.000Z",
-   "expiresAt": "2027-02-21T15:21:59.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_characters-connection-ltd-jobs-sap-appli",
-   "title": "SAP APPLICATION MANAGER – S/4HANA PUBLIC CLOUD (F/M/D)",
-   "company": "CHARACTERS CONNECTION LTD",
-   "location": "Remote — Austria, Belgium, Bulgaria +",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "SAP"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/characters-connection-ltd/jobs/sap-application-manager-s-4hana-public-cloud-f-m-d",
-   "postedAt": "2026-12-23T15:17:57.000Z",
-   "expiresAt": "2027-02-21T15:17:57.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_nbcuniversal-jobs-dreamworks-technology-",
-   "title": "DreamWorks Technology - Senior AI Software Engineer",
-   "company": "NBCUniversal",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "DevOps",
-    "AI/ML"
-   ],
-   "salary": "$155K–$190K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/nbcuniversal/jobs/dreamworks-technology-senior-ai-software-engineer",
-   "postedAt": "2026-12-23T15:05:28.000Z",
-   "expiresAt": "2027-02-21T15:05:28.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_digitalforms-jobs-ios-developer-senior",
-   "title": "iOS Developer (Senior)",
-   "company": "Digital Forms",
-   "location": "Remote — Poland",
-   "type": "Contract",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML",
-    "iOS"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/digitalforms/jobs/ios-developer-senior",
-   "postedAt": "2026-12-23T14:55:18.000Z",
-   "expiresAt": "2027-02-21T14:55:17.000Z",
-   "live": true
-  },
-  {
    "id": "live_RemoteOK_1139461",
    "title": "Pr Statistical Programmer(SDTM, ADAM, TLF)",
    "company": "Syneos Health",
@@ -23229,155 +23560,6 @@
    "source": "Remote OK",
    "url": "https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461",
    "postedAt": "2026-12-23T14:40:21+00:00",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_consultec-ti-jobs-data-analyst",
-   "title": "Data Analyst",
-   "company": "Consultec-TI",
-   "location": "Remote — Argentina",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/consultec-ti/jobs/data-analyst",
-   "postedAt": "2026-12-23T14:39:21.000Z",
-   "expiresAt": "2027-02-21T14:39:21.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_tailscale-jobs-software-engineer-backend",
-   "title": "Software Engineer, Backend",
-   "company": "Tailscale",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "$163K–$226K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/tailscale/jobs/software-engineer-backend-2129016720",
-   "postedAt": "2026-12-23T14:38:57.000Z",
-   "expiresAt": "2027-02-21T14:38:56.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_gaiia-jobs-migration-solutions-engineer",
-   "title": "Migration Solutions Engineer",
-   "company": "gaiia",
-   "location": "Remote — Canada",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/gaiia/jobs/migration-solutions-engineer",
-   "postedAt": "2026-12-23T14:17:13.000Z",
-   "expiresAt": "2027-02-21T14:17:12.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_pearster-jobs-senior-observability-monit",
-   "title": "Senior Observability & Monitoring Engineer – Bilingual (Remote-LATAM)",
-   "company": "Pearster",
-   "location": "Remote — Anguilla, Antigua and Barbuda, Argentina +",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "DevOps"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/pearster/jobs/senior-observability-monitoring-engineer-bilingual-remote-latam",
-   "postedAt": "2026-12-23T13:52:26.000Z",
-   "expiresAt": "2027-02-21T13:52:25.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_reged-jobs-data-architect",
-   "title": "Data Architect",
-   "company": "RegEd",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [],
-   "salary": "$100K–$200K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/reged/jobs/data-architect",
-   "postedAt": "2026-12-23T13:48:20.000Z",
-   "expiresAt": "2027-02-21T13:48:19.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_digitalforms-jobs-backend-developer-seni",
-   "title": "Backend Developer (Senior)",
-   "company": "Digital Forms",
-   "location": "Remote — Poland",
-   "type": "Contract",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/digitalforms/jobs/backend-developer-senior",
-   "postedAt": "2026-12-23T13:36:11.000Z",
-   "expiresAt": "2027-02-21T13:36:10.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_bizmoni-corp-jobs-ai-engineer-mexico",
-   "title": "AI Engineer - Mexico",
-   "company": "Bizmoni Corp.",
-   "location": "Remote — Mexico",
-   "type": "Part-time",
-   "exp": "Mid",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/bizmoni-corp/jobs/ai-engineer-mexico",
-   "postedAt": "2026-12-23T13:28:19.000Z",
-   "expiresAt": "2027-02-21T13:28:19.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_nbcuniversal-jobs-sr-software-engineer",
-   "title": "Sr Software Engineer",
-   "company": "NBCUniversal",
-   "location": "Remote — United States",
-   "type": "Full-time",
-   "exp": "Senior",
-   "tech": [
-    "AI/ML"
-   ],
-   "salary": "$120K–$160K",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/nbcuniversal/jobs/sr-software-engineer",
-   "postedAt": "2026-12-23T13:22:30.000Z",
-   "expiresAt": "2027-02-21T13:22:29.000Z",
-   "live": true
-  },
-  {
-   "id": "live_Himalayas_digitalforms-jobs-react-native-developer",
-   "title": "React Native Developer (Mid)",
-   "company": "Digital Forms",
-   "location": "Remote — Poland",
-   "type": "Contract",
-   "exp": "Mid",
-   "tech": [
-    "React",
-    "React Native",
-    "AI/ML",
-    "iOS",
-    "Android"
-   ],
-   "salary": "",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/digitalforms/jobs/react-native-developer-mid",
-   "postedAt": "2026-12-23T13:17:15.000Z",
-   "expiresAt": "2027-02-21T13:17:15.000Z",
    "live": true
   },
   {
@@ -23395,24 +23577,6 @@
    "source": "Remote OK",
    "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
    "postedAt": "2026-12-23T06:00:22+00:00",
-   "live": true
-  },
-  {
-   "id": "live_RemoteOK_1139454",
-   "title": "VP, AI Safety",
-   "company": "CrowdStrike",
-   "location": "US Only",
-   "type": "Full-time",
-   "exp": "Mid",
-   "tech": [
-    "DevOps",
-    "AI/ML",
-    "Security"
-   ],
-   "salary": "",
-   "source": "Remote OK",
-   "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
-   "postedAt": "2026-12-23T05:00:22+00:00",
    "live": true
   },
   {
@@ -24714,6 +24878,15 @@
    "source": "Remote OK",
    "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
    "closedAt": "2027-01-01T17:34:07.957Z",
+   "reason": "No longer listed by Remote OK"
+  },
+  {
+   "id": "live_RemoteOK_1139454",
+   "title": "VP, AI Safety",
+   "company": "CrowdStrike",
+   "source": "Remote OK",
+   "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
+   "closedAt": "2027-01-01T23:49:21.274Z",
    "reason": "No longer listed by Remote OK"
   }
  ],
